@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<filter id="blurplant"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="softplant"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="shadowplant"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="grainplant"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="38"/><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.16 0"/></filter>
+<radialGradient id="vigplant" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.25"/></radialGradient>
+<linearGradient id="lightplant" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3d6" stop-opacity="0.12"/><stop offset="1" stop-color="#1a2440" stop-opacity="0.06"/></linearGradient>
+</defs>
+<defs><linearGradient id="t1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f4ee"/><stop offset="1" stop-color="#e6dfd2"/></linearGradient><linearGradient id="t2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d2693f"/><stop offset="1" stop-color="#9d4423"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#t1)"/><g filter="url(#blurplant)"><rect x="480" y="0" width="320" height="560" fill="#fdfcf8"/><rect x="520" y="40" width="240" height="460" fill="#cfe6f4"/></g>
+<rect y="760" width="800" height="240" fill="#d9c7a8"/><ellipse cx="400" cy="800" rx="220" ry="34" fill="#000" opacity=".3" filter="url(#shadowplant)"/>
+<path d="M260 600 h280 l-40 200 h-200z" fill="url(#t2)"/><rect x="240" y="570" width="320" height="50" rx="14" fill="#de7a50"/>
+<g fill="#3f9a55"><path d="M400 580 q-180 -80 -190 -300 q170 60 190 300z"/><path d="M400 580 q180 -100 200 -320 q-180 80 -200 320z"/><path d="M400 580 q-40 -220 10 -400 q70 190 -10 400z" fill="#57b56c"/><path d="M400 580 q-130 -20 -230 -130 q150 -10 230 130z" fill="#2f8046"/><path d="M400 580 q120 -30 220 -120 q-150 -20 -220 120z" fill="#2f8046"/></g>
+<rect width="800" height="1000" fill="url(#lightplant)"/>
+<rect width="800" height="1000" fill="url(#vigplant)"/>
+<rect width="800" height="1000" filter="url(#grainplant)"/>
+</svg>

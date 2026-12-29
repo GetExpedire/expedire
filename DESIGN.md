@@ -1,26 +1,34 @@
-# Expedire — precisão em movimento
+# Design do site
 
-## Direção visual
-Identidade editorial expressiva para um estúdio brasileiro de automação com IA. A abertura une uma composição tipográfica monumental, a escultura original em ouro/pátina e uma conversa flutuante. A relação solicitação → resposta → ação é o gesto de movimento central. Superfícies champagne e verde profundo dão ritmo à leitura; os serviços são linhas editoriais, sem uma grade de cartões repetidos.
+## Ideia
 
-## Sistema
-- Preto laca `#101815`, fundo profundo `#0a100d`.
-- Ouro champagne `#d5bc7f`, pátina `#9ec3b2`, papel `#eeeae1`.
-- Área do produto `#203b30`; texto escuro em superfícies claras.
-- Manrope para títulos principais/assinatura, DM Sans para leitura e subtítulos de interface, Fraunces com itálico real para ênfase. Fontes locais; pesos declarados correspondem aos arquivos.
-- Layout de até 1392px, margens fluidas, menu móvel até 800px. Hero com composição própria no celular; conteúdo testado a partir de 320px.
-- Logo e escultura do PR #1 preservados, incluindo masters e documentação em docs/BRAND-ASSETS.md.
+Preto e ouro são da Expedire: vêm do logotipo e ficam no início, na 404 e no rodapé de todas as páginas. Cada aplicativo traz as próprias cores. O Foto Timer aparece em papel, tinta, amarelo e vermelho, como no app, numa janela clara dentro do preto no início e na página inteira em `/foto-timer/`.
 
-## Ícones e acabamento
-SVGs lineares com traço de 1,6, pontas arredondadas e margem interna no viewBox. Dimensões quadradas, alinhamento óptico e espaço de segurança nos botões também em hover. Títulos menores usam espaçamento de letras mais aberto.
+Os tempos escritos nas páginas correm de verdade. Na página do app, o painel é o do aplicativo: o primeiro tempo acaba em 20 segundos, o alerta abre e quem visita encerra, pede mais 5 minutos ou silencia. "Nova foto" abre a câmera e começa outro tempo.
+
+## Cores
+
+| Nome | Valor | Uso |
+|---|---|---|
+| laca | `#111815` | fundo do estúdio (o preto do logotipo) |
+| ouro | `#D6B974` | ponto do nome, sublinhado do e-mail, foco sobre o preto |
+| papel | `#F5F2EC` | fundo das páginas do app |
+| tinta | `#16140F` | texto, botões e etiqueta do tempo |
+| amarelo | `#FFC629` | só para começar um tempo |
+| vermelho | `#C4281C` | só para tempo esgotado |
+
+## Letra
+
+Manrope 400, 600 e 700 no site. As peças do app (etiqueta, painel, alerta, câmera) usam a letra do sistema em peso 800, como o app.
+
+## A etiqueta do tempo
+
+Reproduz `PhotoTab` do app: fica no canto de baixo à esquerda da foto, só o canto de cima à direita é arredondado (18), tinta no tema claro e papel no escuro. Esgotado é vermelho com sino e sinal de mais. Pausado tem o símbolo de pausa e a foto escurecida. O formato do tempo é o do app: minutos a partir de 10, minutos e segundos abaixo disso. Se não couber, a letra diminui.
 
 ## Movimento
-`motion.js` usa Web Animations API e IntersectionObserver, sem biblioteca de runtime. Balões entram em sequência, mostram digitação e conduzem à confirmação. Traços conectam as etapas. A abertura tem flutuação finita, recorte tipográfico e paralaxe discreta da arte em dispositivos com ponteiro preciso. O método acompanha o progresso de leitura; a assinatura final aparece por recorte.
 
-Pausa global e repetição por conversa. Animações ficam suspensas fora da tela ou com a aba oculta. `prefers-reduced-motion` mostra o conteúdo completo, estático. Sem JavaScript, os textos, conversas e contatos continuam disponíveis. A rolagem é nativa.
+Só `transform` e `opacity`. As molas são as do app (espaço e toque), escritas como `linear()`. Fora da tela, com a aba escondida ou em pausa, os tempos e o sino param. Com "reduzir movimento", nada desliza nem balança; os números continuam mudando e o botão de pausa segue disponível. Sem JavaScript, o painel aparece parado e os comandos somem.
 
-## Páginas e conteúdo
-Inicial, WhatsApp e oferta compartilham identidade. A oferta incorporada do commit 0659f1d conserva integralmente o texto comercial aprovado; somente marcação semântica, recursos e caminhos foram ajustados. Não foram criados clientes, métricas, depoimentos ou preços.
+## Regras de texto
 
-## Contato
-Canais oficiais em contact-config.js: contato@expedire.com.br e https://x.com/getexpedire. Nenhum telefone comercial presumido. O formulário prepara uma mensagem no aplicativo do visitante; o download local do briefing é alternativo. Não há envio automático ou armazenamento remoto.
+Português do Brasil, pouco texto, palavras concretas. Sem preço, data de lançamento, "grátis", selo de loja ou promessa sobre dados além de "as fotos ficam só no aparelho".

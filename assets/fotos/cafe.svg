@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<filter id="blurcoffee"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="softcoffee"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="shadowcoffee"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="graincoffee"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="45"/><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.16 0"/></filter>
+<radialGradient id="vigcoffee" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.25"/></radialGradient>
+<linearGradient id="lightcoffee" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3d6" stop-opacity="0.12"/><stop offset="1" stop-color="#1a2440" stop-opacity="0.06"/></linearGradient>
+</defs>
+<defs><linearGradient id="f1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe9df"/><stop offset="1" stop-color="#d8cdbb"/></linearGradient><linearGradient id="f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9dde2"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#f1)"/><g filter="url(#blurcoffee)"><rect x="0" y="0" width="800" height="380" fill="#f6f2ea"/><rect x="90" y="60" width="260" height="280" fill="#cfe3f1"/><rect x="520" y="140" width="220" height="200" fill="#9ab58c"/></g>
+<rect y="560" width="800" height="440" fill="#b98a5c"/><g opacity=".18" stroke="#6a4322" stroke-width="5"><line x1="0" y1="700" x2="800" y2="690"/><line x1="0" y1="840" x2="800" y2="850"/></g>
+<ellipse cx="400" cy="850" rx="250" ry="40" fill="#000" opacity=".35" filter="url(#shadowcoffee)"/><ellipse cx="400" cy="840" rx="230" ry="44" fill="#f4f4f6"/>
+<path d="M230 470 h340 l-30 330 q-140 40 -280 0z" fill="url(#f2)"/><ellipse cx="400" cy="470" rx="170" ry="38" fill="#e9ebee"/><ellipse cx="400" cy="474" rx="150" ry="28" fill="#4a2a16"/><path d="M568 540 q120 0 100 110 q-14 80 -124 80" fill="none" stroke="#e3e6ea" stroke-width="36"/>
+<g fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".55" filter="url(#softcoffee)"><path d="M360 420 q-24 -50 10 -90 t0 -90"/><path d="M440 420 q24 -50 -8 -100"/></g>
+<rect width="800" height="1000" fill="url(#lightcoffee)"/>
+<rect width="800" height="1000" fill="url(#vigcoffee)"/>
+<rect width="800" height="1000" filter="url(#graincoffee)"/>
+</svg>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://expedire.com.br/</loc>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/foto-timer/</loc>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/foto-timer/privacidade/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/en/foto-timer/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/es/foto-timer/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/foto-timer/termos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/en/foto-timer/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/es/foto-timer/terminos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/whatsapp/</loc>
+  </url>
+</urlset>

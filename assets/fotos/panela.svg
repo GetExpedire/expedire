@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<filter id="blurpot"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="softpot"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="shadowpot"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="grainpot"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="24"/><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.16 0"/></filter>
+<radialGradient id="vigpot" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+<linearGradient id="lightpot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3d6" stop-opacity="0.24"/><stop offset="1" stop-color="#1a2440" stop-opacity="0.12"/></linearGradient>
+</defs>
+<defs><linearGradient id="p1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2e6cf"/><stop offset="1" stop-color="#d9c3a0"/></linearGradient><linearGradient id="p2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c9382c"/><stop offset="1" stop-color="#7d1d18"/></linearGradient><linearGradient id="p3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2c"/><stop offset="1" stop-color="#0f0f10"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#p1)"/><g filter="url(#blurpot)"><rect x="0" y="0" width="800" height="420" fill="#e9dcc2"/><rect x="60" y="90" width="150" height="260" fill="#7a9a5b"/><rect x="600" y="60" width="130" height="300" fill="#b9753d"/></g>
+<rect y="640" width="800" height="360" fill="url(#p3)"/><ellipse cx="400" cy="700" rx="260" ry="46" fill="#1c1c1d" stroke="#3a3a3c" stroke-width="10"/><ellipse cx="400" cy="700" rx="120" ry="20" fill="#ff7a2e" opacity=".7" filter="url(#softpot)"/>
+<rect x="190" y="430" width="420" height="260" rx="30" fill="url(#p2)"/><ellipse cx="400" cy="432" rx="210" ry="34" fill="#e04b3c"/><ellipse cx="400" cy="432" rx="185" ry="24" fill="#f4c66a"/><rect x="110" y="470" width="90" height="34" rx="17" fill="#22201f"/><rect x="600" y="470" width="90" height="34" rx="17" fill="#22201f"/>
+<g fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" opacity=".5" filter="url(#softpot)"><path d="M330 380 q-30 -60 10 -110 t0 -110"/><path d="M410 380 q30 -70 -10 -120 t10 -120"/><path d="M480 380 q-20 -50 15 -100"/></g>
+<rect width="800" height="1000" fill="url(#lightpot)"/>
+<rect width="800" height="1000" fill="url(#vigpot)"/>
+<rect width="800" height="1000" filter="url(#grainpot)"/>
+</svg>

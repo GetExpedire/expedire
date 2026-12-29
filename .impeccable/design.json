@@ -1,8 +1,0 @@
-{
-  "name": "Expedire",
-  "palette": {"ink":"#101815","deep":"#0b120f","gold":"#d5bc7f","patina":"#8cbbab","paper":"#eeeae1","text":"#efeee7","muted":"#adb9b0"},
-  "typography": {"display":"Manrope","body":"DM Sans","accent":"Fraunces"},
-  "layout": {"maxWidth":"1280px","mobileBreakpoint":"720px"},
-  "brandAssets": "assets/brand/",
-  "documentation": "DESIGN.md"
-}

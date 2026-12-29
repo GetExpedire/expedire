@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<filter id="blurwasher"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="softwasher"><feGaussianBlur stdDeviation="3"/></filter>
+<filter id="shadowwasher"><feGaussianBlur stdDeviation="22"/></filter>
+<filter id="grainwasher"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="45"/><feColorMatrix values="0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0 0.5  0 0 0 0.16 0"/></filter>
+<radialGradient id="vigwasher" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.45"/></radialGradient>
+<linearGradient id="lightwasher" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3d6" stop-opacity="0.24"/><stop offset="1" stop-color="#1a2440" stop-opacity="0.12"/></linearGradient>
+</defs>
+<defs><linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6ea"/><stop offset="1" stop-color="#b9c4cb"/></linearGradient><linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fafbfc"/><stop offset="1" stop-color="#d5dade"/></linearGradient><linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b4c6b"/><stop offset="1" stop-color="#0d1b2a"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#w1)"/><g filter="url(#blurwasher)"><rect x="0" y="0" width="800" height="300" fill="#c9d3d9"/><rect x="560" y="40" width="200" height="230" fill="#8fb0c4"/></g>
+<rect y="800" width="800" height="200" fill="#8a8f93"/><ellipse cx="400" cy="835" rx="300" ry="40" fill="#000" opacity=".35" filter="url(#shadowwasher)"/>
+<rect x="130" y="210" width="540" height="620" rx="26" fill="url(#w2)"/><rect x="130" y="210" width="540" height="110" rx="26" fill="#eceff1"/>
+<circle cx="210" cy="265" r="30" fill="#cfd6da"/><rect x="430" y="245" width="190" height="42" rx="8" fill="#1d2a33"/><g fill="#7fe3a0"><rect x="452" y="259" width="34" height="14" rx="4"/><rect x="496" y="259" width="14" height="14" rx="4" opacity=".55"/><rect x="520" y="259" width="14" height="14" rx="4" opacity=".55"/></g>
+<circle cx="400" cy="575" r="190" fill="#c3cacf"/><circle cx="400" cy="575" r="150" fill="url(#w3)"/><path d="M290 610 q60 -70 110 -10 t110 -20 v80 a150 150 0 0 1 -220 0z" fill="#e8734a" opacity=".85"/><path d="M300 520 a120 120 0 0 1 120 -80" stroke="#fff" stroke-width="12" fill="none" opacity=".35" stroke-linecap="round"/>
+<rect width="800" height="1000" fill="url(#lightwasher)"/>
+<rect width="800" height="1000" fill="url(#vigwasher)"/>
+<rect width="800" height="1000" filter="url(#grainwasher)"/>
+</svg>
