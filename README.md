@@ -13,7 +13,7 @@ Site da Expedire, estúdio brasileiro de aplicativos, em https://expedire.com.br
 ## Arquivos
 
 - `assets/site.css` e `assets/site.js`: tudo o que o site novo usa.
-- `assets/fotos/`: as fotos de exemplo, desenhadas em SVG.
+- `assets/fotos/`: fotos de exemplo, do Unsplash. Origem e autores em `assets/fotos/FONTES.md`.
 - `assets/fonts/`: Manrope em woff2, com a licença.
 - `assets/brand/`: `expedire-mark.png` é o original do logotipo; os outros tamanhos saem dele.
 - `assets/og/`: imagens de compartilhamento, 1200×630.

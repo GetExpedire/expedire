@@ -64,12 +64,13 @@
     const etiqueta = foto.querySelector('.etiqueta');
     etiqueta.style.fontSize = '';
     if (!etiqueta.clientWidth) return;
-    const sobra = etiqueta.scrollWidth / etiqueta.clientWidth;
+    const hora = etiqueta.querySelector('.hora');
+    const sobra = hora.scrollWidth / hora.clientWidth;
     if (sobra > 1) etiqueta.style.fontSize = `${Math.floor((parseFloat(getComputedStyle(etiqueta).fontSize) / sobra) * 10) / 10}px`;
   };
   const pintaFoto = (foto, resta) => {
     const texto = escreve(resta);
-    const alvo = foto.querySelector('.etiqueta span');
+    const alvo = foto.querySelector('.tempo');
     const estado = estadoDe(resta);
     const mudou = alvo.textContent.length !== texto.length || foto.dataset.estado !== estado;
     if (alvo.textContent !== texto) alvo.textContent = texto;
@@ -150,13 +151,18 @@
       en: { nova: 'New photo', acabou: 'Time’s up', encerrar: 'Finish', silenciar: 'Silence', mais: 'Add 5 minutes', vazio: 'Take a photo to start', fechar: 'Close', tirar: 'Take photo', minutos: 'Minutes', abrir: 'Time’s up' },
       es: { nova: 'Nueva foto', acabou: 'Se acabó el tiempo', encerrar: 'Terminar', silenciar: 'Silenciar', mais: '5 minutos más', vazio: 'Toma una foto para empezar', fechar: 'Cerrar', tirar: 'Tomar foto', minutos: 'Minutos', abrir: 'Se acabó el tiempo' },
     };
+    const NOMES = {
+      en: { maquina: 'Laundry', panela: 'Beans', esteira: 'Treadmill', carro: 'Parking', pizza: 'Pizza', cafe: 'Coffee', inflavel: 'Bouncer', bicicleta: 'Bike' },
+      es: { maquina: 'Ropa', panela: 'Frijoles', esteira: 'Cinta', carro: 'Parking', pizza: 'Pizza', cafe: 'Café', inflavel: 'Inflable', bicicleta: 'Bici' },
+    };
+    const nomeDe = (t) => NOMES[lingua]?.[t.foto] ?? t.nome;
     const DICAS = {
       inicio: 'Os tempos deste painel estão correndo. O primeiro acaba daqui a pouco.',
       alerta: 'O tempo acabou. Encerre, peça mais 5 minutos ou silencie.',
       depois: 'Aperte Nova foto para começar outro tempo.',
       camera: 'Escolha os minutos e aperte o botão amarelo.',
     };
-    const inicio = [...grade.querySelectorAll('.foto')].map((el) => ({ foto: el.dataset.foto, nome: el.querySelector('img').alt, resta: Number(el.dataset.resta) }));
+    const inicio = [...grade.querySelectorAll('.foto')].map((el) => ({ foto: el.dataset.foto, nome: el.querySelector('.nome').textContent, alt: el.querySelector('img').alt, resta: Number(el.dataset.resta) }));
     /** Na primeira vez o painel usa as fotos que já vieram na página, para nada piscar. */
     let prontas = [...grade.querySelectorAll('.foto')];
     const reserva = JSON.parse(raiz.dataset.reserva);
@@ -178,8 +184,9 @@
       el.dataset.estado = 'correndo';
       el.removeAttribute('data-resta');
       const img = el.querySelector('img');
-      img.src = `/assets/fotos/${t.foto}.svg`;
-      img.alt = t.nome;
+      img.src = `/assets/fotos/${t.foto}.webp`;
+      img.alt = t.alt;
+      el.querySelector('.nome').textContent = nomeDe(t);
       el.querySelector('.foto__abrir')?.remove();
       return el;
     }
@@ -252,7 +259,7 @@
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'foto__abrir';
-      b.setAttribute('aria-label', `${t.nome}: ${TEXTOS[lingua].abrir}`);
+      b.setAttribute('aria-label', `${nomeDe(t)}: ${TEXTOS[lingua].abrir}`);
       b.addEventListener('click', () => {
         fila = [t, ...fila.filter((outro) => outro !== t)];
         troca('alerta');
@@ -264,18 +271,19 @@
       const dentro = aparelho.contains(document.activeElement);
       if (nova === 'alerta') {
         const t = fila[0];
-        alerta.img.src = `/assets/fotos/${t.foto}.svg`;
-        alerta.img.alt = t.nome;
+        alerta.img.src = `/assets/fotos/${t.foto}.webp`;
+        alerta.img.alt = t.alt;
+        alerta.foto.querySelector('.nome').textContent = nomeDe(t);
         pintaFoto(alerta.foto, t.fim - grupo.agora());
-        aviso.textContent = `${t.nome}: ${TEXTOS[lingua].acabou}`;
+        aviso.textContent = `${nomeDe(t)}: ${TEXTOS[lingua].acabou}`;
         diz('alerta');
       }
       if (nova === 'camera') {
         const livre = reserva.filter((r) => !tempos.some((t) => t.foto === r.foto));
         const cena = (livre.length ? livre : reserva)[proxima % (livre.length || reserva.length)];
         camera.cena = cena;
-        camera.img.src = `/assets/fotos/${cena.foto}.svg`;
-        camera.img.alt = cena.nome;
+        camera.img.src = `/assets/fotos/${cena.foto}.webp`;
+        camera.img.alt = cena.alt;
         camera.etiqueta.hidden = true;
         marca(minutos);
         diz('camera');
@@ -326,7 +334,12 @@
       aparelho.lang = codigo;
       aparelho.querySelectorAll('[data-t]').forEach((el) => (el.textContent = t[el.dataset.t]));
       aparelho.querySelectorAll('[data-rotulo]').forEach((el) => el.setAttribute('aria-label', t[el.dataset.rotulo]));
-      tempos.forEach((tempo) => tempo.el.querySelector('.foto__abrir')?.setAttribute('aria-label', `${tempo.nome}: ${t.abrir}`));
+      tempos.forEach((tempo) => {
+        tempo.el.querySelector('.nome').textContent = nomeDe(tempo);
+        cabe(tempo.el);
+      });
+      if (fila[0]) alerta.foto.querySelector('.nome').textContent = nomeDe(fila[0]);
+      tempos.forEach((tempo) => tempo.el.querySelector('.foto__abrir')?.setAttribute('aria-label', `${nomeDe(tempo)}: ${t.abrir}`));
     }
 
     aparelho.querySelector('.nova').addEventListener('click', () => troca('camera'));
@@ -337,7 +350,7 @@
       ocupado = true;
       const novo = { ...camera.cena, fim: grupo.agora() + minutos * 60000 };
       proxima += 1;
-      camera.etiqueta.querySelector('span').textContent = `${minutos} min`;
+      camera.etiqueta.querySelector('.tempo').textContent = `${minutos} min`;
       camera.etiqueta.hidden = false;
       if (!calmo.matches) camera.clarao.animate([{ opacity: 0.85 }, { opacity: 0 }], { duration: 260, easing: 'ease-out' });
       setTimeout(

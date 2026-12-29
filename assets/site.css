@@ -313,9 +313,6 @@ html:not(.js) .so-js {
   left: 0;
   bottom: 0;
   max-width: calc(100% - var(--canto));
-  display: flex;
-  align-items: center;
-  gap: 0.25em;
   padding: 0.29em 0.58em 0.375em;
   border-top-right-radius: var(--canto-etiqueta, 18px);
   background: var(--etq-fundo, var(--tinta));
@@ -323,6 +320,17 @@ html:not(.js) .so-js {
   font: 800 var(--etq, 24px) / 1.15 var(--letra-app);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
+}
+.nome {
+  display: block;
+  overflow: hidden;
+  font: 600 var(--etq-nome, 14px) / 1.35 var(--letra-app);
+  text-overflow: ellipsis;
+}
+.hora {
+  display: flex;
+  align-items: center;
+  gap: 0.25em;
 }
 .etiqueta svg {
   display: none;
@@ -341,6 +349,7 @@ html:not(.js) .so-js {
 .foto--g {
   --etq: clamp(40px, 12cqi, 54px);
   --canto-etiqueta: 22px;
+  --etq-nome: clamp(16px, 4.4cqi, 20px);
   container-type: inline-size;
 }
 .foto--g > .etiqueta {
@@ -351,7 +360,6 @@ html:not(.js) .so-js {
   --etq: 17px;
 }
 .foto--p > .etiqueta {
-  gap: 3px;
   padding: 4px 8px 6px 9px;
 }
 .i-sino,
@@ -831,7 +839,6 @@ html:not(.js) .so-js {
   aspect-ratio: 1;
 }
 .grade[data-forma="tres"] .etiqueta {
-  gap: 3px;
   padding: 4px 8px 6px 9px;
 }
 .foto__abrir {
@@ -1073,10 +1080,6 @@ html:not(.js) .so-js {
   display: grid;
   gap: 12px;
   align-content: start;
-}
-.usos p {
-  font-weight: 600;
-  line-height: 1.3;
 }
 @media (max-width: 859px) {
   .usos-rolo {
