@@ -1,4 +1,4 @@
-/* Expedire. Preto e ouro são do estúdio; papel, tinta, amarelo e vermelho são do Foto Timer. */
+/* Expedire. O site é preto, branco e cinza neutro; as cores que aparecem são dos aplicativos. */
 
 @font-face {
   font-family: Manrope;
@@ -35,11 +35,10 @@
 }
 
 :root {
-  --laca: #111815;
-  --ouro: #d6b974;
-  --papel: #f5f2ec;
-  --tinta: #16140f;
-  --base: #e7e2d8;
+  --preto: #0f0f0f;
+  --claro: #f4f4f4;
+  --tinta: #111;
+  --base: #e4e4e4;
   --amarelo: #ffc629;
   --vermelho: #c4281c;
   --letra: Manrope, "Manrope Reserva", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -83,23 +82,21 @@ body {
   color: var(--texto);
   overflow-wrap: break-word;
 }
-.papel,
+.claro,
 .vitrine {
-  --fundo: var(--papel);
+  --fundo: var(--claro);
   --texto: var(--tinta);
-  --apoio: #5a554a;
-  --linha: rgba(22, 20, 15, 0.16);
+  --apoio: #5c5c5c;
+  --linha: rgba(0, 0, 0, 0.16);
   --foco: var(--tinta);
-  --ponto: #8a6a1c;
 }
-.laca,
+.preto,
 .rodape {
-  --fundo: var(--laca);
-  --texto: var(--papel);
-  --apoio: #b9b3a6;
-  --linha: rgba(245, 242, 236, 0.16);
-  --foco: var(--ouro);
-  --ponto: var(--ouro);
+  --fundo: var(--preto);
+  --texto: var(--claro);
+  --apoio: #b4b4b4;
+  --linha: rgba(255, 255, 255, 0.16);
+  --foco: #fff;
 }
 img,
 svg {
@@ -185,27 +182,7 @@ html:not(.js) .so-js {
 .marca {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   min-height: 44px;
-  font-size: 1.375rem;
-  font-weight: 700;
-  letter-spacing: -0.035em;
-  text-decoration: none;
-}
-.marca img {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-}
-/* Sobre a laca o quadrado some e fica só o E: puxa para alinhar a letra com a coluna. */
-.laca .topo .marca img,
-.rodape .marca img {
-  margin-left: -6px;
-  margin-right: -4px;
-}
-.marca b {
-  font-weight: inherit;
-  color: var(--ponto);
 }
 .topo nav {
   display: flex;
@@ -316,7 +293,7 @@ html:not(.js) .so-js {
   padding: 0.29em 0.58em 0.375em;
   border-top-right-radius: var(--canto-etiqueta, 18px);
   background: var(--etq-fundo, var(--tinta));
-  color: var(--etq-letra, var(--papel));
+  color: var(--etq-letra, var(--claro));
   font: 800 var(--etq, 24px) / 1.15 var(--letra-app);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
@@ -527,7 +504,7 @@ html:not(.js) .so-js {
   background: var(--fundo);
   color: var(--texto);
 }
-.laca .rodape {
+.preto .rodape {
   margin-top: clamp(56px, 8vw, 112px);
   border-top: 1px solid var(--linha);
 }
@@ -547,7 +524,6 @@ html:not(.js) .so-js {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  text-decoration-color: var(--ouro);
   text-decoration-thickness: max(2px, 0.06em);
   text-underline-offset: 0.16em;
 }
@@ -750,14 +726,14 @@ html:not(.js) .so-js {
 
 /* O aparelho da demonstração */
 .aparelho {
-  --a-fundo: var(--papel);
-  --a-texto: var(--tinta);
+  --a-fundo: #f5f2ec;
+  --a-texto: #16140f;
   --a-base: #e7e2d8;
-  --a-primario: var(--tinta);
-  --a-no-primario: var(--papel);
-  --etq-fundo: var(--tinta);
-  --etq-letra: var(--papel);
-  --foco: var(--tinta);
+  --a-primario: #16140f;
+  --a-no-primario: #f5f2ec;
+  --etq-fundo: #16140f;
+  --etq-letra: #f5f2ec;
+  --foco: #16140f;
   position: relative;
   width: min(100%, 372px);
   aspect-ratio: 372 / 690;
