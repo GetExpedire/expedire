@@ -1,4 +1,5 @@
 {
+ "app_nome": "Photo Timer",
  "idioma": "English",
  "ogLocale": "en_US",
  "tempo": { "min": "{n} min", "h": "{n} h", "hm": "{h} h {m}" },
@@ -17,23 +18,23 @@
  },
  "inicio": {
   "titulo": "Expedire, Brazilian app studio",
-  "descricao": "Expedire is a Brazilian app studio. Our first app is Foto Timer: take a photo and it becomes a timer. Coming soon to Android.",
+  "descricao": "Expedire is a Brazilian app studio. Our first app is Photo Timer: take a photo and it becomes a timer. Coming soon to Android.",
   "h1": "Expedire is a Brazilian app&nbsp;studio.",
-  "sub": "Our first app is called Foto Timer.",
+  "sub": "Our first app is called Photo Timer.",
   "frase": "Take a photo and it becomes a timer.",
   "embreve": "Coming soon to Android",
   "ver": "See it working",
   "ogTitulo": "A Brazilian app studio.",
-  "ogAlt": "The Expedire name next to the yellow Foto Timer block, with photos showing their time"
+  "ogAlt": "The Expedire name next to the yellow Photo Timer block, with photos showing their time"
  },
  "app": {
-  "titulo": "Foto Timer: multiple timers with photos",
+  "titulo": "Photo Timer: run multiple timers at once",
   "descricao": "Take a photo and it becomes a timer. Run multiple timers at once, tell them apart by the picture, and get an alarm even with the screen locked. Coming soon to Android.",
-  "complemento": "multiple photo timers",
+  "complemento": "multiple timers at once",
   "frase": "Take a photo and it becomes a&nbsp;timer.",
   "apoio": "Keep several timers running at once, each one recognised by its photo. When one ends, the alarm rings, even with the screen locked.",
   "avisoAlarme": "The alarm depends on your device. Test it before you rely on it, and do not use the app as your only safeguard when a delay could cause harm.",
-  "painel": "Foto Timer panel", "tema": "Theme", "claro": "Light", "escuro": "Dark", "idioma": "Language",
+  "painel": "Photo Timer panel", "tema": "Theme", "claro": "Light", "escuro": "Dark", "idioma": "Language",
   "pausarTempos": "Pause the timers", "recomecar": "Start over",
   "usos": "For anything that has a time to be&nbsp;done.",
   "perguntas": "Questions",
@@ -44,7 +45,7 @@
    ["Where do my photos go?", "They stay on your device. Expedire does not receive them."],
    ["When is it out, and for which phones?", "Soon, for Android 7 or newer."]
   ],
-  "ogAlt": "Four photos on the Foto Timer panel, each with its time written at the bottom",
+  "ogAlt": "Four photos on the Photo Timer panel, each with its time written at the bottom",
   "dicas": {
    "inicio": "These timers are really running. The first one ends in a moment.",
    "alerta": "Time’s up. Finish it, add 5 minutes or silence it.",
@@ -53,6 +54,6 @@
   }
  },
  "painel": { "nova": "New photo", "acabou": "Time’s up", "encerrar": "Finish", "silenciar": "Silence", "maisCurto": "+5 min", "vazio": "Take a photo to start", "fechar": "Close", "tirar": "Take photo", "minutos": "Minutes" },
- "legal": { "privacidade": "Privacy Policy for Foto Timer, an app by Expedire.", "termos": "Terms of Use for Foto Timer, an app by Expedire." },
+ "legal": { "privacidade": "Privacy Policy for Photo Timer, an app by Expedire.", "termos": "Terms of Use for Photo Timer, an app by Expedire." },
  "marcadores": {"razaoSocial":"[LEGAL NAME OF THE BUSINESS]","cnpj":"[CNPJ NUMBER]","endereco":"[BUSINESS ADDRESS]","data":"[FILL IN: publication date]"}
 }

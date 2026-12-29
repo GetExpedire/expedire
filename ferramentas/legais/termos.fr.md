@@ -1,8 +1,8 @@
-# Foto Timer : Conditions d’utilisation
+# Photo Timer : Conditions d’utilisation
 
 Mises à jour le [À COMPLÉTER : date de publication]
 
-Ces conditions sont le contrat entre vous et Expedire{{, nom commercial de [RAISON SOCIALE DE L’ENTREPRISE]}}{{, numéro fiscal brésilien (CNPJ) [NUMÉRO DE CNPJ]}}{{, dont l’adresse est [ADRESSE PROFESSIONNELLE]}}, Brésil, e-mail contato@expedire.com.br. Elles concernent l’application Foto Timer. En installant et en utilisant l’application, vous les acceptez. Si vous n’êtes pas d’accord, n’utilisez pas l’application.
+Ces conditions sont le contrat entre vous et Expedire{{, nom commercial de [RAISON SOCIALE DE L’ENTREPRISE]}}{{, numéro fiscal brésilien (CNPJ) [NUMÉRO DE CNPJ]}}{{, dont l’adresse est [ADRESSE PROFESSIONNELLE]}}, Brésil, e-mail contato@expedire.com.br. Elles concernent l’application Photo Timer (« Foto Timer » en portugais et en espagnol). En installant et en utilisant l’application, vous les acceptez. Si vous n’êtes pas d’accord, n’utilisez pas l’application.
 
 ## L’essentiel
 
@@ -13,7 +13,7 @@ Ces conditions sont le contrat entre vous et Expedire{{, nom commercial de [RAIS
 
 ## Ce que fait l’application
 
-Foto Timer fait tourner plusieurs minuteurs en même temps, chacun identifié par une photo, et fait sonner une alarme à la fin de chacun.
+Photo Timer fait tourner plusieurs minuteurs en même temps, chacun identifié par une photo, et fait sonner une alarme à la fin de chacun.
 
 ## L’alarme peut ne pas fonctionner
 
@@ -51,7 +51,7 @@ Questions, réclamations et annulation : contato@expedire.com.br. Nous répondon
 
 ## Qui peut l’utiliser
 
-Foto Timer est conçue pour les adultes. Seules les personnes de 18 ans ou plus peuvent s’abonner.
+Photo Timer est conçue pour les adultes. Seules les personnes de 18 ans ou plus peuvent s’abonner.
 
 ## Publicités
 

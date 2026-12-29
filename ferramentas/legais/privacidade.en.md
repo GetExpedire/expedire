@@ -1,12 +1,12 @@
-# Foto Timer: Privacy Policy
+# Photo Timer: Privacy Policy
 
 Updated [FILL IN: publication date]
 
-This policy covers the Foto Timer app for Android and the website expedire.com.br. It explains what data is used, by whom, why, and what you can do about it.
+This policy covers the Photo Timer app (“Foto Timer” in Portuguese and Spanish) for Android and the website expedire.com.br. It explains what data is used, by whom, why, and what you can do about it.
 
 ## Who is responsible
 
-Foto Timer is published by Expedire{{, the trading name of [LEGAL NAME OF THE BUSINESS]}}{{, Brazilian tax ID (CNPJ) [CNPJ NUMBER]}}{{, located at [BUSINESS ADDRESS]}}, Brazil. It is the controller of the data described here.
+Photo Timer is published by Expedire{{, the trading name of [LEGAL NAME OF THE BUSINESS]}}{{, Brazilian tax ID (CNPJ) [CNPJ NUMBER]}}{{, located at [BUSINESS ADDRESS]}}, Brazil. It is the controller of the data described here.
 
 Contact for any privacy matter: contato@expedire.com.br. We reply within 15 days. The person in charge of data protection is the owner of Expedire, at the same address.
 
@@ -105,7 +105,7 @@ You can also complain to Brazil's data protection authority (ANPD), at gov.br/an
 
 ## Children and teenagers
 
-Foto Timer was made for adults and is not directed at children. We do not knowingly collect data from children or teenagers, and ads are never personalized.
+Photo Timer was made for adults and is not directed at children. We do not knowingly collect data from children or teenagers, and ads are never personalized.
 
 If you photograph someone else, ask for permission; for a child or teenager, ask their parent or guardian. The photo stays only on your device and is your responsibility.
 

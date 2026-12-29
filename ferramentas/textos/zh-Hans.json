@@ -1,4 +1,5 @@
 {
+ "app_nome": "照片计时器",
  "idioma": "简体中文",
  "ogLocale": "zh_CN",
  "tempo": { "min": "{n} 分钟", "h": "{n} 小时", "hm": "{h}时{m}" },
@@ -17,23 +18,23 @@
  },
  "inicio": {
   "titulo": "Expedire｜巴西应用工作室",
-  "descricao": "Expedire 是一家巴西应用工作室。第一款应用是 Foto Timer：拍张照片，它就变成计时器。即将登陆 Android。",
+  "descricao": "Expedire 是一家巴西应用工作室。第一款应用是照片计时器：拍张照片，它就变成计时器。即将登陆 Android。",
   "h1": "Expedire 是一家<wbr>巴西<wbr>应用工作室。",
-  "sub": "第一款应用叫 Foto Timer。",
+  "sub": "第一款应用叫照片计时器。",
   "frase": "拍张照片，<wbr>它就变成<wbr>计时器。",
   "embreve": "即将登陆 Android",
   "ver": "看看效果",
   "ogTitulo": "巴西<wbr>应用工作室。",
-  "ogAlt": "Expedire 的名字和 Foto Timer 的黄色区块，照片上写着各自的时间"
+  "ogAlt": "Expedire 的名字和照片计时器的黄色区块，照片上写着各自的时间"
  },
  "app": {
-  "titulo": "Foto Timer：拍照就计时，多个计时器同时运行",
+  "titulo": "照片计时器：拍照就计时，多个计时器同时运行",
   "descricao": "拍张照片，它就变成计时器。多个计时器同时运行，看照片就分得清，锁屏时闹钟照样响。即将登陆 Android。",
-  "complemento": "拍照计时器",
+  "complemento": "多个计时器同时运行",
   "frase": "拍张照片，<wbr>它就变成<wbr>计时器。",
   "apoio": "可以同时开多个计时器，看照片就知道是哪一个。时间一到，闹钟就响，锁屏时也一样。",
   "avisoAlarme": "闹钟依赖你的设备。使用前请先测试；如果延误可能造成损害，不要把本应用当作唯一的保障。",
-  "painel": "Foto Timer 界面", "tema": "主题", "claro": "浅色", "escuro": "深色", "idioma": "语言",
+  "painel": "照片计时器界面", "tema": "主题", "claro": "浅色", "escuro": "深色", "idioma": "语言",
   "pausarTempos": "暂停计时", "recomecar": "重新开始",
   "usos": "凡是<wbr>到点要处理的事，<wbr>都能用。",
   "perguntas": "常见问题",
@@ -44,7 +45,7 @@
    ["照片会传到哪里？", "只保存在你的手机里，Expedire 不会收到任何照片。"],
    ["什么时候发布？支持哪些手机？", "即将发布，支持 Android 7 及更高版本。"]
   ],
-  "ogAlt": "Foto Timer 界面上的四张照片，底部写着各自的时间",
+  "ogAlt": "照片计时器界面上的四张照片，底部写着各自的时间",
   "dicas": {
    "inicio": "这里的计时器是真的在走，第一个马上就到时间。",
    "alerta": "时间到。可以结束、加 5 分钟，或静音。",
@@ -53,6 +54,6 @@
   }
  },
  "painel": { "nova": "拍新照片", "acabou": "时间到", "encerrar": "结束", "silenciar": "静音", "maisCurto": "+5 分钟", "vazio": "拍张照片，开始计时", "fechar": "关闭", "tirar": "拍照", "minutos": "分钟" },
- "legal": { "privacidade": "Expedire 应用 Foto Timer 的隐私政策。", "termos": "Expedire 应用 Foto Timer 的使用条款。" },
+ "legal": { "privacidade": "Expedire 应用照片计时器的隐私政策。", "termos": "Expedire 应用照片计时器的使用条款。" },
  "marcadores": {"razaoSocial":"[经营者的法定名称]","cnpj":"[CNPJ 号码]","endereco":"[营业地址]","data":"[填写：发布日期]"}
 }

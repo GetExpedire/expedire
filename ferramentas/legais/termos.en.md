@@ -1,8 +1,8 @@
-# Foto Timer: Terms of Use
+# Photo Timer: Terms of Use
 
 Updated [FILL IN: publication date]
 
-These terms are the contract between you and Expedire{{, the trading name of [LEGAL NAME OF THE BUSINESS]}}{{, Brazilian tax ID (CNPJ) [CNPJ NUMBER]}}{{, located at [BUSINESS ADDRESS]}}, Brazil, email contato@expedire.com.br. They cover the Foto Timer app. By installing and using the app, you agree to them. If you do not agree, do not use the app.
+These terms are the contract between you and Expedire{{, the trading name of [LEGAL NAME OF THE BUSINESS]}}{{, Brazilian tax ID (CNPJ) [CNPJ NUMBER]}}{{, located at [BUSINESS ADDRESS]}}, Brazil, email contato@expedire.com.br. They cover the Photo Timer app (“Foto Timer” in Portuguese and Spanish). By installing and using the app, you agree to them. If you do not agree, do not use the app.
 
 ## What matters most
 
@@ -13,7 +13,7 @@ These terms are the contract between you and Expedire{{, the trading name of [LE
 
 ## What the app does
 
-Foto Timer runs several timers at once, each identified by a photo, and rings an alarm when each one ends.
+Photo Timer runs several timers at once, each identified by a photo, and rings an alarm when each one ends.
 
 ## The alarm may fail
 
@@ -51,7 +51,7 @@ Questions, complaints and cancellation: contato@expedire.com.br. We reply within
 
 ## Who can use it
 
-Foto Timer was made for adults. Only people aged 18 or older may subscribe.
+Photo Timer was made for adults. Only people aged 18 or older may subscribe.
 
 ## Ads
 

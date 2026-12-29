@@ -1,4 +1,5 @@
 {
+ "app_nome": "Foto Timer",
  "idioma": "Español",
  "ogLocale": "es_LA",
  "tempo": { "min": "{n} min", "h": "{n} h", "hm": "{h} h {m}" },

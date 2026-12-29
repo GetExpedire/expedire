@@ -1,12 +1,12 @@
-# Foto Timer : Politique de confidentialité
+# Photo Timer : Politique de confidentialité
 
 Mise à jour le [À COMPLÉTER : date de publication]
 
-Cette politique concerne l’application Foto Timer pour Android et le site expedire.com.br. Elle explique quelles données sont utilisées, par qui, pourquoi, et ce que vous pouvez faire.
+Cette politique concerne l’application Photo Timer (« Foto Timer » en portugais et en espagnol) pour Android et le site expedire.com.br. Elle explique quelles données sont utilisées, par qui, pourquoi, et ce que vous pouvez faire.
 
 ## Qui est responsable
 
-Foto Timer est publiée par Expedire{{, nom commercial de [RAISON SOCIALE DE L’ENTREPRISE]}}{{, numéro fiscal brésilien (CNPJ) [NUMÉRO DE CNPJ]}}{{, dont l’adresse est [ADRESSE PROFESSIONNELLE]}}, Brésil. Elle est responsable du traitement des données décrites ici.
+Photo Timer est publiée par Expedire{{, nom commercial de [RAISON SOCIALE DE L’ENTREPRISE]}}{{, numéro fiscal brésilien (CNPJ) [NUMÉRO DE CNPJ]}}{{, dont l’adresse est [ADRESSE PROFESSIONNELLE]}}, Brésil. Elle est responsable du traitement des données décrites ici.
 
 Contact pour toute question de confidentialité : contato@expedire.com.br. Nous répondons sous 15 jours. La personne responsable de la protection des renseignements personnels est le propriétaire d’Expedire, à cette même adresse.
 
@@ -105,7 +105,7 @@ Vous pouvez aussi saisir l’autorité brésilienne de protection des données (
 
 ## Enfants et adolescents
 
-Foto Timer est conçue pour les adultes et ne s’adresse pas aux enfants. Nous ne collectons pas sciemment les données d’enfants ou d’adolescents, et les publicités ne sont jamais personnalisées.
+Photo Timer est conçue pour les adultes et ne s’adresse pas aux enfants. Nous ne collectons pas sciemment les données d’enfants ou d’adolescents, et les publicités ne sont jamais personnalisées.
 
 Si vous photographiez une autre personne, demandez-lui son accord ; pour un enfant ou un adolescent, demandez-le à son parent ou responsable. La photo reste uniquement sur votre appareil et relève de votre responsabilité.
 

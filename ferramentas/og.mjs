@@ -40,7 +40,7 @@ function desenho(tipo, i) {
   const corpo =
     tipo === 'app'
       ? `<div class="caixa tudo"></div>
-<div class="caixa nome-app"><img src="/assets/foto-timer/icone-192.png" alt="">Foto Timer</div>
+<div class="caixa nome-app"><img src="/assets/foto-timer/icone-192.png" alt="">${t.app_nome}</div>
 <div class="caixa dizer" style="top:180px;height:310px;justify-content:center"><h1 data-cabe>${t.inicio.frase}</h1></div>
 <p class="caixa" style="left:75px;top:506px;margin:0;font-size:28px;font-weight:600;color:#4a3e0c">${t.inicio.embreve}</p>
 <div class="caixa quatro">${curto(['maquina', -7]).replace('data-estado="correndo"', 'data-estado="acabou"').replace(/<span class="tempo">[^<]*</, '<span class="tempo">+0:07<')}${curto(['pizza', 270])}${curto(['esteira', 720])}${curto(['carro', 2040])}</div>`

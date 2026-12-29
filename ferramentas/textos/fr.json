@@ -1,4 +1,5 @@
 {
+ "app_nome": "Photo Timer",
  "idioma": "Français",
  "ogLocale": "fr_FR",
  "tempo": { "min": "{n} min", "h": "{n} h", "hm": "{h} h {m}" },
@@ -17,23 +18,23 @@
  },
  "inicio": {
   "titulo": "Expedire, studio d’applications brésilien",
-  "descricao": "Expedire est un studio d’applications brésilien. Notre première, Foto Timer : vous prenez une photo, elle devient un minuteur. Bientôt sur Android.",
+  "descricao": "Expedire est un studio d’applications brésilien. Notre première, Photo Timer : vous prenez une photo, elle devient un minuteur. Bientôt sur Android.",
   "h1": "Expedire est un studio d’applications brésilien.",
-  "sub": "La première s’appelle Foto Timer.",
+  "sub": "La première s’appelle Photo Timer.",
   "frase": "Prenez une photo, elle devient un minuteur.",
   "embreve": "Bientôt sur Android",
   "ver": "Voir en action",
   "ogTitulo": "Studio d’applications brésilien.",
-  "ogAlt": "Le nom Expedire à côté du bloc jaune de Foto Timer, avec des photos et leur temps"
+  "ogAlt": "Le nom Expedire à côté du bloc jaune de Photo Timer, avec des photos et leur temps"
  },
  "app": {
-  "titulo": "Foto Timer : plusieurs minuteurs avec photo",
+  "titulo": "Photo Timer : plusieurs minuteurs à la fois",
   "descricao": "Prenez une photo, elle devient un minuteur. Plusieurs en même temps, chacun reconnu à sa photo, avec une alarme même écran verrouillé. Bientôt sur Android.",
-  "complemento": "plusieurs minuteurs photo",
+  "complemento": "plusieurs minuteurs à la fois",
   "frase": "Prenez une photo, elle devient un&nbsp;minuteur.",
   "apoio": "Lancez plusieurs minuteurs en même temps, chacun reconnu à sa photo. Quand l’un se termine, l’alarme sonne, même écran verrouillé.",
   "avisoAlarme": "L’alarme dépend de votre appareil. Testez-la avant de compter sur elle et n’utilisez pas l’application comme seule protection lorsqu’un retard peut causer un dommage.",
-  "painel": "Écran de Foto Timer", "tema": "Thème", "claro": "Clair", "escuro": "Sombre", "idioma": "Langue",
+  "painel": "Écran de Photo Timer", "tema": "Thème", "claro": "Clair", "escuro": "Sombre", "idioma": "Langue",
   "pausarTempos": "Mettre en pause", "recomecar": "Recommencer",
   "usos": "Pour tout ce qui a une heure de&nbsp;fin.",
   "perguntas": "Questions",
@@ -44,7 +45,7 @@
    ["Où vont les photos ?", "Elles restent sur votre appareil. Expedire n’en reçoit aucune."],
    ["Quand sort-elle, et sur quels téléphones ?", "Bientôt, sur Android 7 ou plus récent."]
   ],
-  "ogAlt": "Quatre photos sur l’écran de Foto Timer, chacune avec son temps en bas",
+  "ogAlt": "Quatre photos sur l’écran de Photo Timer, chacune avec son temps en bas",
   "dicas": {
    "inicio": "Les minuteurs de cet écran tournent vraiment. Le premier se termine bientôt.",
    "alerta": "Temps écoulé. Terminez, ajoutez 5 minutes ou coupez le son.",
@@ -53,6 +54,6 @@
   }
  },
  "painel": { "nova": "Nouvelle photo", "acabou": "Temps écoulé", "encerrar": "Terminer", "silenciar": "Couper le son", "maisCurto": "+5 min", "vazio": "Prenez une photo pour commencer", "fechar": "Fermer", "tirar": "Prendre la photo", "minutos": "Minutes" },
- "legal": { "privacidade": "Politique de confidentialité de Foto Timer, une application d’Expedire.", "termos": "Conditions d’utilisation de Foto Timer, une application d’Expedire." },
+ "legal": { "privacidade": "Politique de confidentialité de Photo Timer, une application d’Expedire.", "termos": "Conditions d’utilisation de Photo Timer, une application d’Expedire." },
  "marcadores": {"razaoSocial":"[RAISON SOCIALE DE L’ENTREPRISE]","cnpj":"[NUMÉRO DE CNPJ]","endereco":"[ADRESSE PROFESSIONNELLE]","data":"[À COMPLÉTER : date de publication]"}
 }

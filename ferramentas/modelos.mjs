@@ -66,7 +66,7 @@ export function topo(t, i, { logo, atual = false }) {
   return `<header class="topo miolo">
 <a class="marca" href="${raiz(i)}" aria-label="${atributo(c.marca)}"><svg viewBox="0 0 4032 1202" width="114" height="34" fill="currentColor" aria-hidden="true"><path id="nome" d="${logo}"/></svg></a>
 <nav aria-label="${atributo(c.principal)}">
-<a href="${caminho('app', i)}"${atual ? ' aria-current="page"' : ''}>Foto Timer</a>
+<a href="${caminho('app', i)}"${atual ? ' aria-current="page"' : ''}>${t.app_nome}</a>
 <a class="some-estreito" href="#contato">${c.contato}</a>
 </nav>
 <button class="tema so-js" type="button" data-modo aria-pressed="false" aria-label="${atributo(c.modoEscuro)}">${svg('i-lua', '<path d="M19.4 14.3A8 8 0 0 1 9.7 4.6a8 8 0 1 0 9.7 9.7z"/>')}${svg('i-sol', '<circle cx="12" cy="12" r="3.8"/><path d="M12 2.9v2M12 19.1v2M2.9 12h2M19.1 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/>')}</button>
@@ -103,7 +103,7 @@ export function rodape(t, i, { textos, tipo, empresa }) {
 <a class="marca" href="${raiz(i)}" aria-label="${atributo(c.marca)}"><svg viewBox="0 0 4032 1202" width="114" height="34" fill="currentColor" aria-hidden="true"><use href="#nome"/></svg></a>
 <nav aria-label="${atributo(c.rodape)}">
 <ul>
-<li><a href="${caminho('app', i)}">Foto Timer</a></li>
+<li><a href="${caminho('app', i)}">${t.app_nome}</a></li>
 <li><a href="${caminho('privacidade', i)}">${c.privacidade}</a></li>
 <li><a href="${caminho('termos', i)}">${c.termos}</a></li>
 </ul>
@@ -219,7 +219,7 @@ ${coluna('sobe', [['cafe', 720], ['inflavel', 1200], ['maquina', 200], ['bicicle
 ${coluna('desce', [['pizza', 495], ['carro', 2040], ['panela', 270], ['esteira', 900]])}
 </div>
 <div class="vitrine__texto">
-<div class="vitrine__nome"><img src="/assets/foto-timer/icone-192.png" width="76" height="76" alt=""><h2 id="ft">Foto Timer</h2></div>
+<div class="vitrine__nome"><img src="/assets/foto-timer/icone-192.png" width="76" height="76" alt=""><h2 id="ft">${t.app_nome}</h2></div>
 <p class="vitrine__frase">${h.frase}</p>
 <p class="embreve">${h.embreve}</p>
 <div class="vitrine__acoes">
@@ -246,7 +246,7 @@ export function app({ t, i, textos, logo, empresa }) {
     '@graph': [
       {
         '@type': 'MobileApplication',
-        name: 'Foto Timer',
+        name: t.app_nome,
         url,
         description: a.descricao,
         image: `${SITE}/assets/foto-timer/icone-192.png`,
@@ -259,7 +259,7 @@ export function app({ t, i, textos, logo, empresa }) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Expedire', item: SITE + caminho('inicio', i) },
-          { '@type': 'ListItem', position: 2, name: 'Foto Timer', item: url },
+          { '@type': 'ListItem', position: 2, name: t.app_nome, item: url },
         ],
       },
     ],
@@ -278,7 +278,7 @@ export function app({ t, i, textos, logo, empresa }) {
 <div class="miolo">
 <section class="palco amarelo" data-painel data-reserva="${RESERVA.join(' ')}" data-dicas="${atributo(JSON.stringify(a.dicas))}">
 <div class="palco__texto">
-<h1 class="palco__nome"><img src="/assets/foto-timer/icone-192.png" width="44" height="44" alt="">Foto Timer <span class="palco__complemento">${a.complemento}</span></h1>
+<h1 class="palco__nome"><img src="/assets/foto-timer/icone-192.png" width="44" height="44" alt="">${t.app_nome} <span class="palco__complemento">${a.complemento}</span></h1>
 <p class="palco__frase">${a.frase}</p>
 <p class="palco__apoio">${a.apoio}</p>
 <p class="palco__aviso">${a.avisoAlarme}</p>
@@ -288,7 +288,7 @@ export function app({ t, i, textos, logo, empresa }) {
 <div class="palco__demo">
 <div class="aparelho" lang="${i.codigo}" role="group" aria-label="${atributo(a.painel)}">
 <div class="tela painel">
-<div class="painel__topo"><strong>Foto Timer</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="8.3" stroke-width="3" stroke-dasharray="3.4 3.119" stroke-dashoffset="1.7"/><circle cx="12" cy="12" r="5.3" stroke-width="3.4"/></svg></div>
+<div class="painel__topo"><strong>${t.app_nome}</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="8.3" stroke-width="3" stroke-dasharray="3.4 3.119" stroke-dashoffset="1.7"/><circle cx="12" cy="12" r="5.3" stroke-width="3.4"/></svg></div>
 <div class="grade" role="list" data-n="4" data-forma="alta">
 ${PAINEL.map((f, n) => foto(t, f, { ...curtos, item: true, primeira: n < 2 })).join('\n')}
 </div>
@@ -373,7 +373,7 @@ export function legal({ t, i, textos, logo, empresa }, tipo, { titulo, data, cor
   const sobrou = (quando + texto).replace(/<mark>[^<]*<\/mark>/g, '').match(/\[[^\]]*\]/);
   if (sobrou) throw new Error(`${tipo}.${i.codigo}.md: marcador desconhecido ${sobrou[0]}`);
   const main = `<main id="conteudo" class="miolo leitura">
-<a class="fio volta" href="${caminho('app', i)}">${svg('', '<path d="M19.5 12h-15M11 5.5 4.5 12l6.5 6.5"/>')}Foto Timer</a>
+<a class="fio volta" href="${caminho('app', i)}">${svg('', '<path d="M19.5 12h-15M11 5.5 4.5 12l6.5 6.5"/>')}${t.app_nome}</a>
 <h1>${titulo}</h1>
 <p class="leitura__data">${quando}</p>
 <nav class="idiomas" aria-label="${atributo(t.app.idioma)}">
@@ -383,6 +383,6 @@ ${IDIOMAS.map((o) => `<a href="${caminho(tipo, o)}" lang="${o.codigo}"${o === i 
 ${texto}
 </div>
 </main>`;
-  const head = cabeca({ t, i, textos, tipo, titulo: `${titulo} | Foto Timer`, descricao: t.legal[tipo], ogAlt: t.app.ogAlt, pesos: [700, 400] });
+  const head = cabeca({ t, i, textos, tipo, titulo: `${titulo} | ${t.app_nome}`, descricao: t.legal[tipo], ogAlt: t.app.ogAlt, pesos: [700, 400] });
   return pagina({ head, t, i, textos, logo, empresa, tipo, main });
 }

@@ -1,4 +1,5 @@
 {
+ "app_nome": "照片計時器",
  "idioma": "繁體中文",
  "ogLocale": "zh_TW",
  "tempo": { "min": "{n} 分鐘", "h": "{n} 小時", "hm": "{h}時{m}" },
@@ -17,23 +18,23 @@
  },
  "inicio": {
   "titulo": "Expedire｜巴西 App 工作室",
-  "descricao": "Expedire 是一間巴西 App 工作室。第一款 App 是 Foto Timer：拍張照片，它就變成計時器。即將在 Android 推出。",
+  "descricao": "Expedire 是一間巴西 App 工作室。第一款 App 是照片計時器：拍張照片，它就變成計時器。即將在 Android 推出。",
   "h1": "Expedire 是一間<wbr>巴西<wbr>App 工作室。",
-  "sub": "第一款 App 叫 Foto Timer。",
+  "sub": "第一款 App 叫照片計時器。",
   "frase": "拍張照片，<wbr>它就變成<wbr>計時器。",
   "embreve": "即將在 Android 推出",
   "ver": "看看實際操作",
   "ogTitulo": "巴西<wbr>App 工作室。",
-  "ogAlt": "Expedire 的名稱和 Foto Timer 的黃色區塊，照片上寫著各自的時間"
+  "ogAlt": "Expedire 的名稱和照片計時器的黃色區塊，照片上寫著各自的時間"
  },
  "app": {
-  "titulo": "Foto Timer：拍照就計時，多個計時器同時跑",
+  "titulo": "照片計時器：拍照就計時，多個計時器同時跑",
   "descricao": "拍張照片，它就變成計時器。多個計時器同時進行，看照片就分得清楚，鎖定螢幕時鬧鐘照樣響。即將在 Android 推出。",
-  "complemento": "拍照計時器",
+  "complemento": "多個計時器同時進行",
   "frase": "拍張照片，<wbr>它就變成<wbr>計時器。",
   "apoio": "可以同時開好幾個計時器，看照片就知道是哪一個。時間一到，鬧鐘就響，螢幕鎖著也一樣。",
   "avisoAlarme": "鬧鐘取決於你的裝置。使用前請先測試；如果延誤可能造成損害，不要把本應用程式當作唯一的保障。",
-  "painel": "Foto Timer 畫面", "tema": "主題", "claro": "淺色", "escuro": "深色", "idioma": "語言",
+  "painel": "照片計時器畫面", "tema": "主題", "claro": "淺色", "escuro": "深色", "idioma": "語言",
   "pausarTempos": "暫停計時", "recomecar": "重新開始",
   "usos": "凡是<wbr>時間到要處理的事，<wbr>都用得上。",
   "perguntas": "常見問題",
@@ -44,7 +45,7 @@
    ["照片會傳到哪裡？", "只存在你的手機裡，Expedire 不會收到任何照片。"],
    ["什麼時候推出？支援哪些手機？", "即將推出，支援 Android 7 以上版本。"]
   ],
-  "ogAlt": "Foto Timer 畫面上的四張照片，底部寫著各自的時間",
+  "ogAlt": "照片計時器畫面上的四張照片，底部寫著各自的時間",
   "dicas": {
    "inicio": "這裡的計時器真的在跑，第一個很快就到時間。",
    "alerta": "時間到。可以結束、加 5 分鐘，或靜音。",
@@ -53,6 +54,6 @@
   }
  },
  "painel": { "nova": "拍新照片", "acabou": "時間到", "encerrar": "結束", "silenciar": "靜音", "maisCurto": "+5 分鐘", "vazio": "拍張照片，開始計時", "fechar": "關閉", "tirar": "拍照", "minutos": "分鐘" },
- "legal": { "privacidade": "Expedire 應用程式 Foto Timer 的隱私權政策。", "termos": "Expedire 應用程式 Foto Timer 的使用條款。" },
+ "legal": { "privacidade": "Expedire 應用程式照片計時器的隱私權政策。", "termos": "Expedire 應用程式照片計時器的使用條款。" },
  "marcadores": {"razaoSocial":"[經營者的法定名稱]","cnpj":"[CNPJ 號碼]","endereco":"[營業地址]","data":"[填寫：發布日期]"}
 }

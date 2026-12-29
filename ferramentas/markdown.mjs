@@ -14,9 +14,9 @@ function linha(texto) {
 /** Devolve o título, a linha da data (primeiro parágrafo) e o corpo em HTML. */
 export function converte(markdown, arquivo) {
   const blocos = markdown.replace(/\r\n/g, '\n').trim().split(/\n{2,}/);
-  const titulo = blocos.shift()?.match(/^# Foto Timer\s*[:：]\s*(.+)$/)?.[1];
+  const titulo = blocos.shift()?.match(/^# [^:：]+?\s*[:：]\s*(.+)$/)?.[1];
   const data = blocos.shift();
-  if (!titulo || !data) throw new Error(`${arquivo}: falta o título "# Foto Timer: ..." ou a linha da data.`);
+  if (!titulo || !data) throw new Error(`${arquivo}: falta o título "# Nome do app: ..." ou a linha da data.`);
   const corpo = blocos.map((bloco) => {
     const linhas = bloco.split('\n');
     if (linhas.length === 1 && bloco.startsWith('## ')) return `\n<h2>${linha(bloco.slice(3))}</h2>`;
