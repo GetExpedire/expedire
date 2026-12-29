@@ -45,12 +45,22 @@
     return window.CSS && CSS.supports('transition-timing-function', mola) ? mola : 'cubic-bezier(0.2,0.9,0.25,1)';
   })();
 
-  /** O mesmo formato do app: minutos a partir de 10, minutos e segundos abaixo disso, "+" depois de acabar. */
-  const escreve = (ms) => {
+  /** O mesmo formato do app: minutos a partir de 10, "1 h 05" a partir de 60, segundos abaixo de 10 min, "+" depois de acabar.
+      `f` são os moldes do idioma, que vêm na própria página. */
+  const escreve = (ms, f) => {
     const relogio = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
-    if (ms <= 0) return `+${relogio(Math.floor(-ms / 1000))}`;
+    const duracao = (total) => {
+      if (total < 60) return f.min.replace('{n}', total);
+      const h = Math.floor(total / 60);
+      const m = total % 60;
+      return m ? f.hm.replace('{h}', h).replace('{m}', String(m).padStart(2, '0')) : f.h.replace('{n}', h);
+    };
+    if (ms <= 0) {
+      const passou = Math.floor(-ms / 1000);
+      return `+${passou >= 600 ? duracao(Math.floor(passou / 60)) : relogio(passou)}`;
+    }
     const s = Math.ceil(ms / 1000);
-    return s >= 600 ? `${Math.ceil(s / 60)} min` : relogio(s);
+    return s >= 600 ? duracao(Math.ceil(s / 60)) : relogio(s);
   };
 
   /** Relógio que só anda enquanto a peça está na tela, com a aba aberta e sem pausa. */
@@ -96,17 +106,17 @@
   setInterval(() => grupos.forEach((g) => g.ligado && g.pinta(g.agora())), 200);
 
   const estadoDe = (resta) => (resta <= 0 ? 'acabou' : pausado ? 'pausado' : 'correndo');
-  /** Como no app: se o ícone e o tempo não cabem na etiqueta, a letra diminui em vez de ser cortada. */
+  /** Como no app: se o ícone e o tempo não cabem na base da foto, a letra diminui em vez de ser cortada. */
   const cabe = (foto) => {
-    const etiqueta = foto.querySelector('.etiqueta');
-    etiqueta.style.fontSize = '';
-    if (!etiqueta.clientWidth) return;
-    const hora = etiqueta.querySelector('.hora');
+    const hora = foto.querySelector('.etiqueta .hora');
+    if (!hora) return;
+    hora.style.fontSize = '';
+    if (!hora.clientWidth) return;
     const sobra = hora.scrollWidth / hora.clientWidth;
-    if (sobra > 1) etiqueta.style.fontSize = `${Math.floor((parseFloat(getComputedStyle(etiqueta).fontSize) / sobra) * 10) / 10}px`;
+    if (sobra > 1) hora.style.fontSize = `${Math.floor((parseFloat(getComputedStyle(hora).fontSize) / sobra) * 10) / 10}px`;
   };
-  const pintaFoto = (foto, resta) => {
-    const texto = escreve(resta);
+  const pintaFoto = (foto, resta, formato) => {
+    const texto = escreve(resta, formato);
     const alvo = foto.querySelector('.tempo');
     const estado = estadoDe(resta);
     const mudou = alvo.textContent.length !== texto.length || foto.dataset.estado !== estado;
@@ -140,12 +150,13 @@
 
   /* Fotos soltas com tempo (início e lista de usos). */
   document.querySelectorAll('[data-tempos]').forEach((raiz) => {
+    const formato = JSON.parse(raiz.dataset.tempos);
     const fotos = [...raiz.querySelectorAll('.foto[data-resta]')].map((el) => ({ el, fim: Number(el.dataset.resta) * 1000 }));
     const mais = raiz.querySelector('[data-mais]');
     const pausa = raiz.querySelector('[data-pausa]');
     const grupo = new Grupo(raiz, (agora) => {
       let acabou = false;
-      for (const f of fotos) acabou = pintaFoto(f.el, f.fim - agora) === 'acabou' || acabou;
+      for (const f of fotos) acabou = pintaFoto(f.el, f.fim - agora, formato) === 'acabou' || acabou;
       if (mais && mais.hidden === acabou) {
         const foco = document.activeElement;
         mais.hidden = !acabou;
@@ -178,40 +189,28 @@
     const alerta = { foto: telas.alerta.querySelector('.foto'), img: telas.alerta.querySelector('.foto img') };
     const camera = {
       img: telas.camera.querySelector('.camera__visor img'),
-      etiqueta: telas.camera.querySelector('.camera__visor .etiqueta'),
-      clarao: telas.camera.querySelector('.camera__clarao'),
       tempos: [...telas.camera.querySelectorAll('.camera__tempos button')],
     };
+    const visor = telas.camera.querySelector('.camera__visor');
     const molde = grade.querySelector('.foto').cloneNode(true);
-    const TEXTOS = {
-      'pt-BR': { nova: 'Nova foto', acabou: 'O tempo acabou', encerrar: 'Encerrar', silenciar: 'Silenciar', mais: 'Mais 5 minutos', vazio: 'Tire uma foto para começar', fechar: 'Fechar', tirar: 'Tirar foto', minutos: 'Minutos', abrir: 'O tempo acabou' },
-      en: { nova: 'New photo', acabou: 'Time’s up', encerrar: 'Finish', silenciar: 'Silence', mais: 'Add 5 minutes', vazio: 'Take a photo to start', fechar: 'Close', tirar: 'Take photo', minutos: 'Minutes', abrir: 'Time’s up' },
-      es: { nova: 'Nueva foto', acabou: 'Se acabó el tiempo', encerrar: 'Terminar', silenciar: 'Silenciar', mais: '5 minutos más', vazio: 'Toma una foto para empezar', fechar: 'Cerrar', tirar: 'Tomar foto', minutos: 'Minutos', abrir: 'Se acabó el tiempo' },
-    };
-    const NOMES = {
-      en: { maquina: 'Laundry', panela: 'Beans', esteira: 'Treadmill', carro: 'Parking', pizza: 'Pizza', cafe: 'Coffee', inflavel: 'Bouncer', bicicleta: 'Bike' },
-      es: { maquina: 'Ropa', panela: 'Frijoles', esteira: 'Cinta', carro: 'Parking', pizza: 'Pizza', cafe: 'Café', inflavel: 'Inflable', bicicleta: 'Bici' },
-    };
-    const nomeDe = (t) => NOMES[lingua]?.[t.foto] ?? t.nome;
-    const DICAS = {
-      inicio: 'Os tempos deste painel estão correndo. O primeiro acaba daqui a pouco.',
-      alerta: 'O tempo acabou. Encerre, peça mais 5 minutos ou silencie.',
-      depois: 'Aperte Nova foto para começar outro tempo.',
-      camera: 'Escolha os minutos e aperte o botão amarelo.',
-    };
-    const inicio = [...grade.querySelectorAll('.foto')].map((el) => ({ foto: el.dataset.foto, nome: el.querySelector('.nome').textContent, alt: el.querySelector('img').alt, resta: Number(el.dataset.resta) }));
+    /* Os textos dos sete idiomas do painel vêm na página; o gerador os tira de ferramentas/textos. As dicas, fora do aparelho, ficam no idioma da página. */
+    const IDIOMAS = JSON.parse(raiz.querySelector('[data-painel-textos]').textContent);
+    const DICAS = JSON.parse(raiz.dataset.dicas);
+    const nomeDe = (t) => IDIOMAS[lingua].nomes[t.foto];
+    const textoDe = (chave) => IDIOMAS[lingua].t[chave];
+    const altDe = (t) => IDIOMAS[lingua].alts[t.foto];
+    const inicio = [...grade.querySelectorAll('.foto')].map((el) => ({ foto: el.dataset.foto, resta: Number(el.dataset.resta) }));
     /** Na primeira vez o painel usa as fotos que já vieram na página, para nada piscar. */
     let prontas = [...grade.querySelectorAll('.foto')];
-    const reserva = JSON.parse(raiz.dataset.reserva);
+    const reserva = raiz.dataset.reserva.split(' ');
 
-    let lingua = 'pt-BR';
+    let lingua = aparelho.lang;
     let tempos = [];
     let fila = [];
     let visao = 'painel';
     let minutos = 20;
     let proxima = 0;
     let espera = 0;
-    let ocupado = false;
 
     const grupo = new Grupo(raiz.querySelector('.aparelho'), pinta, 0.55);
 
@@ -222,14 +221,16 @@
       el.removeAttribute('data-resta');
       const img = el.querySelector('img');
       img.src = `/assets/fotos/${t.foto}.webp`;
-      img.alt = t.alt;
+      img.alt = altDe(t);
       el.querySelector('.nome').textContent = nomeDe(t);
       el.querySelector('.foto__abrir')?.remove();
+      el.querySelector('.tempo').textContent = '';
       return el;
     }
 
     function comeca() {
       clearTimeout(espera);
+      aparelho.querySelector('.voo')?.remove();
       grupo.zera();
       tempos = inicio.map((t) => ({ ...t, fim: t.resta * 1000 }));
       fila = [];
@@ -238,7 +239,7 @@
       grade.replaceChildren(...tempos.map((t, i) => (t.el = prontas ? prontas[i] : criaFoto(t))));
       prontas = null;
       forma();
-      troca('painel', true);
+      troca('painel', { animar: false, focar: false });
       diz('inicio');
       pinta(grupo.agora());
     }
@@ -255,7 +256,7 @@
     }
 
     /** Muda a grade e leva cada foto do lugar antigo ao novo; foto nova cresce até o lugar. */
-    function arruma(muda) {
+    function arruma(muda, chega) {
       const antes = new Map(tempos.map((t) => [t.el, t.el.getBoundingClientRect()]));
       muda();
       tempos.sort((a, b) => a.fim - b.fim);
@@ -266,6 +267,7 @@
       for (const t of tempos) {
         const de = antes.get(t.el);
         const para = t.el.getBoundingClientRect();
+        if (t === chega) continue;
         if (!de) {
           t.el.animate([{ transform: 'scale(0.6)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 500, easing: MOLA });
         } else if (de.left !== para.left || de.top !== para.top) {
@@ -277,7 +279,7 @@
     function pinta(agora) {
       for (const t of tempos) {
         const resta = t.fim - agora;
-        const estado = pintaFoto(t.el, resta);
+        const estado = pintaFoto(t.el, resta, IDIOMAS[lingua].tempo);
         if (estado === 'acabou' && !t.tocou) {
           t.tocou = true;
           fila.push(t);
@@ -287,7 +289,7 @@
           espera = setTimeout(() => fila.length && troca('alerta'), calmo.matches ? 0 : 900);
         }
       }
-      if (visao === 'alerta' && fila[0]) pintaFoto(alerta.foto, fila[0].fim - agora);
+      if (visao === 'alerta' && fila[0]) pintaFoto(alerta.foto, fila[0].fim - agora, IDIOMAS[lingua].tempo);
     }
 
     /** Tempo esgotado no painel: a foto abre o alerta de novo. */
@@ -296,7 +298,7 @@
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'foto__abrir';
-      b.setAttribute('aria-label', `${nomeDe(t)}: ${TEXTOS[lingua].abrir}`);
+      b.setAttribute('aria-label', `${nomeDe(t)}: ${textoDe('acabou')}`);
       b.addEventListener('click', () => {
         fila = [t, ...fila.filter((outro) => outro !== t)];
         troca('alerta');
@@ -304,24 +306,24 @@
       t.el.appendChild(b);
     }
 
-    function troca(nova, direto) {
+    function troca(nova, { animar = true, focar = true } = {}) {
       const dentro = aparelho.contains(document.activeElement);
       if (nova === 'alerta') {
         const t = fila[0];
         alerta.img.src = `/assets/fotos/${t.foto}.webp`;
-        alerta.img.alt = t.alt;
+        alerta.img.alt = altDe(t);
         alerta.foto.querySelector('.nome').textContent = nomeDe(t);
-        pintaFoto(alerta.foto, t.fim - grupo.agora());
-        aviso.textContent = `${nomeDe(t)}: ${TEXTOS[lingua].acabou}`;
+        pintaFoto(alerta.foto, t.fim - grupo.agora(), IDIOMAS[lingua].tempo);
+        aviso.lang = lingua;
+        aviso.textContent = `${nomeDe(t)}: ${textoDe('acabou')}`;
         diz('alerta');
       }
       if (nova === 'camera') {
-        const livre = reserva.filter((r) => !tempos.some((t) => t.foto === r.foto));
+        const livre = reserva.filter((foto) => !tempos.some((t) => t.foto === foto));
         const cena = (livre.length ? livre : reserva)[proxima % (livre.length || reserva.length)];
         camera.cena = cena;
-        camera.img.src = `/assets/fotos/${cena.foto}.webp`;
-        camera.img.alt = cena.alt;
-        camera.etiqueta.hidden = true;
+        camera.img.src = `/assets/fotos/${cena}.webp`;
+        camera.img.alt = IDIOMAS[lingua].alts[cena];
         marca(minutos);
         diz('camera');
       }
@@ -333,7 +335,7 @@
         if (nome !== 'painel' && tela !== entra && tela !== sai) tela.hidden = true;
       }
       entra.hidden = false;
-      const anima = !direto && !calmo.matches && sai !== entra;
+      const anima = animar && !calmo.matches && sai !== entra;
       if (nova !== 'painel') {
         if (anima) entra.animate([{ transform: 'translateY(28px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 420, easing: MOLA });
         if (sai !== telas.painel && sai !== entra) sai.hidden = true;
@@ -344,7 +346,7 @@
           };
         } else sai.hidden = true;
       }
-      if (dentro && !direto) entra.querySelector('[data-foco]')?.focus({ preventScroll: true });
+      if (dentro && focar) entra.querySelector('[data-foco]')?.focus({ preventScroll: true });
     }
 
     function volta(depois) {
@@ -361,45 +363,81 @@
       camera.tempos.forEach((b) => {
         const meu = Number(b.dataset.min) === valor;
         b.setAttribute('aria-pressed', String(meu));
-        b.textContent = meu ? `${b.dataset.min} min` : b.dataset.min;
+        b.textContent = meu ? IDIOMAS[lingua].tempo.min.replace('{n}', b.dataset.min) : b.dataset.min;
       });
     }
 
     function idioma(codigo) {
       lingua = codigo;
-      const t = TEXTOS[codigo];
+      const t = IDIOMAS[codigo].t;
       aparelho.lang = codigo;
       aparelho.querySelectorAll('[data-t]').forEach((el) => (el.textContent = t[el.dataset.t]));
       aparelho.querySelectorAll('[data-rotulo]').forEach((el) => el.setAttribute('aria-label', t[el.dataset.rotulo]));
       tempos.forEach((tempo) => {
+        tempo.el.querySelector('img').alt = altDe(tempo);
         tempo.el.querySelector('.nome').textContent = nomeDe(tempo);
-        cabe(tempo.el);
+        tempo.el.querySelector('.foto__abrir')?.setAttribute('aria-label', `${nomeDe(tempo)}: ${t.acabou}`);
       });
-      if (fila[0]) alerta.foto.querySelector('.nome').textContent = nomeDe(fila[0]);
-      tempos.forEach((tempo) => tempo.el.querySelector('.foto__abrir')?.setAttribute('aria-label', `${nomeDe(tempo)}: ${t.abrir}`));
+      if (fila[0]) {
+        alerta.img.alt = altDe(fila[0]);
+        alerta.foto.querySelector('.nome').textContent = nomeDe(fila[0]);
+      }
+      if (camera.cena) camera.img.alt = IDIOMAS[codigo].alts[camera.cena];
+      marca(minutos);
+      pinta(grupo.agora());
+      tempos.forEach((tempo) => cabe(tempo.el));
     }
 
     aparelho.querySelector('.nova').addEventListener('click', () => troca('camera'));
     telas.camera.querySelector('.camera__fechar').addEventListener('click', () => volta());
     camera.tempos.forEach((b) => b.addEventListener('click', () => marca(Number(b.dataset.min))));
+    /** Depois do disparo a foto encolhe do visor direto até o lugar dela no painel. */
+    function voa(el, de) {
+      const moldura = aparelho.getBoundingClientRect();
+      const para = el.getBoundingClientRect();
+      const voo = el.cloneNode(true);
+      voo.querySelector('.etiqueta').remove();
+      voo.removeAttribute('role');
+      voo.setAttribute('aria-hidden', 'true');
+      voo.classList.add('voo');
+      voo.style.cssText = `left:${para.left - moldura.left - aparelho.clientLeft}px;top:${para.top - moldura.top - aparelho.clientTop}px;width:${para.width}px;height:${para.height}px`;
+      aparelho.appendChild(voo);
+      el.style.visibility = 'hidden';
+      const escala = Math.max(de.width / para.width, de.height / para.height);
+      const x = de.left + de.width / 2 - para.left - para.width / 2;
+      const y = de.top + de.height / 2 - para.top - para.height / 2;
+      const sobraX = (para.width - de.width / escala) / 2;
+      const sobraY = (para.height - de.height / escala) / 2;
+      voo.animate(
+        [
+          { transform: `translate(${x}px, ${y}px) scale(${escala})`, clipPath: `inset(${sobraY}px ${sobraX}px round 0px)` },
+          { transform: 'none', clipPath: `inset(0px 0px round ${getComputedStyle(el).borderTopLeftRadius})` },
+        ],
+        { duration: 500, easing: MOLA, fill: 'both' },
+      ).onfinish = () => {
+        voo.remove();
+        el.style.visibility = '';
+      };
+    }
     telas.camera.querySelector('.disparador').addEventListener('click', () => {
-      if (ocupado) return;
-      ocupado = true;
-      const novo = { ...camera.cena, fim: grupo.agora() + minutos * 60000 };
+      if (visao !== 'camera') return;
+      const de = visor.getBoundingClientRect();
+      const novo = { foto: camera.cena, fim: grupo.agora() + minutos * 60000 };
       proxima += 1;
-      camera.etiqueta.querySelector('.tempo').textContent = `${minutos} min`;
-      camera.etiqueta.hidden = false;
-      if (!calmo.matches) camera.clarao.animate([{ opacity: 0.85 }, { opacity: 0 }], { duration: 260, easing: 'ease-out' });
-      setTimeout(
-        () => {
-          ocupado = false;
-          novo.el = criaFoto(novo);
-          arruma(() => tempos.push(novo));
-          pinta(grupo.agora());
-          volta();
-        },
-        calmo.matches ? 500 : 750,
-      );
+      novo.el = criaFoto(novo);
+      arruma(() => tempos.push(novo), novo);
+      pinta(grupo.agora());
+      if (fila.length) {
+        troca('alerta');
+        return;
+      }
+      troca('painel', { animar: false });
+      diz('depois');
+      /* A grade rola só por dentro, se a foto nova ficou abaixo do que aparece. */
+      const sobra = novo.el.getBoundingClientRect().bottom - grade.getBoundingClientRect().bottom;
+      if (sobra > 0) grade.scrollTop += sobra + 10;
+      cabe(novo.el);
+      if (!calmo.matches) voa(novo.el, de);
     });
     telas.alerta.querySelector('[data-acao="encerrar"]').addEventListener('click', () => {
       const t = fila.shift();
@@ -439,11 +477,12 @@
     );
     temaDoPainel(pagina.dataset.tema);
     aoMudarTema.push((tema) => temaEscolhido || temaDoPainel(tema));
-    raiz.querySelectorAll('input[name="idioma"]').forEach((r) => r.addEventListener('change', () => r.checked && idioma(r.value)));
+    const escolha = raiz.querySelector('select[name="idioma"]');
+    escolha.addEventListener('change', () => idioma(escolha.value));
     raiz.querySelector('[data-recomecar]').addEventListener('click', comeca);
 
-    const lida = raiz.querySelector('input[name="idioma"]:checked');
     comeca();
-    if (lida && lida.value !== lingua) idioma(lida.value);
+    /* O navegador pode devolver a escolha anterior ao voltar para a página. */
+    if (escolha.value !== lingua) idioma(escolha.value);
   }
 })();

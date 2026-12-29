@@ -17,7 +17,7 @@ Os tempos escritos nas páginas correm de verdade. No início, duas colunas de f
 | rodapé | `#0F0F0F` | `#1E1E1C` | sempre separado do corpo: preto sobre o claro, um tom acima do fundo no escuro |
 | foco | `#111111` | `#FFC629` | contorno do teclado; no bloco é tinta, no rodapé é amarelo |
 
-Fixas nos dois modos: tinta `#111111` (texto e botão dentro do bloco, etiqueta do tempo), apoio dentro do bloco `#4A3E0C`, amarelo `#FFC629` (ícone do app, começar um tempo no painel, pular para o conteúdo) e vermelho `#C4281C` (só tempo esgotado).
+Fixas nos dois modos: tinta `#111111` (texto e botão dentro do bloco), apoio dentro do bloco `#4A3E0C`, amarelo `#FFC629` (ícone do app, começar um tempo no painel, pular para o conteúdo) e vermelho `#C4281C` (só tempo esgotado). Sobre foto o texto é sempre branco `#FFFFFF`.
 
 Sobre o bloco, o fundo amarelo do ícone do app some e fica só o desenho da câmera ao lado do nome.
 
@@ -35,14 +35,24 @@ O símbolo é um E preto, fino, num quadrado branco de cantos contínuos: ícone
 
 Manrope 400, 600 e 700 no site. As peças do app (etiqueta, painel, alerta, câmera) usam a letra do sistema em peso 800, como o app.
 
-## A etiqueta do tempo
+## O tempo sobre a foto
 
-Reproduz `PhotoTab` do app: fica no canto de baixo à esquerda da foto, só o canto de cima à direita é arredondado (18), tinta no tema claro e papel no escuro. Dentro do bloco amarelo é sempre tinta. Esgotado é vermelho com sino e sinal de mais. Pausado tem o símbolo de pausa e a foto escurecida. O formato do tempo é o do app: minutos a partir de 10, minutos e segundos abaixo disso. Se não couber, a letra diminui.
+Reproduz `PhotoTab` do app, igual no claro e no escuro: nome e tempo em branco na base da foto, sobre um degradê escuro curto (`rgb(16,14,10)`, de 0,72 até zero em 1,45 vez o bloco de texto) e uma sombra leve na letra. Os quatro cantos da foto são arredondados. Esgotado é uma pílula sólida `#C4281C` com sino e sinal de mais. Pausado tem o símbolo de pausa e a foto escurecida. O formato do tempo é o do app: minutos a partir de 10, "1 h 05" a partir de 60, minutos e segundos abaixo de 10. Se não couber, a letra diminui.
+
+No painel, depois do disparo a foto encolhe do visor direto até o lugar dela (`transform` e `clip-path`, 500 ms), sem tela de resultado.
 
 ## Movimento
 
-Só `transform` e `opacity`. As molas são as do app (espaço e toque), escritas como `linear()`. A página chega de baixo para cima, em sequência. As colunas do início dão uma volta a cada 84 segundos; cada uma traz a lista de fotos duas vezes e anda metade da própria altura, o que emenda o ciclo sem salto (a segunda lista fica escondida do leitor de tela). Fora da tela, com a aba escondida ou em pausa, as colunas, os tempos e o sino param. Com "reduzir movimento", nada desliza nem balança; os números continuam mudando e o botão de pausa segue disponível. Sem JavaScript, as colunas e o painel aparecem parados e os comandos somem.
+Só `transform` e `opacity` (a exceção é o recorte da foto que voa da câmera). As molas são as do app (espaço e toque), escritas como `linear()`. A página chega de baixo para cima, em sequência. As colunas do início dão uma volta a cada 84 segundos; cada uma traz a lista de fotos duas vezes e anda metade da própria altura, o que emenda o ciclo sem salto (a segunda lista fica escondida do leitor de tela). Fora da tela, com a aba escondida ou em pausa, as colunas, os tempos e o sino param. Com "reduzir movimento", nada desliza nem balança; os números continuam mudando e o botão de pausa segue disponível. Sem JavaScript, as colunas e o painel aparecem parados e os comandos somem.
 
 ## Regras de texto
 
-Português do Brasil, pouco texto, palavras concretas. Sem preço, data de lançamento, "grátis", selo de loja ou promessa sobre dados além de "as fotos ficam só no aparelho".
+Pouco texto, palavras concretas. Cada idioma é escrito direto, sem traduzir palavra por palavra, e os nomes nas fotos têm sentido local. Os botões do painel usam as mesmas palavras do app.
+
+Hindi e chinês: letra do sistema (pilhas por `:lang` no CSS), sem aperto entre letras e com mais altura de linha; no chinês, `<wbr>` marca onde o título pode quebrar.
+
+O seletor de idioma fica no rodapé de todas as páginas, em links simples, sem redirecionamento automático. Privacidade e termos também o repetem no topo.
+
+A ressalva do alarme fica em letra pequena logo abaixo da promessa, na página do app.
+
+Vale para todos os idiomas: sem preço, data de lançamento, "grátis", selo de loja ou promessa sobre dados além de "as fotos ficam só no aparelho".

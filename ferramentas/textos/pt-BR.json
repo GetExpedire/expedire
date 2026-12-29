@@ -1,0 +1,58 @@
+{
+ "idioma": "Português",
+ "ogLocale": "pt_BR",
+ "tempo": { "min": "{n} min", "h": "{n} h", "hm": "{h} h {m}" },
+ "comum": {
+  "pular": "Pular para o conteúdo", "marca": "Expedire, início", "principal": "Principal", "contato": "Contato",
+  "modoEscuro": "Modo escuro", "fale": "Fale com a Expedire", "noX": "@getexpedire no X", "rodape": "Rodapé",
+  "privacidade": "Privacidade", "termos": "Termos", "idiomaSite": "Idioma do site",
+  "pausar": "Pausar", "continuar": "Continuar", "mais5": "+5 min"
+ },
+ "nomes": { "cafe": "Pausa do café", "inflavel": "Inflável", "maquina": "Roupa na máquina", "bicicleta": "Bicicleta alugada", "pizza": "Pizza no forno", "carro": "Zona azul", "panela": "Feijão", "esteira": "Esteira" },
+ "curtos": { "cafe": "Café", "inflavel": "Inflável", "maquina": "Roupa", "bicicleta": "Bicicleta", "pizza": "Pizza", "carro": "Zona azul", "panela": "Feijão", "esteira": "Esteira" },
+ "alts": {
+  "cafe": "Xícara de café na mesa", "inflavel": "Brinquedo inflável em um parque", "maquina": "Máquina de lavar preta com um cesto de roupa na frente",
+  "bicicleta": "Bicicleta encostada na parede", "pizza": "Pizzas assando no forno da cozinha", "carro": "Carro branco estacionado na rua",
+  "panela": "Panela no fogão soltando vapor", "esteira": "Fileira de esteiras em uma academia"
+ },
+ "inicio": {
+  "titulo": "Expedire, estúdio brasileiro de aplicativos",
+  "descricao": "A Expedire é um estúdio brasileiro de aplicativos. O primeiro é o Foto Timer: você tira uma foto e ela vira um tempo. Em breve para Android.",
+  "h1": "A Expedire é um estúdio brasileiro de&nbsp;aplicativos.",
+  "sub": "O primeiro se chama Foto Timer.",
+  "frase": "Você tira uma foto e ela vira um tempo.",
+  "embreve": "Em breve para Android",
+  "ver": "Ver funcionando",
+  "ogTitulo": "Estúdio brasileiro de aplicativos.",
+  "ogAlt": "Nome da Expedire ao lado do bloco amarelo do Foto Timer, com fotos e o tempo escrito em cada uma"
+ },
+ "app": {
+  "titulo": "Foto Timer: vários timers com foto e alarme",
+  "descricao": "Tire uma foto e ela vira um timer. Vários temporizadores ao mesmo tempo, cada um reconhecido pela foto, com alarme mesmo com a tela bloqueada. Em breve para Android.",
+  "complemento": "vários timers com foto",
+  "frase": "Você tira uma foto e ela vira um&nbsp;tempo.",
+  "apoio": "Dá para ter vários tempos correndo juntos, cada um reconhecido pela foto. Quando um acaba, o alarme toca, mesmo com a tela bloqueada.",
+  "avisoAlarme": "O alarme depende do aparelho. Teste antes de contar com ele e não use o app como única proteção quando um atraso puder causar dano.",
+  "painel": "Painel do Foto Timer", "tema": "Tema", "claro": "Claro", "escuro": "Escuro", "idioma": "Idioma",
+  "pausarTempos": "Pausar os tempos", "recomecar": "Recomeçar",
+  "usos": "Serve para qualquer coisa que tenha hora para&nbsp;acabar.",
+  "perguntas": "Perguntas",
+  "faq": [
+   ["Dá para usar vários timers ao mesmo tempo?", "Sim. Cada foto é um tempo, e eles correm juntos."],
+   ["O alarme toca com a tela bloqueada?", "Toca. Quando um tempo acaba, o alarme soa mesmo com a tela bloqueada."],
+   ["Precisa de internet ou cadastro?", "Não. O app não pede cadastro e funciona sem conexão."],
+   ["Para onde vão as fotos?", "Ficam só no seu aparelho. A&nbsp;Expedire não recebe nenhuma."],
+   ["Quando sai e em que celular?", "Em breve, para Android 7 ou mais novo."]
+  ],
+  "ogAlt": "Quatro fotos no painel do Foto Timer, cada uma com o tempo escrito na base",
+  "dicas": {
+   "inicio": "Os tempos deste painel estão correndo. O primeiro acaba daqui a pouco.",
+   "alerta": "O tempo acabou. Finalize, peça mais 5 minutos ou silencie.",
+   "depois": "Aperte Nova foto para começar outro tempo.",
+   "camera": "Escolha os minutos e aperte o botão amarelo."
+  }
+ },
+ "painel": { "nova": "Nova foto", "acabou": "O tempo acabou", "encerrar": "Finalizar", "silenciar": "Silenciar", "maisCurto": "+5 min", "vazio": "Tire uma foto para começar", "fechar": "Fechar", "tirar": "Tirar foto", "minutos": "Minutos" },
+ "legal": { "privacidade": "Política de Privacidade do Foto Timer, aplicativo da Expedire.", "termos": "Termos de Uso do Foto Timer, aplicativo da Expedire." },
+ "marcadores": {"razaoSocial":"[RAZÃO SOCIAL DO MEI]","cnpj":"[NÚMERO DO CNPJ]","endereco":"[ENDEREÇO COMERCIAL]","data":"[PREENCHER: data da publicação]"}
+}

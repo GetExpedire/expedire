@@ -49,8 +49,6 @@
   --base: #e4e4e2;
   --bloco: var(--amarelo);
   --rodape: #0f0f0f;
-  --etq-fundo: var(--tinta);
-  --etq-letra: var(--claro);
   --letra: Manrope, "Manrope Reserva", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   /* As peças do app usam a letra do sistema, como o app. */
   --letra-app: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -77,8 +75,6 @@
     --base: #262624;
     --bloco: #f3b91d;
     --rodape: #1e1e1c;
-    --etq-fundo: #f5f2ec;
-    --etq-letra: #16140f;
   }
 }
 :root[data-tema="escuro"] {
@@ -91,8 +87,6 @@
   --base: #262624;
   --bloco: #f3b91d;
   --rodape: #1e1e1c;
-  --etq-fundo: #f5f2ec;
-  --etq-letra: #16140f;
 }
 
 *,
@@ -128,8 +122,6 @@ body {
   --apoio: #4a3e0c;
   --linha: rgba(17, 17, 17, 0.22);
   --foco: var(--tinta);
-  --etq-fundo: var(--tinta);
-  --etq-letra: var(--claro);
   border-radius: clamp(36px, 5vw, 60px);
   background: var(--fundo);
   color: var(--texto);
@@ -356,27 +348,40 @@ html:not(.js) .so-js {
 .foto[data-estado="pausado"]::after {
   opacity: 1;
 }
+/* O tempo na base da foto, como o PhotoTab do app: branco sobre um degradê curto, igual no claro e no escuro. */
 .etiqueta {
   position: absolute;
   z-index: 1;
-  left: 0;
+  right: 0;
   bottom: 0;
-  max-width: calc(100% - var(--canto));
-  padding: 0.29em 0.58em 0.375em;
-  border-top-right-radius: var(--canto-etiqueta, 18px);
-  background: var(--etq-fundo, var(--tinta));
-  color: var(--etq-letra, var(--claro));
-  font: 800 var(--etq, 24px) / 1.15 var(--letra-app);
+  left: 0;
+  padding: 0 var(--e-lado, 16px) var(--e-base, 10px);
+  color: #fff;
+  font: 800 var(--etq, 24px) / 1.125 var(--letra-app);
   font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 6px rgba(0, 0, 0, 0.45);
   white-space: nowrap;
+  pointer-events: none;
+}
+/* 0,72 de tinta embaixo até zero em 1,45 vez o bloco (margem, nome e tempo). */
+.etiqueta::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: calc((var(--e-base, 10px) + var(--etq, 24px) * 1.125 + var(--etq-nome, 14px) * 1.25) * 1.45);
+  background: linear-gradient(to top, rgba(16, 14, 10, 0.720) 0.0%, rgba(16, 14, 10, 0.719) 8.3%, rgba(16, 14, 10, 0.714) 16.7%, rgba(16, 14, 10, 0.699) 25.0%, rgba(16, 14, 10, 0.668) 33.3%, rgba(16, 14, 10, 0.617) 41.7%, rgba(16, 14, 10, 0.543) 50.0%, rgba(16, 14, 10, 0.447) 58.3%, rgba(16, 14, 10, 0.334) 66.7%, rgba(16, 14, 10, 0.216) 75.0%, rgba(16, 14, 10, 0.108) 83.3%, rgba(16, 14, 10, 0.030) 91.7%, rgba(16, 14, 10, 0.000) 100.0%);
 }
 .nome {
   display: block;
   overflow: hidden;
-  font: 600 var(--etq-nome, 14px) / 1.35 var(--letra-app);
+  font: 600 var(--etq-nome, 14px) / 1.25 var(--letra-app);
   text-overflow: ellipsis;
 }
 .hora {
+  --pilula: 0.42em;
   display: flex;
   align-items: center;
   gap: 0.25em;
@@ -386,10 +391,20 @@ html:not(.js) .so-js {
   flex: none;
   width: 0.8em;
   height: 0.8em;
+  filter: drop-shadow(0 0 4px rgba(0, 0, 0, 0.45));
 }
-.foto[data-estado="acabou"] > .etiqueta {
+/* Esgotado: pílula sólida. A folga dela avança sobre a margem, e o texto fica onde estaria. */
+.foto[data-estado="acabou"] > .etiqueta .hora {
+  width: max-content;
+  max-width: calc(100% + 2 * var(--pilula));
+  margin: 0 calc(-1 * var(--pilula)) -2px;
+  padding: 2px var(--pilula);
+  border-radius: 999px;
   background: var(--vermelho);
-  color: #fff;
+  text-shadow: none;
+}
+.foto[data-estado="acabou"] .etiqueta svg {
+  filter: none;
 }
 .foto[data-estado="acabou"] .i-sino,
 .foto[data-estado="pausado"] .i-pausa {
@@ -490,6 +505,8 @@ html:not(.js) .so-js {
 }
 .coluna .foto {
   --canto: clamp(18px, 2.2vw, 26px);
+  --e-lado: clamp(11px, 1.3vw, 16px);
+  --e-base: clamp(8px, 0.9vw, 10px);
   --etq: clamp(17px, 1.9vw, 24px);
   --etq-nome: clamp(11px, 1vw, 14px);
 }
@@ -675,11 +692,19 @@ html:not(.js) .so-js {
 }
 .palco__nome {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 6px;
+  gap: 0 6px;
   font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+}
+.palco__complemento {
+  margin-left: 4px;
+  color: var(--apoio);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0;
 }
 .palco__nome img {
   width: 44px;
@@ -726,7 +751,7 @@ html:not(.js) .so-js {
 }
 .comandos fieldset {
   display: grid;
-  grid-template-columns: 4.4rem minmax(0, 1fr);
+  grid-template-columns: 5.6rem minmax(0, 1fr);
   min-width: 0;
   width: 100%;
   margin: 0;
@@ -842,8 +867,6 @@ html:not(.js) .so-js {
   --a-base: #e7e2d8;
   --a-primario: #16140f;
   --a-no-primario: #f5f2ec;
-  --etq-fundo: #16140f;
-  --etq-letra: #f5f2ec;
   --foco: #16140f;
   position: relative;
   width: min(100%, 372px);
@@ -864,8 +887,6 @@ html:not(.js) .so-js {
   --a-base: #282621;
   --a-primario: #f5f2ec;
   --a-no-primario: #16140f;
-  --etq-fundo: #f5f2ec;
-  --etq-letra: #16140f;
   --foco: #f5f2ec;
 }
 .tela {
@@ -910,11 +931,11 @@ html:not(.js) .so-js {
 .grade[data-n="1"] {
   grid-template-columns: minmax(0, 1fr);
 }
-.grade[data-n="1"] .foto {
+.grade[data-n="1"] .foto,
+.alerta .foto {
   --etq: 40px;
-}
-.grade[data-n="1"] .etiqueta {
-  padding: 0.25em 0.5em 0.35em;
+  --e-lado: 20px;
+  --e-base: 16px;
 }
 .grade[data-forma="quadrada"] .foto {
   aspect-ratio: 1;
@@ -925,10 +946,16 @@ html:not(.js) .so-js {
 .grade[data-forma="tres"] .foto {
   --canto: 22px;
   --etq: 17px;
+  --etq-nome: 13px;
+  --e-lado: 11px;
+  --e-base: 8px;
   aspect-ratio: 1;
 }
-.grade[data-forma="tres"] .etiqueta {
-  padding: 4px 8px 6px 9px;
+.voo {
+  position: absolute;
+  z-index: 2;
+  margin: 0;
+  pointer-events: none;
 }
 .foto__abrir {
   position: absolute;
@@ -974,8 +1001,13 @@ html:not(.js) .so-js {
 }
 .vazio__forma .etiqueta {
   --etq: 20px;
+  padding-block: 4px 6px;
   background: #857f71;
   color: var(--a-fundo);
+  text-shadow: none;
+}
+.vazio__forma .etiqueta::before {
+  content: none;
 }
 .nova {
   position: absolute;
@@ -1026,13 +1058,9 @@ html:not(.js) .so-js {
   color: var(--vermelho);
 }
 .alerta .foto {
-  --etq: 40px;
   flex: 1;
   min-height: 0;
   aspect-ratio: auto;
-}
-.alerta .etiqueta {
-  padding: 0.25em 0.5em 0.35em;
 }
 .bt {
   height: 56px;
@@ -1073,20 +1101,6 @@ html:not(.js) .so-js {
   width: 100%;
   height: 100%;
   object-fit: cover;
-}
-.camera__visor .etiqueta {
-  --etq-fundo: var(--amarelo);
-  --etq-letra: var(--tinta);
-}
-.camera__visor .etiqueta[hidden] {
-  display: none;
-}
-.camera__clarao {
-  position: absolute;
-  inset: 0;
-  background: #fff;
-  opacity: 0;
-  pointer-events: none;
 }
 .camera__fechar {
   position: absolute;
@@ -1138,6 +1152,60 @@ html:not(.js) .so-js {
   background: var(--amarelo);
   box-shadow: inset 0 0 0 5px #12110f;
   transition: transform 0.25s var(--toque);
+}
+
+@media (max-width: 360px) {
+  .palco__frase {
+    font-size: 2.125rem;
+  }
+}
+
+/* A ressalva do alarme, discreta, logo abaixo da promessa. */
+.palco__aviso {
+  max-width: 48ch;
+  margin-top: 10px;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--apoio);
+}
+/* Arrependimento e baixa (Argentina), só quando ligados em empresa.json. */
+.argentina {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+}
+.argentina a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 700;
+}
+.rodape__base .rodape__empresa {
+  margin-top: -4px;
+  overflow-wrap: anywhere;
+}
+mark {
+  background: #ffc629;
+  color: #111;
+}
+.palco mark {
+  background: #fff;
+}
+
+body:has(> .argentina) {
+  grid-template-rows: auto auto 1fr auto;
+}
+
+/* Palavras compridas: a frase do app em espanhol é menor para nenhuma partir ao meio. */
+.palco__frase:lang(es) {
+  max-width: 15ch;
+  font-size: clamp(2rem, 1.1rem + 4vw, 4rem);
+}
+
+@media (min-width: 900px) and (max-width: 1139px) {
+  .palco__frase:lang(es) {
+    font-size: 2.625rem;
+  }
 }
 
 /* Usos */
@@ -1198,8 +1266,7 @@ html:not(.js) .so-js {
 }
 .ficha dl > div {
   display: grid;
-  grid-template-columns: 5.4rem minmax(0, 1fr);
-  gap: 12px;
+  gap: 6px;
   padding-block: 18px;
   border-top: 1px solid var(--linha);
 }
@@ -1208,6 +1275,7 @@ html:not(.js) .so-js {
 }
 .ficha dt {
   font-weight: 700;
+  text-wrap: balance;
 }
 .ficha dd {
   text-wrap: pretty;
@@ -1218,11 +1286,57 @@ html:not(.js) .so-js {
     align-items: start;
   }
   .ficha dl > div {
-    grid-template-columns: 9rem minmax(0, 1fr);
-    gap: 16px;
     padding-block: 22px;
     font-size: 1.1875rem;
   }
+}
+
+/* Seletor do idioma do painel */
+.seletor {
+  display: grid;
+  grid-template-columns: 5.6rem minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  font-weight: 700;
+}
+.seletor select {
+  color-scheme: light;
+  justify-self: start;
+  max-width: 100%;
+  min-height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--texto);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.seletor option {
+  background: #fff;
+  color: #111;
+}
+
+/* Seletor de idioma do site, no rodapé */
+.rodape__idiomas {
+  flex-basis: 100%;
+  font-size: 0.9375rem;
+}
+.rodape__base .rodape__idiomas ul {
+  gap: 0 18px;
+  margin: 0;
+}
+.rodape__idiomas a {
+  color: var(--apoio);
+}
+.rodape__idiomas a:hover,
+.rodape__idiomas a[aria-current] {
+  color: var(--texto);
+}
+.rodape__base .rodape__idiomas a[aria-current] {
+  text-decoration: underline;
 }
 
 /* Privacidade e termos */
@@ -1378,6 +1492,42 @@ html:not(.js) .so-js {
   align-items: center;
   gap: 12px 28px;
   margin-top: 36px;
+}
+
+/* Hindi e chinês usam a letra do sistema (a Manrope só cobre o alfabeto latino), sem aperto entre letras e com mais altura de linha. */
+:lang(hi) {
+  --letra: Manrope, "Manrope Reserva", "Noto Sans Devanagari", "Kohinoor Devanagari", "Nirmala UI", system-ui, sans-serif;
+  --letra-app: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", "Nirmala UI", sans-serif;
+}
+:lang(zh-Hans) {
+  --letra: Manrope, "Manrope Reserva", "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --letra-app: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+}
+:lang(zh-Hant) {
+  --letra: Manrope, "Manrope Reserva", "PingFang TC", "Noto Sans CJK TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --letra-app: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
+}
+/* O seletor e o aparelho trocam de idioma dentro da página: a letra acompanha. */
+.aparelho[lang] {
+  font-family: var(--letra-app);
+}
+:is(:lang(hi), :lang(zh)) :is(h1, h2, h3, .vitrine__frase, .palco__frase, .rodape__email) {
+  letter-spacing: 0;
+  word-spacing: 0;
+}
+:lang(hi) :is(h1, h2, h3, .vitrine__frase, .palco__frase) {
+  line-height: 1.32;
+}
+:lang(hi) .palco__frase {
+  max-width: 17ch;
+}
+:lang(hi) .nome {
+  line-height: 1.5;
+}
+:lang(zh) :is(h1, h2, h3, .vitrine__frase, .palco__frase) {
+  line-height: 1.25;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 @media (prefers-reduced-motion: no-preference) {

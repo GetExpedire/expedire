@@ -1,0 +1,58 @@
+{
+ "idioma": "English",
+ "ogLocale": "en_US",
+ "tempo": { "min": "{n} min", "h": "{n} h", "hm": "{h} h {m}" },
+ "comum": {
+  "pular": "Skip to content", "marca": "Expedire, home", "principal": "Main", "contato": "Contact",
+  "modoEscuro": "Dark mode", "fale": "Talk to Expedire", "noX": "@getexpedire on X", "rodape": "Footer",
+  "privacidade": "Privacy", "termos": "Terms", "idiomaSite": "Site language",
+  "pausar": "Pause", "continuar": "Resume", "mais5": "+5 min"
+ },
+ "nomes": { "cafe": "Coffee break", "inflavel": "Bouncy castle", "maquina": "Laundry", "bicicleta": "Rental bike", "pizza": "Pizza in the oven", "carro": "Parking", "panela": "Soup", "esteira": "Treadmill" },
+ "curtos": { "cafe": "Coffee", "inflavel": "Bouncer", "maquina": "Laundry", "bicicleta": "Bike", "pizza": "Pizza", "carro": "Parking", "panela": "Soup", "esteira": "Treadmill" },
+ "alts": {
+  "cafe": "Cup of coffee on a table", "inflavel": "Inflatable bouncy castle at a fairground", "maquina": "Black washing machine with a laundry basket in front",
+  "bicicleta": "Bicycle leaning against a wall", "pizza": "Pizzas baking in a kitchen oven", "carro": "White car parked on the street",
+  "panela": "Pot steaming on the stove", "esteira": "Row of treadmills in a gym"
+ },
+ "inicio": {
+  "titulo": "Expedire, Brazilian app studio",
+  "descricao": "Expedire is a Brazilian app studio. Our first app is Foto Timer: take a photo and it becomes a timer. Coming soon to Android.",
+  "h1": "Expedire is a Brazilian app&nbsp;studio.",
+  "sub": "Our first app is called Foto Timer.",
+  "frase": "Take a photo and it becomes a timer.",
+  "embreve": "Coming soon to Android",
+  "ver": "See it working",
+  "ogTitulo": "A Brazilian app studio.",
+  "ogAlt": "The Expedire name next to the yellow Foto Timer block, with photos showing their time"
+ },
+ "app": {
+  "titulo": "Foto Timer: multiple timers with photos",
+  "descricao": "Take a photo and it becomes a timer. Run multiple timers at once, tell them apart by the picture, and get an alarm even with the screen locked. Coming soon to Android.",
+  "complemento": "multiple photo timers",
+  "frase": "Take a photo and it becomes a&nbsp;timer.",
+  "apoio": "Keep several timers running at once, each one recognised by its photo. When one ends, the alarm rings, even with the screen locked.",
+  "avisoAlarme": "The alarm depends on your device. Test it before you rely on it, and do not use the app as your only safeguard when a delay could cause harm.",
+  "painel": "Foto Timer panel", "tema": "Theme", "claro": "Light", "escuro": "Dark", "idioma": "Language",
+  "pausarTempos": "Pause the timers", "recomecar": "Start over",
+  "usos": "For anything that has a time to be&nbsp;done.",
+  "perguntas": "Questions",
+  "faq": [
+   ["Can I run several timers at once?", "Yes. Each photo is a timer, and they all run together."],
+   ["Does the alarm ring when the screen is locked?", "It does. When a timer ends, the alarm sounds even with the screen locked."],
+   ["Do I need internet or an account?", "No. There is no sign-up, and it works offline."],
+   ["Where do my photos go?", "They stay on your device. Expedire does not receive them."],
+   ["When is it out, and for which phones?", "Soon, for Android 7 or newer."]
+  ],
+  "ogAlt": "Four photos on the Foto Timer panel, each with its time written at the bottom",
+  "dicas": {
+   "inicio": "These timers are really running. The first one ends in a moment.",
+   "alerta": "Time’s up. Finish it, add 5 minutes or silence it.",
+   "depois": "Tap New photo to start another timer.",
+   "camera": "Pick the minutes and press the yellow button."
+  }
+ },
+ "painel": { "nova": "New photo", "acabou": "Time’s up", "encerrar": "Finish", "silenciar": "Silence", "maisCurto": "+5 min", "vazio": "Take a photo to start", "fechar": "Close", "tirar": "Take photo", "minutos": "Minutes" },
+ "legal": { "privacidade": "Privacy Policy for Foto Timer, an app by Expedire.", "termos": "Terms of Use for Foto Timer, an app by Expedire." },
+ "marcadores": {"razaoSocial":"[LEGAL NAME OF THE BUSINESS]","cnpj":"[CNPJ NUMBER]","endereco":"[BUSINESS ADDRESS]","data":"[FILL IN: publication date]"}
+}

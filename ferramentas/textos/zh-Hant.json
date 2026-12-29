@@ -1,0 +1,58 @@
+{
+ "idioma": "繁體中文",
+ "ogLocale": "zh_TW",
+ "tempo": { "min": "{n} 分鐘", "h": "{n} 小時", "hm": "{h}時{m}" },
+ "comum": {
+  "pular": "跳到主要內容", "marca": "Expedire，首頁", "principal": "主選單", "contato": "聯絡",
+  "modoEscuro": "深色模式", "fale": "聯絡 Expedire", "noX": "X 上的 @getexpedire", "rodape": "頁尾",
+  "privacidade": "隱私權政策", "termos": "使用條款", "idiomaSite": "網站語言",
+  "pausar": "暫停", "continuar": "繼續", "mais5": "+5 分鐘"
+ },
+ "nomes": { "cafe": "咖啡時間", "inflavel": "充氣城堡", "maquina": "洗衣服", "bicicleta": "租借單車", "pizza": "烤披薩", "carro": "停車", "panela": "燉湯", "esteira": "跑步機" },
+ "curtos": { "cafe": "咖啡", "inflavel": "城堡", "maquina": "洗衣", "bicicleta": "單車", "pizza": "披薩", "carro": "停車", "panela": "燉湯", "esteira": "跑步機" },
+ "alts": {
+  "cafe": "桌上的一杯咖啡", "inflavel": "遊樂園裡的充氣城堡", "maquina": "黑色洗衣機，前面放著洗衣籃",
+  "bicicleta": "靠在牆邊的腳踏車", "pizza": "廚房烤箱裡正在烤的披薩", "carro": "停在路邊的白色汽車",
+  "panela": "爐子上冒著熱氣的鍋子", "esteira": "健身房裡的一排跑步機"
+ },
+ "inicio": {
+  "titulo": "Expedire｜巴西 App 工作室",
+  "descricao": "Expedire 是一間巴西 App 工作室。第一款 App 是 Foto Timer：拍張照片，它就變成計時器。即將在 Android 推出。",
+  "h1": "Expedire 是一間<wbr>巴西<wbr>App 工作室。",
+  "sub": "第一款 App 叫 Foto Timer。",
+  "frase": "拍張照片，<wbr>它就變成<wbr>計時器。",
+  "embreve": "即將在 Android 推出",
+  "ver": "看看實際操作",
+  "ogTitulo": "巴西<wbr>App 工作室。",
+  "ogAlt": "Expedire 的名稱和 Foto Timer 的黃色區塊，照片上寫著各自的時間"
+ },
+ "app": {
+  "titulo": "Foto Timer：拍照就計時，多個計時器同時跑",
+  "descricao": "拍張照片，它就變成計時器。多個計時器同時進行，看照片就分得清楚，鎖定螢幕時鬧鐘照樣響。即將在 Android 推出。",
+  "complemento": "拍照計時器",
+  "frase": "拍張照片，<wbr>它就變成<wbr>計時器。",
+  "apoio": "可以同時開好幾個計時器，看照片就知道是哪一個。時間一到，鬧鐘就響，螢幕鎖著也一樣。",
+  "avisoAlarme": "鬧鐘取決於你的裝置。使用前請先測試；如果延誤可能造成損害，不要把本應用程式當作唯一的保障。",
+  "painel": "Foto Timer 畫面", "tema": "主題", "claro": "淺色", "escuro": "深色", "idioma": "語言",
+  "pausarTempos": "暫停計時", "recomecar": "重新開始",
+  "usos": "凡是<wbr>時間到要處理的事，<wbr>都用得上。",
+  "perguntas": "常見問題",
+  "faq": [
+   ["可以同時使用多個計時器嗎？", "可以。每張照片就是一個計時器，會一起倒數。"],
+   ["螢幕鎖定時鬧鐘會響嗎？", "會。時間一到，即使螢幕鎖著，鬧鐘也會響。"],
+   ["需要網路或註冊嗎？", "不需要。不用註冊，離線也能用。"],
+   ["照片會傳到哪裡？", "只存在你的手機裡，Expedire 不會收到任何照片。"],
+   ["什麼時候推出？支援哪些手機？", "即將推出，支援 Android 7 以上版本。"]
+  ],
+  "ogAlt": "Foto Timer 畫面上的四張照片，底部寫著各自的時間",
+  "dicas": {
+   "inicio": "這裡的計時器真的在跑，第一個很快就到時間。",
+   "alerta": "時間到。可以結束、加 5 分鐘，或靜音。",
+   "depois": "點「拍新照片」，再開一個計時器。",
+   "camera": "選好分鐘數，按下黃色按鈕。"
+  }
+ },
+ "painel": { "nova": "拍新照片", "acabou": "時間到", "encerrar": "結束", "silenciar": "靜音", "maisCurto": "+5 分鐘", "vazio": "拍張照片，開始計時", "fechar": "關閉", "tirar": "拍照", "minutos": "分鐘" },
+ "legal": { "privacidade": "Expedire 應用程式 Foto Timer 的隱私權政策。", "termos": "Expedire 應用程式 Foto Timer 的使用條款。" },
+ "marcadores": {"razaoSocial":"[經營者的法定名稱]","cnpj":"[CNPJ 號碼]","endereco":"[營業地址]","data":"[填寫：發布日期]"}
+}

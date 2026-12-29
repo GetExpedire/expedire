@@ -2,53 +2,338 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://expedire.com.br/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/en/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/es/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/fr/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/hi/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hans/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hant/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/en/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/es/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/fr/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/hi/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hans/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hant/foto-timer/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/foto-timer/privacidade/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/en/foto-timer/privacy/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/es/foto-timer/privacidad/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/fr/foto-timer/confidentialite/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/hi/foto-timer/privacy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hans/foto-timer/privacy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hant/foto-timer/privacy/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/privacidade/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/privacy/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/foto-timer/termos/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/en/foto-timer/terms/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
   </url>
   <url>
     <loc>https://expedire.com.br/es/foto-timer/terminos/</loc>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
   </url>
   <url>
-    <loc>https://expedire.com.br/whatsapp/</loc>
+    <loc>https://expedire.com.br/fr/foto-timer/conditions/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/hi/foto-timer/terms/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hans/foto-timer/terms/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
+  </url>
+  <url>
+    <loc>https://expedire.com.br/zh-hant/foto-timer/terms/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/termos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/terminos/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/conditions/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/terms/"/>
   </url>
 </urlset>

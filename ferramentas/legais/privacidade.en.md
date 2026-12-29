@@ -1,0 +1,126 @@
+# Foto Timer: Privacy Policy
+
+Updated [FILL IN: publication date]
+
+This policy covers the Foto Timer app for Android and the website expedire.com.br. It explains what data is used, by whom, why, and what you can do about it.
+
+## Who is responsible
+
+Foto Timer is published by Expedire{{, the trading name of [LEGAL NAME OF THE BUSINESS]}}{{, Brazilian tax ID (CNPJ) [CNPJ NUMBER]}}{{, located at [BUSINESS ADDRESS]}}, Brazil. It is the controller of the data described here.
+
+Contact for any privacy matter: contato@expedire.com.br. We reply within 15 days. The person in charge of data protection is the owner of Expedire, at the same address.
+
+## Summary
+
+- Your photos, names and timers stay on your device. Expedire does not receive them.
+- The app does not ask you to sign up.
+- The free plan shows ads from Google. To do that, Google collects some data from your device.
+- Paid plans show no ads. Purchases go through Google Play and RevenueCat.
+
+## What stays only on your device
+
+The app stores the photos you take or choose, the names you give them, your timers, the list of finished timers and your preferences. All of it stays in the app's private storage, which other apps cannot access. It is left out of Android backups and of the copy made to a new phone.
+
+Photos are reduced in size and saved without location or the other details a camera writes into the file. They do not appear in your gallery.
+
+When the alarm rings, the photo and the name may appear on the screen, even when the phone is locked. People nearby may see them.
+
+## How long it is kept
+
+- With "Delete photo after finishing" on, which is the default, the photo is deleted 10 minutes after you finish the timer. The record (name, duration and times) is kept for up to 30 days.
+- With that option off, the photo and the record are kept for up to 30 days after finishing.
+- A timer you do not finish is kept, with its photo, until you finish it.
+- Deletion happens while the app is open. If it is closed, it happens the next time it opens.
+- "Finished today" shows only that day's timers. "Delete all", on that screen, deletes every finished timer, from any day, with its photo.
+- Clearing the app's data or uninstalling it deletes everything it stored.
+
+## Permissions
+
+- Camera: to take the photo for each timer. The app does not record video or sound.
+- Notifications, exact alarms and full screen: to alert you when time is up, even with the screen locked.
+- Start at boot, keep the device awake, foreground service, vibration and audio settings: so the alarm rings on time and stays scheduled after the phone restarts.
+- Internet and advertising ID: used only by ads and by the subscription.
+
+To use a photo from your gallery, you pick it in Android's own photo picker. The app receives only the one you chose and keeps a reduced copy.
+
+## Ads (free plan)
+
+On the free plan, the app uses Google AdMob. The app asks Google for non-personalized ads only, meaning ads that are not chosen from your history. Even so, to show ads, limit repetition, measure results and prevent fraud, Google collects directly from your device:
+
+- IP address, which may indicate your approximate location;
+- device identifiers, such as the Android advertising ID;
+- interactions with the app and the ads, such as launches and taps;
+- diagnostic data, such as crashes and performance.
+
+Expedire does not receive this data in a form that identifies you; it only sees totals, such as the number of ads shown. Google handles this data as an independent controller, under its own policy: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+
+Photos, names and timers are never sent.
+
+Where the law requires consent, the app asks before showing ads, and you can change your choice in Settings > Ad privacy. Anywhere, you can reset or delete the advertising ID in Android settings. Subscribing to a paid plan removes ads.
+
+## Subscriptions
+
+Payment is handled by Google Play. Expedire does not receive your card details.
+
+To know which plan is active, we use RevenueCat, which works on our behalf. It receives a random identifier created for the app, purchase data (product, dates, subscription status and the Google Play purchase code) and your IP address, used to estimate your country. We keep this data while the subscription exists and for up to 5 years afterwards, to meet tax and consumer-law duties. See [RevenueCat's policy](https://www.revenuecat.com/privacy).
+
+## When you contact us
+
+If you write to us, we use your email address and your message to reply. The message opened from the app already includes the app version, the Android version and the alarm status; you can delete that before sending. Please do not send photos of other people unless needed.
+
+We keep the conversation for up to 2 years after it is resolved, or longer if the law requires it. You can ask us to delete it sooner. Our email is kept on a server contracted by Expedire.
+
+## This website
+
+The website uses no advertising cookies and no measurement tools. It stores in your browser only your light or dark theme choice. It is hosted by GitHub, which logs visitors' IP addresses for security. Because the website tracks no one, it does not change with your browser's "Do Not Track" signal.
+
+## Who data is shared with
+
+- Google (ads and Google Play);
+- RevenueCat (subscription status);
+- the email server and the website host mentioned above;
+- authorities, when the law requires it.
+
+We do not sell data and we do not use it to build profiles.
+
+## Transfers to other countries
+
+Google, RevenueCat, GitHub and the email server may process data in other countries, mainly the United States. This is needed to show ads, confirm your subscription and reply to you, and lasts as long as each use described above. Transfers rely on those companies' data protection contracts. You can ask us for a copy of the clauses by email; we reply within 15 days.
+
+## Legal bases
+
+Under Brazil's General Data Protection Law (LGPD):
+
+- subscription: performing the contract and meeting legal duties;
+- messages: answering your request and exercising rights;
+- non-personalized ads: our legitimate interest in offering a free plan. Where the law requires consent, the basis is your consent, which you can withdraw at any time.
+
+## Your rights
+
+You can ask, free of charge, for: confirmation that we process your data, access, correction, anonymization, blocking or deletion, portability, and information about who we share it with. You can object to its use and withdraw consent. Write to contato@expedire.com.br.
+
+Because we do not receive what is on your device, only you can see and delete that data, in the app itself. For requests about a subscription, tell us the Google Play order number (it starts with GPA).
+
+You can also complain to Brazil's data protection authority (ANPD), at gov.br/anpd, or to the data protection authority of the country where you live. If that country's law gives you more rights, they apply too.
+
+## Children and teenagers
+
+Foto Timer was made for adults and is not directed at children. We do not knowingly collect data from children or teenagers, and ads are never personalized.
+
+If you photograph someone else, ask for permission; for a child or teenager, ask their parent or guardian. The photo stays only on your device and is your responsibility.
+
+## Security
+
+App data stays in the app's private storage, protected by Android. What leaves the device (ads and subscription) is encrypted in transit. No system is completely secure; if an incident could cause you significant harm, we will tell you and the ANPD.
+
+## Changes to this policy
+
+If the policy changes, the new version will be published on this page with an updated date. Important changes will be announced in the app before they take effect.
+
+## Languages
+
+This policy was written in Portuguese. If a translation differs from it, the Portuguese version prevails, to the extent the law of your country allows.
+
+## Contact
+
+Expedire{{ ([LEGAL NAME OF THE BUSINESS]{{, CNPJ [CNPJ NUMBER]}})}}: contato@expedire.com.br

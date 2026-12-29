@@ -1,0 +1,59 @@
+{
+ "idioma": "Español",
+ "ogLocale": "es_LA",
+ "tempo": { "min": "{n} min", "h": "{n} h", "hm": "{h} h {m}" },
+ "comum": {
+  "pular": "Saltar al contenido", "marca": "Expedire, inicio", "principal": "Principal", "contato": "Contacto",
+  "modoEscuro": "Modo oscuro", "fale": "Escribe a Expedire", "noX": "@getexpedire en X", "rodape": "Pie de página",
+  "privacidade": "Privacidad", "termos": "Términos", "idiomaSite": "Idioma del sitio",
+  "pausar": "Pausar", "continuar": "Reanudar", "mais5": "+5 min"
+ },
+ "nomes": { "cafe": "Pausa del café", "inflavel": "Castillo inflable", "maquina": "Lavadora", "bicicleta": "Bici de alquiler", "pizza": "Pizza al horno", "carro": "Estacionamiento", "panela": "Guiso", "esteira": "Caminadora" },
+ "curtos": { "cafe": "Café", "inflavel": "Inflable", "maquina": "Ropa", "bicicleta": "Bici", "pizza": "Pizza", "carro": "Auto", "panela": "Guiso", "esteira": "Gimnasio" },
+ "alts": {
+  "cafe": "Taza de café sobre la mesa", "inflavel": "Castillo inflable en un parque de atracciones", "maquina": "Lavadora negra con un cesto de ropa delante",
+  "bicicleta": "Bicicleta apoyada en la pared", "pizza": "Pizzas en el horno de la cocina", "carro": "Auto blanco estacionado en la calle",
+  "panela": "Olla echando vapor en la cocina", "esteira": "Fila de caminadoras en un gimnasio"
+ },
+ "inicio": {
+  "titulo": "Expedire, estudio brasileño de aplicaciones",
+  "descricao": "Expedire es un estudio brasileño de aplicaciones. La primera es Foto Timer: tomas una foto y se convierte en un temporizador. Próximamente en Android.",
+  "h1": "Expedire es un estudio brasileño de&nbsp;aplicaciones.",
+  "sub": "La primera se llama Foto Timer.",
+  "frase": "Tomas una foto y se convierte en un temporizador.",
+  "embreve": "Próximamente en Android",
+  "ver": "Verlo en marcha",
+  "ogTitulo": "Estudio brasileño de aplicaciones.",
+  "ogAlt": "El nombre de Expedire junto al bloque amarillo de Foto Timer, con fotos y su tiempo escrito"
+ },
+ "app": {
+  "titulo": "Foto Timer: varios temporizadores con foto",
+  "descricao": "Toma una foto y se convierte en un temporizador. Varios a la vez, cada uno reconocido por su foto, con alarma aunque la pantalla esté bloqueada. Próximamente en Android.",
+  "complemento": "varios temporizadores con foto",
+  "frase": "Tomas una foto y se convierte en un&nbsp;temporizador.",
+  "apoio": "Puedes tener varios temporizadores a la vez, cada uno reconocido por su foto. Cuando uno termina, suena la alarma, aunque la pantalla esté bloqueada.",
+  "avisoAlarme": "La alarma depende de tu dispositivo. Pruébala antes de contar con ella y no uses la app como única protección cuando un retraso pueda causar daño.",
+  "painel": "Panel de Foto Timer", "tema": "Tema", "claro": "Claro", "escuro": "Oscuro", "idioma": "Idioma",
+  "pausarTempos": "Pausar los tiempos", "recomecar": "Empezar de nuevo",
+  "usos": "Sirve para todo lo que tenga una hora para&nbsp;terminar.",
+  "perguntas": "Preguntas",
+  "faq": [
+   ["¿Puedo usar varios temporizadores a la vez?", "Sí. Cada foto es un temporizador y todos corren al mismo tiempo."],
+   ["¿Suena con la pantalla bloqueada?", "Sí. Cuando se acaba un tiempo, la alarma suena aunque la pantalla esté bloqueada."],
+   ["¿Necesita internet o registro?", "No. No pide registro y funciona sin conexión."],
+   ["¿Adónde van las fotos?", "Se quedan en tu dispositivo. Expedire no recibe ninguna."],
+   ["¿Cuándo sale y para qué celulares?", "Próximamente, para Android 7 o posterior."]
+  ],
+  "ogAlt": "Cuatro fotos en el panel de Foto Timer, cada una con su tiempo escrito abajo",
+  "dicas": {
+   "inicio": "Los tiempos de este panel están corriendo. El primero termina enseguida.",
+   "alerta": "Se acabó el tiempo. Termínalo, agrega 5 minutos o siléncialo.",
+   "depois": "Toca Nueva foto para empezar otro temporizador.",
+   "camera": "Elige los minutos y toca el botón amarillo."
+  }
+ },
+ "painel": { "nova": "Nueva foto", "acabou": "Se acabó el tiempo", "encerrar": "Terminar", "silenciar": "Silenciar", "maisCurto": "+5 min", "vazio": "Toma una foto para empezar", "fechar": "Cerrar", "tirar": "Tomar foto", "minutos": "Minutos" },
+ "legal": { "privacidade": "Política de Privacidad de Foto Timer, una aplicación de Expedire.", "termos": "Términos de Uso de Foto Timer, una aplicación de Expedire." },
+ "marcadores": {"razaoSocial":"[RAZÓN SOCIAL DEL NEGOCIO]","cnpj":"[NÚMERO DE CNPJ]","endereco":"[DIRECCIÓN COMERCIAL]","data":"[COMPLETAR: fecha de publicación]"},
+ "argentina": { "rotulo": "Botones para Argentina", "arrependimento": "Arrepentimiento", "baja": "Baja", "assunto": "Arrepentimiento de compra - Foto Timer", "corpo": "Quiero desistir de mi compra. Número de pedido (empieza por GPA): " }
+}

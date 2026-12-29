@@ -3,21 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foto Timer: a foto vira um tempo | Expedire</title>
-<meta name="description" content="No Foto Timer você tira uma foto e ela vira um tempo. Vários tempos correm juntos, cada um reconhecido pela foto, e o alarme toca quando um acaba. Em breve para Android.">
+<title>Foto Timer: vários timers com foto e alarme</title>
+<meta name="description" content="Tire uma foto e ela vira um timer. Vários temporizadores ao mesmo tempo, cada um reconhecido pela foto, com alarme mesmo com a tela bloqueada. Em breve para Android.">
 <link rel="canonical" href="https://expedire.com.br/foto-timer/">
+<link rel="alternate" hreflang="pt-BR" href="https://expedire.com.br/foto-timer/">
+<link rel="alternate" hreflang="en" href="https://expedire.com.br/en/foto-timer/">
+<link rel="alternate" hreflang="es" href="https://expedire.com.br/es/foto-timer/">
+<link rel="alternate" hreflang="fr" href="https://expedire.com.br/fr/foto-timer/">
+<link rel="alternate" hreflang="hi" href="https://expedire.com.br/hi/foto-timer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://expedire.com.br/zh-hans/foto-timer/">
+<link rel="alternate" hreflang="zh-Hant" href="https://expedire.com.br/zh-hant/foto-timer/">
+<link rel="alternate" hreflang="x-default" href="https://expedire.com.br/en/foto-timer/">
 <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Expedire">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Foto Timer: a foto vira um tempo | Expedire">
-<meta property="og:description" content="No Foto Timer você tira uma foto e ela vira um tempo. Vários tempos correm juntos, cada um reconhecido pela foto, e o alarme toca quando um acaba. Em breve para Android.">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_LA">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="hi_IN">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:title" content="Foto Timer: vários timers com foto e alarme">
+<meta property="og:description" content="Tire uma foto e ela vira um timer. Vários temporizadores ao mesmo tempo, cada um reconhecido pela foto, com alarme mesmo com a tela bloqueada. Em breve para Android.">
 <meta property="og:url" content="https://expedire.com.br/foto-timer/">
 <meta property="og:image" content="https://expedire.com.br/assets/og/foto-timer.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Quatro fotos no painel do Foto Timer, cada uma com a etiqueta do tempo no canto">
+<meta property="og:image:alt" content="Quatro fotos no painel do Foto Timer, cada uma com o tempo escrito na base">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@getexpedire">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -26,9 +40,11 @@
 <link rel="preload" href="/assets/fonts/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/manrope-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fotos/maquina.webp" as="image" media="(min-width: 900px)">
 <script>!function(e){var t;try{t=localStorage.getItem("tema")}catch(a){}"claro"!==t&&"escuro"!==t&&(t=matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro"),e.dataset.tema=t,e.classList.add("js")}(document.documentElement)</script>
 <link rel="stylesheet" href="/assets/site.css">
 <script src="/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"Foto Timer","url":"https://expedire.com.br/foto-timer/","description":"Tire uma foto e ela vira um timer. Vários temporizadores ao mesmo tempo, cada um reconhecido pela foto, com alarme mesmo com a tela bloqueada. Em breve para Android.","image":"https://expedire.com.br/assets/foto-timer/icone-192.png","operatingSystem":"Android","applicationCategory":"UtilitiesApplication","inLanguage":["pt-BR","en","es","fr","hi","zh-Hans","zh-Hant"],"publisher":{"@type":"Organization","@id":"https://expedire.com.br/#org","name":"Expedire","url":"https://expedire.com.br/","logo":"https://expedire.com.br/assets/brand/icone-512.png","email":"contato@expedire.com.br","sameAs":["https://x.com/getexpedire"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Expedire","item":"https://expedire.com.br/"},{"@type":"ListItem","position":2,"name":"Foto Timer","item":"https://expedire.com.br/foto-timer/"}]}]}</script>
 </head>
 <body>
 <a class="pula" href="#conteudo">Pular para o conteúdo</a>
@@ -42,11 +58,12 @@
 </header>
 <main id="conteudo">
 <div class="miolo">
-<section class="palco amarelo" data-painel data-reserva='[{"foto":"pizza","nome":"Pizza","alt":"Pizzas assando no forno da cozinha"},{"foto":"cafe","nome":"Café","alt":"Xícara de café na mesa"},{"foto":"inflavel","nome":"Inflável","alt":"Brinquedo inflável em um parque"},{"foto":"bicicleta","nome":"Bicicleta","alt":"Bicicleta encostada na parede"}]'>
+<section class="palco amarelo" data-painel data-reserva="pizza cafe inflavel bicicleta" data-dicas="{&quot;inicio&quot;:&quot;Os tempos deste painel estão correndo. O primeiro acaba daqui a pouco.&quot;,&quot;alerta&quot;:&quot;O tempo acabou. Finalize, peça mais 5 minutos ou silencie.&quot;,&quot;depois&quot;:&quot;Aperte Nova foto para começar outro tempo.&quot;,&quot;camera&quot;:&quot;Escolha os minutos e aperte o botão amarelo.&quot;}">
 <div class="palco__texto">
-<h1 class="palco__nome"><img src="/assets/foto-timer/icone-192.png" width="44" height="44" alt="">Foto Timer</h1>
+<h1 class="palco__nome"><img src="/assets/foto-timer/icone-192.png" width="44" height="44" alt="">Foto Timer <span class="palco__complemento">vários timers com foto</span></h1>
 <p class="palco__frase">Você tira uma foto e ela vira um&nbsp;tempo.</p>
 <p class="palco__apoio">Dá para ter vários tempos correndo juntos, cada um reconhecido pela foto. Quando um acaba, o alarme toca, mesmo com a tela bloqueada.</p>
+<p class="palco__aviso">O alarme depende do aparelho. Teste antes de contar com ele e não use o app como única proteção quando um atraso puder causar dano.</p>
 <p class="embreve">Em breve para Android</p>
 </div>
 <p class="dica so-js" data-dica></p>
@@ -55,8 +72,8 @@
 <div class="tela painel">
 <div class="painel__topo"><strong>Foto Timer</strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="8.3" stroke-width="3" stroke-dasharray="3.4 3.119" stroke-dashoffset="1.7"/><circle cx="12" cy="12" r="5.3" stroke-width="3.4"/></svg></div>
 <div class="grade" role="list" data-n="4" data-forma="alta">
-<div class="foto" role="listitem" data-foto="maquina" data-resta="20" data-estado="correndo"><img src="/assets/fotos/maquina.webp" alt="Máquina de lavar preta com um cesto de roupa na frente" width="800" height="1000"><span class="etiqueta"><span class="nome">Roupa</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">0:20</span></span></span></div>
-<div class="foto" role="listitem" data-foto="panela" data-resta="270" data-estado="correndo"><img src="/assets/fotos/panela.webp" alt="Panela no fogão soltando vapor" width="800" height="1000"><span class="etiqueta"><span class="nome">Feijão</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">4:30</span></span></span></div>
+<div class="foto" role="listitem" data-foto="maquina" data-resta="20" data-estado="correndo"><img src="/assets/fotos/maquina.webp" alt="Máquina de lavar preta com um cesto de roupa na frente" width="800" height="1000" fetchpriority="high"><span class="etiqueta"><span class="nome">Roupa</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">0:20</span></span></span></div>
+<div class="foto" role="listitem" data-foto="panela" data-resta="270" data-estado="correndo"><img src="/assets/fotos/panela.webp" alt="Panela no fogão soltando vapor" width="800" height="1000" fetchpriority="high"><span class="etiqueta"><span class="nome">Feijão</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">4:30</span></span></span></div>
 <div class="foto" role="listitem" data-foto="esteira" data-resta="720" data-estado="correndo"><img src="/assets/fotos/esteira.webp" alt="Fileira de esteiras em uma academia" width="800" height="1000"><span class="etiqueta"><span class="nome">Esteira</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">12 min</span></span></span></div>
 <div class="foto" role="listitem" data-foto="carro" data-resta="2040" data-estado="correndo"><img src="/assets/fotos/carro.webp" alt="Carro branco estacionado na rua" width="800" height="1000"><span class="etiqueta"><span class="nome">Zona azul</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">34 min</span></span></span></div>
 </div>
@@ -66,7 +83,6 @@
 <div class="tela camera" hidden>
 <div class="camera__visor">
 <img src="/assets/fotos/pizza.webp" alt="Pizzas assando no forno da cozinha" width="800" height="1000" loading="lazy">
-<span class="etiqueta" hidden><span class="hora"><span class="tempo">20 min</span></span></span>
 <div class="camera__clarao"></div>
 <button class="camera__fechar" type="button" data-rotulo="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 </div>
@@ -81,42 +97,43 @@
 </div>
 <div class="tela alerta" hidden>
 <p class="alerta__titulo"><svg class="sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><span data-t="acabou">O tempo acabou</span></p>
-<div class="foto" data-estado="acabou"><img src="/assets/fotos/maquina.webp" alt="Máquina de lavar preta com um cesto de roupa na frente" width="800" height="1000"><span class="etiqueta"><span class="nome">Roupa</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">+0:00</span></span></span></div>
-<button class="bt bt--1" type="button" data-acao="encerrar" data-foco data-t="encerrar">Encerrar</button>
-<div class="alerta__par"><button class="bt" type="button" data-acao="mais">+5 min</button><button class="bt" type="button" data-acao="silenciar" data-t="silenciar">Silenciar</button></div>
+<div class="foto" data-estado="acabou"><img src="/assets/fotos/maquina.webp" alt="Máquina de lavar preta com um cesto de roupa na frente" width="800" height="1000" loading="lazy"><span class="etiqueta"><span class="nome">Roupa</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">+0:00</span></span></span></div>
+<button class="bt bt--1" type="button" data-acao="encerrar" data-foco data-t="encerrar">Finalizar</button>
+<div class="alerta__par"><button class="bt" type="button" data-acao="mais" data-t="maisCurto">+5 min</button><button class="bt" type="button" data-acao="silenciar" data-t="silenciar">Silenciar</button></div>
 </div>
 </div>
 <p class="oculto" aria-live="polite" data-aviso></p>
 </div>
 <div class="comandos so-js">
 <fieldset><legend>Tema</legend><div class="escolhas"><label class="escolha"><input type="radio" name="tema" value="claro" checked><span>Claro</span></label><label class="escolha"><input type="radio" name="tema" value="escuro"><span>Escuro</span></label></div></fieldset>
-<fieldset><legend>Idioma</legend><div class="escolhas"><label class="escolha"><input type="radio" name="idioma" value="pt-BR" checked><span>Português</span></label><label class="escolha"><input type="radio" name="idioma" value="en"><span lang="en">English</span></label><label class="escolha"><input type="radio" name="idioma" value="es"><span lang="es">Español</span></label></div></fieldset>
+<label class="seletor"><span>Idioma</span><select name="idioma"><option value="pt-BR" lang="pt-BR" selected>Português</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="hi" lang="hi">हिन्दी</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option></select></label>
 <div class="comandos__acoes">
 <button class="comando" type="button" data-pausa data-pausar="Pausar os tempos" data-continuar="Continuar"><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><svg class="i-segue" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M8 5.5v13L18.5 12z"/></svg><span>Pausar os tempos</span></button>
 <button class="comando" type="button" data-recomecar><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.2-5.1"/><path d="M4.6 4.2v3.4H8"/></svg><span>Recomeçar</span></button>
 </div>
 </div>
+<script type="application/json" data-painel-textos>{"pt-BR":{"t":{"nova":"Nova foto","acabou":"O tempo acabou","encerrar":"Finalizar","silenciar":"Silenciar","maisCurto":"+5 min","vazio":"Tire uma foto para começar","fechar":"Fechar","tirar":"Tirar foto","minutos":"Minutos"},"nomes":{"cafe":"Café","inflavel":"Inflável","maquina":"Roupa","bicicleta":"Bicicleta","pizza":"Pizza","carro":"Zona azul","panela":"Feijão","esteira":"Esteira"},"alts":{"cafe":"Xícara de café na mesa","inflavel":"Brinquedo inflável em um parque","maquina":"Máquina de lavar preta com um cesto de roupa na frente","bicicleta":"Bicicleta encostada na parede","pizza":"Pizzas assando no forno da cozinha","carro":"Carro branco estacionado na rua","panela":"Panela no fogão soltando vapor","esteira":"Fileira de esteiras em uma academia"},"tempo":{"min":"{n} min","h":"{n} h","hm":"{h} h {m}"}},"en":{"t":{"nova":"New photo","acabou":"Time’s up","encerrar":"Finish","silenciar":"Silence","maisCurto":"+5 min","vazio":"Take a photo to start","fechar":"Close","tirar":"Take photo","minutos":"Minutes"},"nomes":{"cafe":"Coffee","inflavel":"Bouncer","maquina":"Laundry","bicicleta":"Bike","pizza":"Pizza","carro":"Parking","panela":"Soup","esteira":"Treadmill"},"alts":{"cafe":"Cup of coffee on a table","inflavel":"Inflatable bouncy castle at a fairground","maquina":"Black washing machine with a laundry basket in front","bicicleta":"Bicycle leaning against a wall","pizza":"Pizzas baking in a kitchen oven","carro":"White car parked on the street","panela":"Pot steaming on the stove","esteira":"Row of treadmills in a gym"},"tempo":{"min":"{n} min","h":"{n} h","hm":"{h} h {m}"}},"es":{"t":{"nova":"Nueva foto","acabou":"Se acabó el tiempo","encerrar":"Terminar","silenciar":"Silenciar","maisCurto":"+5 min","vazio":"Toma una foto para empezar","fechar":"Cerrar","tirar":"Tomar foto","minutos":"Minutos"},"nomes":{"cafe":"Café","inflavel":"Inflable","maquina":"Ropa","bicicleta":"Bici","pizza":"Pizza","carro":"Auto","panela":"Guiso","esteira":"Gimnasio"},"alts":{"cafe":"Taza de café sobre la mesa","inflavel":"Castillo inflable en un parque de atracciones","maquina":"Lavadora negra con un cesto de ropa delante","bicicleta":"Bicicleta apoyada en la pared","pizza":"Pizzas en el horno de la cocina","carro":"Auto blanco estacionado en la calle","panela":"Olla echando vapor en la cocina","esteira":"Fila de caminadoras en un gimnasio"},"tempo":{"min":"{n} min","h":"{n} h","hm":"{h} h {m}"}},"fr":{"t":{"nova":"Nouvelle photo","acabou":"Temps écoulé","encerrar":"Terminer","silenciar":"Couper le son","maisCurto":"+5 min","vazio":"Prenez une photo pour commencer","fechar":"Fermer","tirar":"Prendre la photo","minutos":"Minutes"},"nomes":{"cafe":"Café","inflavel":"Gonflable","maquina":"Lessive","bicicleta":"Vélo","pizza":"Pizza","carro":"Parking","panela":"Soupe","esteira":"Tapis"},"alts":{"cafe":"Tasse de café sur une table","inflavel":"Château gonflable dans une fête foraine","maquina":"Lave-linge noir avec un panier à linge devant","bicicleta":"Vélo appuyé contre un mur","pizza":"Pizzas qui cuisent dans le four de la cuisine","carro":"Voiture blanche garée dans la rue","panela":"Casserole fumante sur la cuisinière","esteira":"Rangée de tapis de course dans une salle de sport"},"tempo":{"min":"{n} min","h":"{n} h","hm":"{h} h {m}"}},"hi":{"t":{"nova":"नई फ़ोटो","acabou":"समय पूरा","encerrar":"ख़त्म करें","silenciar":"चुप करें","maisCurto":"+5 मिनट","vazio":"शुरू करने के लिए फ़ोटो लें","fechar":"बंद करें","tirar":"फ़ोटो लें","minutos":"मिनट"},"nomes":{"cafe":"कॉफ़ी","inflavel":"झूला","maquina":"कपड़े","bicicleta":"साइकिल","pizza":"पिज़्ज़ा","carro":"पार्किंग","panela":"दाल","esteira":"ट्रेडमिल"},"alts":{"cafe":"मेज़ पर कॉफ़ी का कप","inflavel":"मेले में हवा वाला उछाल झूला","maquina":"काली वॉशिंग मशीन और उसके आगे कपड़ों की टोकरी","bicicleta":"दीवार से टिकी साइकिल","pizza":"रसोई के ओवन में पकते पिज़्ज़ा","carro":"सड़क पर खड़ी सफ़ेद कार","panela":"चूल्हे पर भाप छोड़ता बर्तन","esteira":"जिम में ट्रेडमिल की कतार"},"tempo":{"min":"{n} मि","h":"{n} घं","hm":"{h} घं {m}"}},"zh-Hans":{"t":{"nova":"拍新照片","acabou":"时间到","encerrar":"结束","silenciar":"静音","maisCurto":"+5 分钟","vazio":"拍张照片，开始计时","fechar":"关闭","tirar":"拍照","minutos":"分钟"},"nomes":{"cafe":"咖啡","inflavel":"城堡","maquina":"洗衣","bicicleta":"单车","pizza":"披萨","carro":"停车","panela":"炖汤","esteira":"跑步机"},"alts":{"cafe":"桌上的一杯咖啡","inflavel":"游乐场里的充气城堡","maquina":"黑色洗衣机，前面放着洗衣篮","bicicleta":"靠在墙边的自行车","pizza":"厨房烤箱里正在烤的披萨","carro":"停在街边的白色汽车","panela":"灶上冒着热气的锅","esteira":"健身房里的一排跑步机"},"tempo":{"min":"{n} 分钟","h":"{n} 小时","hm":"{h}时{m}"}},"zh-Hant":{"t":{"nova":"拍新照片","acabou":"時間到","encerrar":"結束","silenciar":"靜音","maisCurto":"+5 分鐘","vazio":"拍張照片，開始計時","fechar":"關閉","tirar":"拍照","minutos":"分鐘"},"nomes":{"cafe":"咖啡","inflavel":"城堡","maquina":"洗衣","bicicleta":"單車","pizza":"披薩","carro":"停車","panela":"燉湯","esteira":"跑步機"},"alts":{"cafe":"桌上的一杯咖啡","inflavel":"遊樂園裡的充氣城堡","maquina":"黑色洗衣機，前面放著洗衣籃","bicicleta":"靠在牆邊的腳踏車","pizza":"廚房烤箱裡正在烤的披薩","carro":"停在路邊的白色汽車","panela":"爐子上冒著熱氣的鍋子","esteira":"健身房裡的一排跑步機"},"tempo":{"min":"{n} 分鐘","h":"{n} 小時","hm":"{h}時{m}"}}}</script>
 </section>
 </div>
 <section class="bloco miolo" aria-labelledby="usos">
 <h2 id="usos">Serve para qualquer coisa que tenha hora para&nbsp;acabar.</h2>
-<div class="usos-rolo" data-tempos>
+<div class="usos-rolo" data-tempos="{&quot;min&quot;:&quot;{n} min&quot;,&quot;h&quot;:&quot;{n} h&quot;,&quot;hm&quot;:&quot;{h} h {m}&quot;}">
 <ul class="usos">
 <li><div class="foto" data-foto="pizza" data-resta="495" data-estado="correndo"><img src="/assets/fotos/pizza.webp" alt="Pizzas assando no forno da cozinha" width="800" height="1000" loading="lazy"><span class="etiqueta"><span class="nome">Pizza no forno</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">8:15</span></span></span></div></li>
 <li><div class="foto" data-foto="cafe" data-resta="720" data-estado="correndo"><img src="/assets/fotos/cafe.webp" alt="Xícara de café na mesa" width="800" height="1000" loading="lazy"><span class="etiqueta"><span class="nome">Pausa do café</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">12 min</span></span></span></div></li>
 <li><div class="foto" data-foto="inflavel" data-resta="1200" data-estado="correndo"><img src="/assets/fotos/inflavel.webp" alt="Brinquedo inflável em um parque" width="800" height="1000" loading="lazy"><span class="etiqueta"><span class="nome">Inflável</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">20 min</span></span></span></div></li>
-<li><div class="foto" data-foto="bicicleta" data-resta="2700" data-estado="correndo"><img src="/assets/fotos/bicicleta.webp" alt="Bicicleta encostada na parede" width="800" height="1000" loading="lazy"><span class="etiqueta"><span class="nome">Bicicleta alugada</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">45 min</span></span></span></div></li>
+<li><div class="foto" data-foto="bicicleta" data-resta="3900" data-estado="correndo"><img src="/assets/fotos/bicicleta.webp" alt="Bicicleta encostada na parede" width="800" height="1000" loading="lazy"><span class="etiqueta"><span class="nome">Bicicleta alugada</span><span class="hora"><svg class="i-sino" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10.6a5 5 0 0 1 10 0v4.1l1.6 2.4H5.4L7 14.7z"/><path d="M10.4 20.4a1.7 1.7 0 0 0 3.2 0M12 5.5V4"/><path d="M4.4 4.4A8.6 8.6 0 0 0 2.6 9M19.6 4.4A8.6 8.6 0 0 1 21.4 9"/></svg><svg class="i-pausa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><rect x="5.4" y="4.6" width="4.6" height="14.8" rx="0.6"/><rect x="14" y="4.6" width="4.6" height="14.8" rx="0.6"/></svg><span class="tempo">1 h 05</span></span></span></div></li>
 </ul>
 </div>
 </section>
 <section class="bloco miolo ficha" aria-labelledby="saber">
-<h2 id="saber">Bom saber</h2>
+<h2 id="saber">Perguntas</h2>
 <dl>
-<div><dt>Conta</dt><dd>O app não pede cadastro.</dd></div>
-<div><dt>Internet</dt><dd>Funciona sem conexão.</dd></div>
-<div><dt>Fotos</dt><dd>Ficam só no seu aparelho. A&nbsp;Expedire não recebe nenhuma.</dd></div>
-<div><dt>Idiomas</dt><dd>Português, inglês e espanhol.</dd></div>
-<div><dt>Sistema</dt><dd>Android, em breve.</dd></div>
+<div><dt>Dá para usar vários timers ao mesmo tempo?</dt><dd>Sim. Cada foto é um tempo, e eles correm juntos.</dd></div>
+<div><dt>O alarme toca com a tela bloqueada?</dt><dd>Toca. Quando um tempo acaba, o alarme soa mesmo com a tela bloqueada.</dd></div>
+<div><dt>Precisa de internet ou cadastro?</dt><dd>Não. O app não pede cadastro e funciona sem conexão.</dd></div>
+<div><dt>Para onde vão as fotos?</dt><dd>Ficam só no seu aparelho. A&nbsp;Expedire não recebe nenhuma.</dd></div>
+<div><dt>Quando sai e em que celular?</dt><dd>Em breve, para Android 7 ou mais novo.</dd></div>
 </dl>
 </section>
 </main>
@@ -132,6 +149,17 @@
 <li><a href="/foto-timer/">Foto Timer</a></li>
 <li><a href="/foto-timer/privacidade/">Privacidade</a></li>
 <li><a href="/foto-timer/termos/">Termos</a></li>
+</ul>
+</nav>
+<nav class="rodape__idiomas" aria-label="Idioma do site">
+<ul>
+<li><a href="/foto-timer/" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português</a></li>
+<li><a href="/en/foto-timer/" lang="en" hreflang="en">English</a></li>
+<li><a href="/es/foto-timer/" lang="es" hreflang="es">Español</a></li>
+<li><a href="/fr/foto-timer/" lang="fr" hreflang="fr">Français</a></li>
+<li><a href="/hi/foto-timer/" lang="hi" hreflang="hi">हिन्दी</a></li>
+<li><a href="/zh-hans/foto-timer/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li>
+<li><a href="/zh-hant/foto-timer/" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li>
 </ul>
 </nav>
 <p>© 2026 Expedire</p>
