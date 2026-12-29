@@ -1,4 +1,4 @@
-/* Expedire. O site é preto, branco e cinza neutro; as cores que aparecem são dos aplicativos. */
+/* Expedire. A página é neutra, clara ou escura; a cor vem do bloco de cada aplicativo. */
 
 @font-face {
   font-family: Manrope;
@@ -35,12 +35,22 @@
 }
 
 :root {
-  --preto: #0f0f0f;
-  --claro: #f4f4f4;
+  color-scheme: light;
+  --claro: #f6f6f4;
   --tinta: #111;
-  --base: #e4e4e4;
   --amarelo: #ffc629;
   --vermelho: #c4281c;
+  /* Modo claro. O escuro vem logo abaixo, duas vezes: pelo aparelho e pela escolha da pessoa. */
+  --fundo: var(--claro);
+  --texto: var(--tinta);
+  --apoio: #5c5c5c;
+  --linha: rgba(0, 0, 0, 0.16);
+  --foco: var(--tinta);
+  --base: #e4e4e2;
+  --bloco: var(--amarelo);
+  --rodape: #0f0f0f;
+  --etq-fundo: var(--tinta);
+  --etq-letra: var(--claro);
   --letra: Manrope, "Manrope Reserva", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   /* As peças do app usam a letra do sistema, como o app. */
   --letra-app: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -54,6 +64,35 @@
     --mola: linear(0, 0.091, 0.281, 0.485, 0.662, 0.799, 0.894, 0.955, 0.991, 1.009, 1.015, 1.016, 1.014, 1.01, 1.007, 1.005, 1.003, 1.001, 1, 1, 1);
     --toque: linear(0, 0.135, 0.411, 0.689, 0.901, 1.03, 1.086, 1.093, 1.074, 1.046, 1.022, 1.004, 1);
   }
+}
+/* Modo escuro. Sem JavaScript vale a preferência do aparelho; com ele, o <html> sempre leva data-tema. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema]) {
+    color-scheme: dark;
+    --fundo: #141414;
+    --texto: #f4f4f2;
+    --apoio: #b0b0ac;
+    --linha: rgba(255, 255, 255, 0.16);
+    --foco: var(--amarelo);
+    --base: #262624;
+    --bloco: #f3b91d;
+    --rodape: #1e1e1c;
+    --etq-fundo: #f5f2ec;
+    --etq-letra: #16140f;
+  }
+}
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --fundo: #141414;
+  --texto: #f4f4f2;
+  --apoio: #b0b0ac;
+  --linha: rgba(255, 255, 255, 0.16);
+  --foco: var(--amarelo);
+  --base: #262624;
+  --bloco: #f3b91d;
+  --rodape: #1e1e1c;
+  --etq-fundo: #f5f2ec;
+  --etq-letra: #16140f;
 }
 
 *,
@@ -82,21 +121,25 @@ body {
   color: var(--texto);
   overflow-wrap: break-word;
 }
-.claro,
-.vitrine {
-  --fundo: var(--claro);
+/* Superfícies com cor própria, iguais nos dois modos: o bloco do aplicativo e o rodapé. */
+.amarelo {
+  --fundo: var(--bloco);
   --texto: var(--tinta);
-  --apoio: #5c5c5c;
-  --linha: rgba(0, 0, 0, 0.16);
+  --apoio: #4a3e0c;
+  --linha: rgba(17, 17, 17, 0.22);
   --foco: var(--tinta);
+  --etq-fundo: var(--tinta);
+  --etq-letra: var(--claro);
+  border-radius: clamp(36px, 5vw, 60px);
+  background: var(--fundo);
+  color: var(--texto);
 }
-.preto,
 .rodape {
-  --fundo: var(--preto);
+  --fundo: var(--rodape);
   --texto: var(--claro);
   --apoio: #b4b4b4;
   --linha: rgba(255, 255, 255, 0.16);
-  --foco: #fff;
+  --foco: var(--amarelo);
 }
 img,
 svg {
@@ -187,8 +230,37 @@ html:not(.js) .so-js {
 .topo nav {
   display: flex;
   gap: 2px;
-  margin-right: -12px;
+  margin-left: auto;
 }
+/* Claro ou escuro: só o ícone, com alvo de 44 px. Mostra o modo para o qual troca. */
+.tema {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-right: -12px;
+  border-radius: 50%;
+  transition: transform 0.25s var(--toque);
+}
+.tema:hover {
+  background: var(--linha);
+}
+.tema:active {
+  transform: scale(0.9);
+}
+.tema svg {
+  width: 20px;
+  height: 20px;
+}
+.tema .i-sol,
+:root[data-tema="escuro"] .tema .i-lua {
+  display: none;
+}
+:root[data-tema="escuro"] .tema .i-sol {
+  display: block;
+}
+
 .topo nav a {
   display: inline-flex;
   align-items: center;
@@ -323,22 +395,6 @@ html:not(.js) .so-js {
 .foto[data-estado="pausado"] .i-pausa {
   display: block;
 }
-.foto--g {
-  --etq: clamp(40px, 12cqi, 54px);
-  --canto-etiqueta: 22px;
-  --etq-nome: clamp(16px, 4.4cqi, 20px);
-  container-type: inline-size;
-}
-.foto--g > .etiqueta {
-  padding: 0.25em 0.5em 0.35em;
-}
-.foto--p {
-  --canto: 22px;
-  --etq: 17px;
-}
-.foto--p > .etiqueta {
-  padding: 4px 8px 6px 9px;
-}
 .i-sino,
 .sino {
   transform-origin: 50% 12%;
@@ -375,7 +431,7 @@ html:not(.js) .so-js {
 
 /* Início */
 .abre {
-  padding-block: clamp(24px, 4.6vw, 64px) clamp(28px, 3.6vw, 48px);
+  padding-block: clamp(24px, 3.6vw, 36px) clamp(28px, 3.6vw, 40px);
 }
 .abre h1 {
   max-width: 22ch;
@@ -391,34 +447,80 @@ html:not(.js) .so-js {
   font-size: clamp(1.125rem, 1rem + 0.6vw, 1.5rem);
   color: var(--apoio);
 }
+
+/* O bloco do aplicativo no início: o texto de um lado, duas colunas de tempos correndo do outro. */
 .vitrine {
   display: grid;
-  gap: clamp(24px, 5vw, 72px);
-  padding: clamp(16px, 4vw, 56px);
-  border-radius: clamp(36px, 5vw, 60px);
-  background: var(--fundo);
-  color: var(--texto);
+  overflow: hidden;
+  contain: paint;
 }
-.vitrine__foto {
+.colunas {
+  --vao: clamp(8px, 1vw, 14px);
   display: grid;
-  gap: 6px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--vao);
+  height: clamp(250px, 72vw, 330px);
+  padding-inline: clamp(16px, 4vw, 28px);
 }
-.vitrine__foto .foto {
-  --canto: clamp(22px, 3vw, 32px);
-  aspect-ratio: 1;
+.coluna {
+  position: relative;
+  overflow: hidden;
+}
+/* Cada coluna traz a lista duas vezes; andar metade da altura emenda o ciclo sem salto. */
+.coluna__rolo {
+  position: absolute;
+  inset: 0 0 auto;
+}
+/* Só anda com JavaScript, que é quem liga o botão de pausa. */
+.js .coluna__rolo {
+  animation: sobe 84s linear infinite;
+  animation-delay: -5s;
+  will-change: transform;
+}
+.js .coluna--desce .coluna__rolo {
+  animation-direction: reverse;
+  animation-delay: -33s;
+}
+.coluna__lista {
+  display: grid;
+  gap: var(--vao);
+  margin: 0;
+  padding: 0 0 var(--vao);
+  list-style: none;
+}
+.coluna .foto {
+  --canto: clamp(18px, 2.2vw, 26px);
+  --etq: clamp(17px, 1.9vw, 24px);
+  --etq-nome: clamp(11px, 1vw, 14px);
+}
+@keyframes sobe {
+  to {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+.parado .coluna__rolo,
+.fora .coluna__rolo {
+  animation-play-state: paused;
 }
 .vitrine__texto {
-  padding: 0 4px 12px;
+  padding: clamp(20px, 5vw, 32px) clamp(20px, 5vw, 32px) clamp(24px, 6vw, 36px);
 }
+/* Sobre o bloco o fundo do ícone some; o desenho encosta na margem do texto. */
 .vitrine__nome {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 6px;
 }
 .vitrine__nome img {
   width: clamp(56px, 6vw, 76px);
   height: auto;
+  margin-left: calc(clamp(56px, 6vw, 76px) * -0.17);
   border-radius: 22%;
+}
+/* No escuro o bloco é um pouco menos luminoso que o ícone; assim o quadrado dele continua sumindo. */
+.amarelo .vitrine__nome img,
+.amarelo .palco__nome img {
+  mix-blend-mode: darken;
 }
 .vitrine h2 {
   font-size: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
@@ -442,36 +544,38 @@ html:not(.js) .so-js {
   font-weight: 700;
   color: var(--apoio);
 }
-.vitrine .botao {
+.vitrine__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
   margin-top: clamp(24px, 3vw, 40px);
 }
 @media (min-width: 760px) {
   .vitrine {
-    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, min(44%, 476px));
+    column-gap: clamp(28px, 4vw, 64px);
+    min-height: clamp(430px, 36vw, 500px);
+    padding-inline: clamp(32px, 4vw, 56px);
   }
-  .vitrine__foto .foto {
-    aspect-ratio: 4 / 5;
+  .colunas {
+    order: 2;
+    height: auto;
+    padding-inline: 0;
+  }
+  .js .coluna--sobe .coluna__rolo {
+    animation-delay: -8s;
   }
   .vitrine__texto {
+    order: 1;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    align-self: stretch;
-    padding: 4px 0 50px;
+    padding: clamp(32px, 4vw, 52px) 0;
   }
   .vitrine__frase {
     margin-top: auto;
     padding-top: 32px;
-  }
-}
-@media (min-width: 1100px) {
-  .vitrine {
-    grid-template-columns: minmax(0, 430px) minmax(0, 1fr);
-    padding: 44px;
-  }
-  .vitrine__foto .foto {
-    aspect-ratio: 1;
   }
 }
 
@@ -493,9 +597,6 @@ html:not(.js) .so-js {
   height: 16px;
   flex: none;
 }
-.vitrine__foto .comando {
-  justify-self: start;
-}
 
 /* Rodapé, que é também o contato */
 .rodape {
@@ -503,10 +604,6 @@ html:not(.js) .so-js {
   padding-block: clamp(48px, 7vw, 96px) 28px;
   background: var(--fundo);
   color: var(--texto);
-}
-.preto .rodape {
-  margin-top: clamp(56px, 8vw, 112px);
-  border-top: 1px solid var(--linha);
 }
 .rodape h2 {
   font-size: 1.0625rem;
@@ -569,15 +666,17 @@ html:not(.js) .so-js {
 }
 
 /* Página do Foto Timer */
+/* O palco inteiro fica dentro do bloco do aplicativo. */
 .palco {
   display: grid;
   gap: clamp(28px, 4vw, 48px);
-  padding-block: clamp(24px, 4vw, 56px) 0;
+  margin-top: clamp(6px, 1.4vw, 16px);
+  padding: clamp(24px, 4vw, 52px) clamp(16px, 4vw, 56px) clamp(20px, 4vw, 44px);
 }
 .palco__nome {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 6px;
   font-size: 1.25rem;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -585,6 +684,7 @@ html:not(.js) .so-js {
 .palco__nome img {
   width: 44px;
   height: 44px;
+  margin-left: -7px;
   border-radius: 22%;
 }
 .palco__frase {
@@ -710,7 +810,7 @@ html:not(.js) .so-js {
     width: 392px;
   }
   .palco__texto {
-    padding-top: clamp(8px, 3vw, 48px);
+    padding-top: 8px;
   }
   .palco__demo {
     grid-column: 2;
@@ -721,6 +821,17 @@ html:not(.js) .so-js {
     grid-row: 3;
     margin-inline: 0;
     padding-bottom: 8px;
+  }
+}
+@media (min-width: 900px) and (max-width: 1139px) {
+  .palco {
+    grid-template-columns: minmax(0, 1fr) 340px;
+  }
+  .aparelho {
+    width: 340px;
+  }
+  .palco__frase {
+    font-size: 3rem;
   }
 }
 
@@ -745,7 +856,9 @@ html:not(.js) .so-js {
   font-family: var(--letra-app);
   line-height: 1.2;
 }
-.aparelho[data-tema="escuro"] {
+/* Sem escolha no painel, ele acompanha o modo da página. */
+.aparelho[data-tema="escuro"],
+:root[data-tema="escuro"] .aparelho:not([data-tema]) {
   --a-fundo: #12110f;
   --a-texto: #f5f2ec;
   --a-base: #282621;
@@ -1271,7 +1384,27 @@ html:not(.js) .so-js {
   @view-transition {
     navigation: auto;
   }
+  /* A página chega de baixo para cima, em sequência. */
+  .abre h1,
+  .abre p,
+  .vitrine,
+  .palco {
+    animation: entra 0.8s var(--mola) backwards;
+  }
+  .abre p {
+    animation-delay: 0.08s;
+  }
+  .vitrine {
+    animation-delay: 0.16s;
+  }
 }
+@keyframes entra {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

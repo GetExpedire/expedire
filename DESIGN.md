@@ -2,19 +2,30 @@
 
 ## Ideia
 
-O site da Expedire é preto, branco e cinza neutro. As cores que aparecem são dos aplicativos: no Foto Timer, amarelo e vermelho, e o fundo de papel dentro do painel.
+A página da Expedire é neutra, clara ou escura. A cor vem dos aplicativos: cada um ganha um bloco grande na cor dele, de cantos bem arredondados, que é o centro da página. O do Foto Timer é amarelo, com texto em tinta, e é igual nos dois modos. No início o bloco apresenta o app; em `/foto-timer/` o palco inteiro fica dentro dele. Um segundo aplicativo entra com outro bloco, na cor dele.
 
-Os tempos escritos nas páginas correm de verdade. Na página do app, o painel é o do aplicativo: o primeiro tempo acaba em 20 segundos, o alerta abre e quem visita encerra, pede mais 5 minutos ou silencia. "Nova foto" abre a câmera e começa outro tempo.
+Os tempos escritos nas páginas correm de verdade. No início, duas colunas de fotos com tempo andam dentro do bloco, uma para cima e outra para baixo. Na página do app, o painel é o do aplicativo: o primeiro tempo acaba em 20 segundos, o alerta abre e quem visita encerra, pede mais 5 minutos ou silencia. "Nova foto" abre a câmera e começa outro tempo.
 
 ## Cores
 
-| Nome | Valor | Uso |
-|---|---|---|
-| preto | `#0F0F0F` | fundo do início, da 404 e do rodapé |
-| claro | `#F4F4F4` | fundo das outras páginas; texto sobre o preto |
-| tinta | `#111111` | texto, botões e etiqueta do tempo |
-| amarelo | `#FFC629` | só para começar um tempo, no painel do app |
-| vermelho | `#C4281C` | só para tempo esgotado |
+| Nome | Claro | Escuro | Uso |
+|---|---|---|---|
+| fundo | `#F6F6F4` | `#141414` | a página |
+| texto | `#111111` | `#F4F4F2` | títulos e texto |
+| apoio | `#5C5C5C` | `#B0B0AC` | texto secundário |
+| bloco | `#FFC629` | `#F3B91D` | o bloco do Foto Timer; no escuro é um pouco menos luminoso para não ofuscar |
+| rodapé | `#0F0F0F` | `#1E1E1C` | sempre separado do corpo: preto sobre o claro, um tom acima do fundo no escuro |
+| foco | `#111111` | `#FFC629` | contorno do teclado; no bloco é tinta, no rodapé é amarelo |
+
+Fixas nos dois modos: tinta `#111111` (texto e botão dentro do bloco, etiqueta do tempo), apoio dentro do bloco `#4A3E0C`, amarelo `#FFC629` (ícone do app, começar um tempo no painel, pular para o conteúdo) e vermelho `#C4281C` (só tempo esgotado).
+
+Sobre o bloco, o fundo amarelo do ícone do app some e fica só o desenho da câmera ao lado do nome.
+
+## Claro e escuro
+
+O site segue a preferência do aparelho. O botão no cabeçalho (lua no claro, sol no escuro) troca o modo e a escolha fica guardada no navegador; um script curto no `<head>` aplica o modo antes da primeira pintura, para nada piscar. Sem JavaScript vale a preferência do aparelho e o botão não aparece.
+
+O painel do app começa no modo da página e a acompanha. Quando alguém usa os botões Claro/Escuro do painel, eles passam a mandar só nele.
 
 ## Logo
 
@@ -26,11 +37,11 @@ Manrope 400, 600 e 700 no site. As peças do app (etiqueta, painel, alerta, câm
 
 ## A etiqueta do tempo
 
-Reproduz `PhotoTab` do app: fica no canto de baixo à esquerda da foto, só o canto de cima à direita é arredondado (18), tinta no tema claro e papel no escuro. Esgotado é vermelho com sino e sinal de mais. Pausado tem o símbolo de pausa e a foto escurecida. O formato do tempo é o do app: minutos a partir de 10, minutos e segundos abaixo disso. Se não couber, a letra diminui.
+Reproduz `PhotoTab` do app: fica no canto de baixo à esquerda da foto, só o canto de cima à direita é arredondado (18), tinta no tema claro e papel no escuro. Dentro do bloco amarelo é sempre tinta. Esgotado é vermelho com sino e sinal de mais. Pausado tem o símbolo de pausa e a foto escurecida. O formato do tempo é o do app: minutos a partir de 10, minutos e segundos abaixo disso. Se não couber, a letra diminui.
 
 ## Movimento
 
-Só `transform` e `opacity`. As molas são as do app (espaço e toque), escritas como `linear()`. Fora da tela, com a aba escondida ou em pausa, os tempos e o sino param. Com "reduzir movimento", nada desliza nem balança; os números continuam mudando e o botão de pausa segue disponível. Sem JavaScript, o painel aparece parado e os comandos somem.
+Só `transform` e `opacity`. As molas são as do app (espaço e toque), escritas como `linear()`. A página chega de baixo para cima, em sequência. As colunas do início dão uma volta a cada 84 segundos; cada uma traz a lista de fotos duas vezes e anda metade da própria altura, o que emenda o ciclo sem salto (a segunda lista fica escondida do leitor de tela). Fora da tela, com a aba escondida ou em pausa, as colunas, os tempos e o sino param. Com "reduzir movimento", nada desliza nem balança; os números continuam mudando e o botão de pausa segue disponível. Sem JavaScript, as colunas e o painel aparecem parados e os comandos somem.
 
 ## Regras de texto
 

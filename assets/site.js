@@ -3,6 +3,43 @@
   'use strict';
 
   const calmo = matchMedia('(prefers-reduced-motion: reduce)');
+
+  /* Claro ou escuro: segue o aparelho até a pessoa escolher; a escolha fica guardada. O <head> já pôs data-tema antes da primeira pintura. */
+  const pagina = document.documentElement;
+  const aparelhoEscuro = matchMedia('(prefers-color-scheme: dark)');
+  const temaGuardado = () => {
+    try {
+      const t = localStorage.getItem('tema');
+      return t === 'claro' || t === 'escuro' ? t : null;
+    } catch {
+      return null;
+    }
+  };
+  const temaDoAparelho = () => (aparelhoEscuro.matches ? 'escuro' : 'claro');
+  const aoMudarTema = [];
+  const botoesTema = [...document.querySelectorAll('[data-modo]')];
+  const poeTema = (tema) => {
+    pagina.dataset.tema = tema;
+    botoesTema.forEach((b) => b.setAttribute('aria-pressed', String(tema === 'escuro')));
+    const cor = getComputedStyle(document.body).backgroundColor;
+    document.querySelectorAll('meta[name="theme-color"]').forEach((m) => (m.content = cor));
+    aoMudarTema.forEach((f) => f(tema));
+  };
+  botoesTema.forEach((b) =>
+    b.addEventListener('click', () => {
+      const tema = pagina.dataset.tema === 'escuro' ? 'claro' : 'escuro';
+      try {
+        localStorage.setItem('tema', tema);
+      } catch {
+        /* Sem armazenamento a escolha vale só nesta página. */
+      }
+      if (document.startViewTransition && !calmo.matches) document.startViewTransition(() => poeTema(tema));
+      else poeTema(tema);
+    }),
+  );
+  aparelhoEscuro.addEventListener('change', () => temaGuardado() || poeTema(temaDoAparelho()));
+  addEventListener('storage', (e) => e.key === 'tema' && poeTema(temaGuardado() ?? temaDoAparelho()));
+  poeTema(pagina.dataset.tema === 'escuro' || pagina.dataset.tema === 'claro' ? pagina.dataset.tema : temaDoAparelho());
   const MOLA = (() => {
     const mola = 'linear(0,0.091,0.281,0.485,0.662,0.799,0.894,0.955,0.991,1.009,1.015,1.016,1.014,1.01,1.007,1.005,1.003,1.001,1,1,1)';
     return window.CSS && CSS.supports('transition-timing-function', mola) ? mola : 'cubic-bezier(0.2,0.9,0.25,1)';
@@ -386,12 +423,25 @@
       fila.shift();
       volta();
     });
-    raiz.querySelectorAll('input[name="tema"]').forEach((r) => r.addEventListener('change', () => r.checked && (aparelho.dataset.tema = r.value)));
+    /* O painel começa no modo da página e a acompanha até alguém mexer em Claro/Escuro; daí em diante só esses botões mandam nele. */
+    const temas = [...raiz.querySelectorAll('input[name="tema"]')];
+    let temaEscolhido = false;
+    const temaDoPainel = (tema) => {
+      aparelho.dataset.tema = tema;
+      temas.forEach((r) => (r.checked = r.value === tema));
+    };
+    temas.forEach((r) =>
+      r.addEventListener('change', () => {
+        if (!r.checked) return;
+        temaEscolhido = true;
+        aparelho.dataset.tema = r.value;
+      }),
+    );
+    temaDoPainel(pagina.dataset.tema);
+    aoMudarTema.push((tema) => temaEscolhido || temaDoPainel(tema));
     raiz.querySelectorAll('input[name="idioma"]').forEach((r) => r.addEventListener('change', () => r.checked && idioma(r.value)));
     raiz.querySelector('[data-recomecar]').addEventListener('click', comeca);
 
-    const tema = raiz.querySelector('input[name="tema"]:checked');
-    if (tema) aparelho.dataset.tema = tema.value;
     const lida = raiz.querySelector('input[name="idioma"]:checked');
     comeca();
     if (lida && lida.value !== lingua) idioma(lida.value);
