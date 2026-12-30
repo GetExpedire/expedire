@@ -27,11 +27,10 @@ Cuando suena la alarma, la foto y el nombre pueden aparecer en la pantalla, incl
 
 ## Durante cuánto tiempo
 
-- Con "Borrar la foto al terminar" activada, que es lo predeterminado, la foto se borra 10 minutos después de que terminas el tiempo. El registro (nombre, duración y horas) se guarda hasta 30 días.
-- Con esa opción desactivada, la foto y el registro se guardan hasta 30 días después de terminar.
+- La foto y el registro (nombre, duración y horas) quedan en "Terminados" durante 12 horas después de que terminas el tiempo. Luego se borran.
 - Un tiempo que no terminas se guarda, con su foto, hasta que lo termines.
 - El borrado ocurre con la app abierta. Si está cerrada, ocurre la próxima vez que se abra.
-- "Terminados hoy" muestra solo los del día. "Borrar todo", en esa pantalla, borra todos los terminados, de cualquier día, con sus fotos.
+- "Borrar todo", en esa pantalla, borra al momento todos los terminados, con sus fotos.
 - Borrar los datos de la app o desinstalarla elimina todo lo que guardó.
 
 ## Permisos

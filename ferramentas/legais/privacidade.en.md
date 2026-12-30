@@ -27,11 +27,10 @@ When the alarm rings, the photo and the name may appear on the screen, even when
 
 ## How long it is kept
 
-- With "Delete photo after finishing" on, which is the default, the photo is deleted 10 minutes after you finish the timer. The record (name, duration and times) is kept for up to 30 days.
-- With that option off, the photo and the record are kept for up to 30 days after finishing.
+- The photo and the record (name, duration and times) stay in "Finished" for 12 hours after you finish the timer. Then they are deleted.
 - A timer you do not finish is kept, with its photo, until you finish it.
 - Deletion happens while the app is open. If it is closed, it happens the next time it opens.
-- "Finished today" shows only that day's timers. "Delete all", on that screen, deletes every finished timer, from any day, with its photo.
+- "Delete all", on that screen, immediately deletes every finished timer, with its photo.
 - Clearing the app's data or uninstalling it deletes everything it stored.
 
 ## Permissions

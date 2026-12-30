@@ -27,11 +27,10 @@ Quando o alarme toca, a foto e o nome podem aparecer na tela, inclusive com o ce
 
 ## Por quanto tempo
 
-- Com "Apagar foto após finalizar" ligado, que é o padrão, a foto é apagada 10 minutos depois que você finaliza o tempo. O registro (nome, duração e horários) fica por até 30 dias.
-- Com essa opção desligada, a foto e o registro ficam por até 30 dias depois de finalizados.
+- A foto e o registro (nome, duração e horários) ficam em "Finalizados" por 12 horas depois que você finaliza o tempo. Depois são apagados.
 - Um tempo que você não finaliza fica guardado, com a foto, até você finalizar.
 - A exclusão acontece com o app aberto. Se ele estiver fechado, acontece na próxima vez que abrir.
-- "Finalizados hoje" mostra só os do dia. "Apagar tudo", nessa tela, apaga todos os finalizados, de qualquer dia, com as fotos.
+- "Apagar tudo", nessa tela, apaga na hora todos os finalizados, com as fotos.
 - Limpar os dados do app ou desinstalá-lo apaga tudo o que ele guardou.
 
 ## Permissões

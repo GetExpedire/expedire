@@ -366,8 +366,9 @@ export function naoAchada({ t, i, textos, logo, empresa }) {
 /** Privacidade e termos, do markdown já convertido. */
 export function legal({ t, i, textos, logo, empresa }, tipo, { titulo, data, corpo }) {
   const preenche = (html) => Object.keys(t.marcadores).reduce((h, chave) => h.replaceAll(t.marcadores[chave], () => dado(t, empresa, chave)), html);
-  const quando = empresa.data
-    ? data.replace(t.marcadores.data, () => `<time datetime="${empresa.data}">${new Intl.DateTimeFormat(i.codigo, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(empresa.data))}</time>`)
+  const dia = tipo === 'privacidade' ? empresa.dataPrivacidade || empresa.data : empresa.data;
+  const quando = dia
+    ? data.replace(t.marcadores.data, () => `<time datetime="${dia}">${new Intl.DateTimeFormat(i.codigo, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(dia))}</time>`)
     : preenche(data);
   const texto = preenche(corpo);
   const sobrou = (quando + texto).replace(/<mark>[^<]*<\/mark>/g, '').match(/\[[^\]]*\]/);

@@ -8,7 +8,7 @@ import { SITE, IDIOMAS, LEGAIS, caminho, inicio, app, naoAchada, legal } from '.
 import { converte } from './markdown.mjs';
 
 /** Data que vai no <lastmod>; troque quando o conteúdo mudar. */
-const DATA = '2026-12-29';
+const DATA = '2026-12-30';
 
 const repo = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ler = (arquivo) => readFileSync(join(repo, arquivo), 'utf8');

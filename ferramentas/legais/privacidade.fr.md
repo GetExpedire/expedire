@@ -27,11 +27,10 @@ Quand l’alarme sonne, la photo et le nom peuvent apparaître à l’écran, m�
 
 ## Combien de temps
 
-- Avec « Supprimer la photo une fois terminé » activé, ce qui est le réglage par défaut, la photo est supprimée 10 minutes après la fin du minuteur. La fiche (nom, durée et horaires) est conservée jusqu’à 30 jours.
-- Avec cette option désactivée, la photo et la fiche sont conservées jusqu’à 30 jours après la fin.
+- La photo et la fiche (nom, durée et horaires) restent dans « Terminés » pendant 12 heures après la fin du minuteur. Elles sont ensuite supprimées.
 - Un minuteur que vous ne terminez pas est conservé, avec sa photo, jusqu’à ce que vous le terminiez.
 - La suppression se fait quand l’application est ouverte. Si elle est fermée, elle se fait à la prochaine ouverture.
-- « Terminés aujourd’hui » n’affiche que ceux du jour. « Tout supprimer », sur cet écran, supprime tous les minuteurs terminés, quel que soit le jour, avec leurs photos.
+- « Tout supprimer », sur cet écran, supprime aussitôt tous les minuteurs terminés, avec leurs photos.
 - Effacer les données de l’application ou la désinstaller supprime tout ce qu’elle a enregistré.
 
 ## Autorisations
