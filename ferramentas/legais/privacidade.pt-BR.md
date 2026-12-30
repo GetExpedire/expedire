@@ -12,35 +12,37 @@ Contato para qualquer assunto de privacidade: contato@expedire.com.br. Respondem
 
 ## Resumo
 
-- Suas fotos, os nomes e os tempos ficam só no seu aparelho. A Expedire não os recebe.
+- Suas fotos, os nomes, os tempos e os lembretes ficam só no seu aparelho. A Expedire não os recebe.
 - O app não pede cadastro.
 - O plano gratuito mostra anúncios do Google. Para isso, o Google coleta alguns dados do aparelho.
 - Os planos pagos não mostram anúncios. A compra passa pelo Google Play e pelo RevenueCat.
 
 ## O que fica só no seu aparelho
 
-O app guarda as fotos que você tira ou escolhe, os nomes que você dá a elas, os tempos, a lista de finalizados e as suas preferências. Tudo isso fica na área privada do app, que outros aplicativos não acessam. Não entra no backup do Android nem na cópia para um celular novo.
+O app guarda as fotos que você tira ou escolhe, os nomes que você dá a elas, os tempos, a lista de finalizados, os lembretes (hora e repetição) e as suas preferências. Tudo isso fica na área privada do app, que outros aplicativos não acessam. Não entra no backup do Android nem na cópia para um celular novo.
 
 As fotos são reduzidas e salvas sem localização e sem os outros dados que a câmera grava no arquivo. Elas não aparecem na galeria.
 
-Quando o alarme toca, a foto e o nome podem aparecer na tela, inclusive com o celular bloqueado. Quem estiver perto pode ver.
+No aviso de um tempo ou de um lembrete, a foto e o nome podem aparecer na notificação e na tela do alarme. A tela do alarme aparece mesmo com o celular bloqueado; na notificação, a tela bloqueada segue a configuração do aparelho. Quem estiver perto pode ver.
 
 ## Por quanto tempo
 
 - A foto e o registro (nome, duração e horários) ficam em "Finalizados" por 12 horas depois que você finaliza o tempo. Depois são apagados.
 - Um tempo que você não finaliza fica guardado, com a foto, até você finalizar.
+- Um lembrete fica guardado, com a foto, até você apagar.
+- Um lembrete de uma vez marcado como "Feito" fica em "Feitos" por 7 dias e depois é apagado, com a foto.
 - A exclusão acontece com o app aberto. Se ele estiver fechado, acontece na próxima vez que abrir.
 - "Apagar tudo", nessa tela, apaga na hora todos os finalizados, com as fotos.
 - Limpar os dados do app ou desinstalá-lo apaga tudo o que ele guardou.
 
 ## Permissões
 
-- Câmera: para tirar a foto de cada tempo. O app não grava vídeo nem som.
-- Notificações, alarmes exatos e tela cheia: para avisar quando o tempo acaba, mesmo com a tela bloqueada.
+- Câmera: para tirar a foto de cada tempo ou lembrete. O app não grava vídeo nem som.
+- Notificações, alarmes exatos e tela cheia: para avisar quando o tempo acaba ou chega a hora do lembrete, mesmo com a tela bloqueada.
 - Iniciar com o aparelho, manter o aparelho acordado, serviço em primeiro plano, vibração e ajustes de áudio: para o alarme tocar na hora certa e continuar marcado depois que o celular reinicia.
 - Internet e identificador de publicidade: usados só pelos anúncios e pela assinatura.
 
-Para usar uma foto da galeria, você escolhe a imagem no seletor do próprio Android. O app só recebe a que você escolheu e guarda uma cópia reduzida.
+Para usar uma foto da galeria, você escolhe a imagem no seletor do próprio Android. O app só recebe a que você escolheu e guarda uma cópia reduzida. Uma foto enviada ao Foto Timer pelo "Compartilhar" também é copiada para o app e fica no seu aparelho.
 
 ## Anúncios (plano gratuito)
 
@@ -53,7 +55,7 @@ No plano gratuito, o app usa o Google AdMob. O app pede ao Google somente anúnc
 
 A Expedire não recebe esses dados de forma que identifique você; vê apenas números somados, como total de exibições. O Google trata esses dados como controlador independente, conforme a sua política: [Como o Google usa informações de sites ou apps que usam seus serviços](https://policies.google.com/technologies/partner-sites?hl=pt-BR).
 
-Fotos, nomes e tempos nunca são enviados.
+Fotos, nomes, tempos e lembretes nunca são enviados.
 
 Onde a lei exige consentimento, o app pergunta antes de mostrar anúncios, e você pode mudar a escolha em Ajustes > Privacidade dos anúncios. Em qualquer lugar, você pode redefinir ou apagar o identificador de publicidade nas configurações do Android. Assinar um plano pago remove os anúncios.
 

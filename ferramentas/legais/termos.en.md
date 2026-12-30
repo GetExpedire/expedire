@@ -6,20 +6,20 @@ These terms are the contract between you and Expedire{{, the trading name of [LE
 
 ## What matters most
 
-- **The alarm depends on your device and may be late or not ring. Do not use the app as your only safeguard where a delay could cause harm.**
+- **The alarm and reminder alerts depend on your device and may be late or not ring. Do not use the app as your only safeguard where a delay could cause harm.**
 - The free plan limits how many timers you can run and shows ads.
 - The subscription is monthly and renews automatically until you cancel in Google Play.
 - You can withdraw within 7 days after each charge and get your money back.
 
 ## What the app does
 
-Photo Timer runs several timers at once, each identified by a photo, and rings an alarm when each one ends.
+Photo Timer runs several timers at once, each identified by a photo, and rings an alarm when each one ends. It also creates photo reminders, which alert you at the set time with an alarm or a notification.
 
 ## The alarm may fail
 
-**The alarm depends on your device and on Android. It may be late or not ring if the phone is off, out of battery or restarting; if the alarm volume is low; if Do Not Disturb is on; if notification, alarm and full-screen permissions are missing; if the app is force-stopped; or under the battery restrictions some manufacturers apply.**
+**The alarm and reminder alerts depend on your device and on Android. They may be late or not ring if the phone is off, out of battery or restarting; if the alarm volume is low; if Do Not Disturb is on; if notification, alarm and full-screen permissions are missing; if the app is force-stopped; or under the battery restrictions some manufacturers apply.**
 
-**Do not use the app as your only safeguard where a delay could harm people or property, such as medication, medical care, fire and unattended cooking, dangerous equipment or supervising children.**
+**Do not use the app, with timers or reminders, as your only safeguard where a delay or a failure could harm people or property, such as medication, medical care, fire and unattended cooking, dangerous equipment or supervising children.**
 
 Use "Test alarm" in Settings before relying on it, and again after updating Android. The app shows a warning when it detects that the alarm may not ring.
 

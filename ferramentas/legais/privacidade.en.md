@@ -12,35 +12,37 @@ Contact for any privacy matter: contato@expedire.com.br. We reply within 15 days
 
 ## Summary
 
-- Your photos, names and timers stay on your device. Expedire does not receive them.
+- Your photos, names, timers and reminders stay on your device. Expedire does not receive them.
 - The app does not ask you to sign up.
 - The free plan shows ads from Google. To do that, Google collects some data from your device.
 - Paid plans show no ads. Purchases go through Google Play and RevenueCat.
 
 ## What stays only on your device
 
-The app stores the photos you take or choose, the names you give them, your timers, the list of finished timers and your preferences. All of it stays in the app's private storage, which other apps cannot access. It is left out of Android backups and of the copy made to a new phone.
+The app stores the photos you take or choose, the names you give them, your timers, the list of finished timers, your reminders (time and repetition) and your preferences. All of it stays in the app's private storage, which other apps cannot access. It is left out of Android backups and of the copy made to a new phone.
 
 Photos are reduced in size and saved without location or the other details a camera writes into the file. They do not appear in your gallery.
 
-When the alarm rings, the photo and the name may appear on the screen, even when the phone is locked. People nearby may see them.
+When a timer or a reminder alerts you, the photo and the name may appear in the notification and on the alarm screen. The alarm screen shows even when the phone is locked; for the notification, the lock screen follows your device settings. People nearby may see them.
 
 ## How long it is kept
 
 - The photo and the record (name, duration and times) stay in "Finished" for 12 hours after you finish the timer. Then they are deleted.
 - A timer you do not finish is kept, with its photo, until you finish it.
+- A reminder is kept, with its photo, until you delete it.
+- A one-time reminder marked "Done" stays in "Done" for 7 days and is then deleted, with its photo.
 - Deletion happens while the app is open. If it is closed, it happens the next time it opens.
 - "Delete all", on that screen, immediately deletes every finished timer, with its photo.
 - Clearing the app's data or uninstalling it deletes everything it stored.
 
 ## Permissions
 
-- Camera: to take the photo for each timer. The app does not record video or sound.
-- Notifications, exact alarms and full screen: to alert you when time is up, even with the screen locked.
+- Camera: to take the photo for each timer or reminder. The app does not record video or sound.
+- Notifications, exact alarms and full screen: to alert you when time is up or a reminder is due, even with the screen locked.
 - Start at boot, keep the device awake, foreground service, vibration and audio settings: so the alarm rings on time and stays scheduled after the phone restarts.
 - Internet and advertising ID: used only by ads and by the subscription.
 
-To use a photo from your gallery, you pick it in Android's own photo picker. The app receives only the one you chose and keeps a reduced copy.
+To use a photo from your gallery, you pick it in Android's own photo picker. The app receives only the one you chose and keeps a reduced copy. A photo sent to Photo Timer through "Share" is also copied into the app and stays on your device.
 
 ## Ads (free plan)
 
@@ -53,7 +55,7 @@ On the free plan, the app uses Google AdMob. The app asks Google for non-persona
 
 Expedire does not receive this data in a form that identifies you; it only sees totals, such as the number of ads shown. Google handles this data as an independent controller, under its own policy: [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
-Photos, names and timers are never sent.
+Photos, names, timers and reminders are never sent.
 
 Where the law requires consent, the app asks before showing ads, and you can change your choice in Settings > Ad privacy. Anywhere, you can reset or delete the advertising ID in Android settings. Subscribing to a paid plan removes ads.
 

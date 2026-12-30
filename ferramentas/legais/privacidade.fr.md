@@ -12,35 +12,37 @@ Contact pour toute question de confidentialité : contato@expedire.com.br. Nous 
 
 ## En bref
 
-- Vos photos, leurs noms et vos minuteurs restent uniquement sur votre appareil. Expedire ne les reçoit pas.
+- Vos photos, leurs noms, vos minuteurs et vos rappels restent uniquement sur votre appareil. Expedire ne les reçoit pas.
 - L’application ne demande pas de compte.
 - La formule gratuite affiche des publicités de Google. Pour cela, Google collecte certaines données de l’appareil.
 - Les formules payantes n’affichent pas de publicité. L’achat passe par Google Play et RevenueCat.
 
 ## Ce qui reste uniquement sur votre appareil
 
-L’application enregistre les photos que vous prenez ou choisissez, les noms que vous leur donnez, vos minuteurs, la liste des minuteurs terminés et vos préférences. Tout reste dans l’espace privé de l’application, auquel les autres applications n’ont pas accès. Rien n’entre dans la sauvegarde Android ni dans la copie vers un nouveau téléphone.
+L’application enregistre les photos que vous prenez ou choisissez, les noms que vous leur donnez, vos minuteurs, la liste des minuteurs terminés, vos rappels (heure et répétition) et vos préférences. Tout reste dans l’espace privé de l’application, auquel les autres applications n’ont pas accès. Rien n’entre dans la sauvegarde Android ni dans la copie vers un nouveau téléphone.
 
 Les photos sont réduites et enregistrées sans localisation ni les autres informations que l’appareil photo écrit dans le fichier. Elles n’apparaissent pas dans la galerie.
 
-Quand l’alarme sonne, la photo et le nom peuvent apparaître à l’écran, même si le téléphone est verrouillé. Les personnes proches peuvent les voir.
+Quand un minuteur ou un rappel vous prévient, la photo et le nom peuvent apparaître dans la notification et sur l’écran d’alarme. L’écran d’alarme s’affiche même si le téléphone est verrouillé ; pour la notification, l’écran verrouillé suit les réglages de l’appareil. Les personnes proches peuvent les voir.
 
 ## Combien de temps
 
 - La photo et la fiche (nom, durée et horaires) restent dans « Terminés » pendant 12 heures après la fin du minuteur. Elles sont ensuite supprimées.
 - Un minuteur que vous ne terminez pas est conservé, avec sa photo, jusqu’à ce que vous le terminiez.
+- Un rappel est conservé, avec sa photo, jusqu’à ce que vous le supprimiez.
+- Un rappel ponctuel marqué « Fait » reste dans « Faits » pendant 7 jours, puis il est supprimé, avec sa photo.
 - La suppression se fait quand l’application est ouverte. Si elle est fermée, elle se fait à la prochaine ouverture.
 - « Tout supprimer », sur cet écran, supprime aussitôt tous les minuteurs terminés, avec leurs photos.
 - Effacer les données de l’application ou la désinstaller supprime tout ce qu’elle a enregistré.
 
 ## Autorisations
 
-- Appareil photo : pour prendre la photo de chaque minuteur. L’application n’enregistre ni vidéo ni son.
-- Notifications, alarmes exactes et plein écran : pour vous prévenir quand le temps est écoulé, même écran verrouillé.
+- Appareil photo : pour prendre la photo de chaque minuteur ou rappel. L’application n’enregistre ni vidéo ni son.
+- Notifications, alarmes exactes et plein écran : pour vous prévenir quand le temps est écoulé ou qu’un rappel arrive, même écran verrouillé.
 - Démarrage avec l’appareil, maintien de l’appareil en éveil, service de premier plan, vibration et réglages audio : pour que l’alarme sonne à l’heure et reste programmée après un redémarrage.
 - Internet et identifiant publicitaire : utilisés uniquement par la publicité et l’abonnement.
 
-Pour utiliser une photo de la galerie, vous la choisissez dans le sélecteur d’Android. L’application ne reçoit que celle que vous avez choisie et en garde une copie réduite.
+Pour utiliser une photo de la galerie, vous la choisissez dans le sélecteur d’Android. L’application ne reçoit que celle que vous avez choisie et en garde une copie réduite. Une photo envoyée à Photo Timer avec « Partager » est aussi copiée dans l’application et reste sur votre appareil.
 
 ## Publicité (formule gratuite)
 
@@ -53,7 +55,7 @@ Dans la formule gratuite, l’application utilise Google AdMob. Elle demande à 
 
 Expedire ne reçoit pas ces données sous une forme qui vous identifie ; elle ne voit que des totaux, comme le nombre de publicités affichées. Google traite ces données en tant que responsable indépendant, selon sa propre politique : [Comment Google utilise les informations provenant de sites ou d’applications qui utilisent ses services](https://policies.google.com/technologies/partner-sites?hl=fr).
 
-Les photos, les noms et les minuteurs ne sont jamais envoyés.
+Les photos, les noms, les minuteurs et les rappels ne sont jamais envoyés.
 
 Là où la loi exige un consentement, l’application le demande avant d’afficher des publicités, et vous pouvez modifier votre choix dans Réglages > Confidentialité des publicités. Partout, vous pouvez réinitialiser ou supprimer l’identifiant publicitaire dans les paramètres Android. S’abonner à une formule payante supprime les publicités.
 

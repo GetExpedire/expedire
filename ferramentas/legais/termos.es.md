@@ -6,20 +6,20 @@ Estos términos son el contrato entre tú y Expedire{{, nombre comercial de [RAZ
 
 ## Lo más importante
 
-- **La alarma depende de tu dispositivo y puede retrasarse o no sonar. No uses la app como única protección cuando un retraso pueda causar daño.**
+- **La alarma y los avisos de recordatorio dependen de tu dispositivo y pueden retrasarse o no sonar. No uses la app como única protección cuando un retraso pueda causar daño.**
 - El plan gratuito tiene un límite de tiempos y muestra anuncios.
 - La suscripción es mensual y se renueva automáticamente hasta que la canceles en Google Play.
 - Puedes desistir en un plazo de 7 días después de cada cobro y recuperar tu dinero.
 
 ## Qué hace la app
 
-Foto Timer cuenta varios tiempos a la vez, cada uno identificado con una foto, y hace sonar una alarma cuando cada uno termina.
+Foto Timer cuenta varios tiempos a la vez, cada uno identificado con una foto, y hace sonar una alarma cuando cada uno termina. También crea recordatorios con foto, que avisan a la hora fijada con alarma o notificación.
 
 ## La alarma puede fallar
 
-**La alarma depende del dispositivo y de Android. Puede retrasarse o no sonar si el teléfono está apagado, sin batería o reiniciándose; con el volumen de la alarma bajo; en modo No molestar; sin los permisos de notificaciones, alarma y pantalla completa; si se fuerza la detención de la app; o con las restricciones de batería que aplican algunos fabricantes.**
+**La alarma y los avisos de recordatorio dependen del dispositivo y de Android. Pueden retrasarse o no sonar si el teléfono está apagado, sin batería o reiniciándose; con el volumen de la alarma bajo; en modo No molestar; sin los permisos de notificaciones, alarma y pantalla completa; si se fuerza la detención de la app; o con las restricciones de batería que aplican algunos fabricantes.**
 
-**No uses la app como único control cuando un retraso pueda dañar a personas o bienes, como con medicamentos, cuidados médicos, fuego y cocina sin nadie cerca, equipos peligrosos o la supervisión de niños.**
+**No uses la app, con tiempos o con recordatorios, como único control cuando un retraso o una falla pueda dañar a personas o bienes, como con medicamentos, cuidados médicos, fuego y cocina sin nadie cerca, equipos peligrosos o la supervisión de niños.**
 
 Usa "Probar alarma", en Ajustes, antes de contar con ella, y otra vez después de actualizar Android. La app muestra un aviso cuando detecta que la alarma puede no sonar.
 

@@ -6,20 +6,20 @@ Ces conditions sont le contrat entre vous et Expedire{{, nom commercial de [RAIS
 
 ## L’essentiel
 
-- **L’alarme dépend de votre appareil et peut sonner en retard ou ne pas sonner. N’utilisez pas l’application comme seule protection lorsqu’un retard peut causer un dommage.**
+- **L’alarme et les alertes de rappel dépendent de votre appareil et peuvent arriver en retard ou ne pas sonner. N’utilisez pas l’application comme seule protection lorsqu’un retard peut causer un dommage.**
 - La formule gratuite limite le nombre de minuteurs et affiche des publicités.
 - L’abonnement est mensuel et se renouvelle automatiquement jusqu’à ce que vous l’annuliez dans Google Play.
 - Vous pouvez vous rétracter dans les 7 jours qui suivent chaque prélèvement et être remboursé.
 
 ## Ce que fait l’application
 
-Photo Timer fait tourner plusieurs minuteurs en même temps, chacun identifié par une photo, et fait sonner une alarme à la fin de chacun.
+Photo Timer fait tourner plusieurs minuteurs en même temps, chacun identifié par une photo, et fait sonner une alarme à la fin de chacun. Elle crée aussi des rappels avec photo, qui vous préviennent à l’heure choisie par une alarme ou une notification.
 
 ## L’alarme peut ne pas fonctionner
 
-**L’alarme dépend de l’appareil et d’Android. Elle peut sonner en retard ou ne pas sonner si le téléphone est éteint, déchargé ou en cours de redémarrage ; si le volume de l’alarme est bas ; en mode Ne pas déranger ; sans les autorisations de notification, d’alarme et de plein écran ; si l’application est arrêtée de force ; ou à cause des restrictions de batterie appliquées par certains fabricants.**
+**L’alarme et les alertes de rappel dépendent de l’appareil et d’Android. Elles peuvent arriver en retard ou ne pas sonner si le téléphone est éteint, déchargé ou en cours de redémarrage ; si le volume de l’alarme est bas ; en mode Ne pas déranger ; sans les autorisations de notification, d’alarme et de plein écran ; si l’application est arrêtée de force ; ou à cause des restrictions de batterie appliquées par certains fabricants.**
 
-**N’utilisez pas l’application comme seul moyen de contrôle lorsqu’un retard peut nuire à des personnes ou à des biens : médicaments, soins médicaux, feu et cuisson sans surveillance, équipements dangereux ou surveillance d’enfants.**
+**N’utilisez pas l’application, avec des minuteurs ou des rappels, comme seul moyen de contrôle lorsqu’un retard ou une défaillance peut nuire à des personnes ou à des biens : médicaments, soins médicaux, feu et cuisson sans surveillance, équipements dangereux ou surveillance d’enfants.**
 
 Utilisez « Tester l’alarme », dans les Réglages, avant de compter sur elle, puis de nouveau après une mise à jour d’Android. L’application affiche un avertissement lorsqu’elle détecte que l’alarme risque de ne pas sonner.
 

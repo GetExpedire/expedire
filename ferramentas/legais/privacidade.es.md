@@ -12,35 +12,37 @@ Contacto para cualquier asunto de privacidad: contato@expedire.com.br. Respondem
 
 ## Resumen
 
-- Tus fotos, los nombres y los tiempos se quedan solo en tu dispositivo. Expedire no los recibe.
+- Tus fotos, los nombres, los tiempos y los recordatorios se quedan solo en tu dispositivo. Expedire no los recibe.
 - La app no pide registro.
 - El plan gratuito muestra anuncios de Google. Para ello, Google recopila algunos datos del dispositivo.
 - Los planes de pago no muestran anuncios. La compra pasa por Google Play y RevenueCat.
 
 ## Qué se queda solo en tu dispositivo
 
-La app guarda las fotos que tomas o eliges, los nombres que les pones, los tiempos, la lista de terminados y tus preferencias. Todo queda en el espacio privado de la app, al que otras aplicaciones no acceden. No entra en la copia de seguridad de Android ni en la copia a un teléfono nuevo.
+La app guarda las fotos que tomas o eliges, los nombres que les pones, los tiempos, la lista de terminados, los recordatorios (hora y repetición) y tus preferencias. Todo queda en el espacio privado de la app, al que otras aplicaciones no acceden. No entra en la copia de seguridad de Android ni en la copia a un teléfono nuevo.
 
 Las fotos se reducen y se guardan sin ubicación ni los demás datos que la cámara escribe en el archivo. No aparecen en la galería.
 
-Cuando suena la alarma, la foto y el nombre pueden aparecer en la pantalla, incluso con el teléfono bloqueado. Quien esté cerca puede verlos.
+En el aviso de un tiempo o de un recordatorio, la foto y el nombre pueden aparecer en la notificación y en la pantalla de la alarma. La pantalla de la alarma aparece incluso con el teléfono bloqueado; en la notificación, la pantalla bloqueada sigue los ajustes del dispositivo. Quien esté cerca puede verlos.
 
 ## Durante cuánto tiempo
 
 - La foto y el registro (nombre, duración y horas) quedan en "Terminados" durante 12 horas después de que terminas el tiempo. Luego se borran.
 - Un tiempo que no terminas se guarda, con su foto, hasta que lo termines.
+- Un recordatorio se guarda, con su foto, hasta que lo borres.
+- Un recordatorio de una sola vez marcado como "Hecho" queda en "Hechos" durante 7 días y luego se borra, con su foto.
 - El borrado ocurre con la app abierta. Si está cerrada, ocurre la próxima vez que se abra.
 - "Borrar todo", en esa pantalla, borra al momento todos los terminados, con sus fotos.
 - Borrar los datos de la app o desinstalarla elimina todo lo que guardó.
 
 ## Permisos
 
-- Cámara: para tomar la foto de cada tiempo. La app no graba video ni sonido.
-- Notificaciones, alarmas exactas y pantalla completa: para avisarte cuando se acaba el tiempo, incluso con la pantalla bloqueada.
+- Cámara: para tomar la foto de cada tiempo o recordatorio. La app no graba video ni sonido.
+- Notificaciones, alarmas exactas y pantalla completa: para avisarte cuando se acaba el tiempo o llega la hora del recordatorio, incluso con la pantalla bloqueada.
 - Iniciar con el dispositivo, mantenerlo activo, servicio en primer plano, vibración y ajustes de audio: para que la alarma suene a tiempo y siga programada después de reiniciar el teléfono.
 - Internet e identificador de publicidad: los usan solo los anuncios y la suscripción.
 
-Para usar una foto de la galería, la eliges en el selector del propio Android. La app solo recibe la que elegiste y guarda una copia reducida.
+Para usar una foto de la galería, la eliges en el selector del propio Android. La app solo recibe la que elegiste y guarda una copia reducida. Una foto enviada a Foto Timer con "Compartir" también se copia a la app y se queda en tu dispositivo.
 
 ## Anuncios (plan gratuito)
 
@@ -53,7 +55,7 @@ En el plan gratuito, la app usa Google AdMob. La app pide a Google solo anuncios
 
 Expedire no recibe estos datos de forma que te identifique; solo ve totales, como el número de anuncios mostrados. Google trata estos datos como responsable independiente, según su propia política: [Cómo usa Google la información de sitios o aplicaciones que utilizan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es).
 
-Las fotos, los nombres y los tiempos nunca se envían.
+Las fotos, los nombres, los tiempos y los recordatorios nunca se envían.
 
 Donde la ley exige consentimiento, la app pregunta antes de mostrar anuncios, y puedes cambiar tu elección en Ajustes > Privacidad de los anuncios. En cualquier lugar, puedes restablecer o borrar el identificador de publicidad en los ajustes de Android. Suscribirte a un plan de pago quita los anuncios.
 

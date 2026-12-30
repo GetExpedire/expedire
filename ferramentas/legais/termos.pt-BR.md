@@ -6,20 +6,20 @@ Estes termos são o contrato entre você e a Expedire{{, nome usado por [RAZÃO 
 
 ## O mais importante
 
-- **O alarme depende do seu aparelho e pode atrasar ou não tocar. Não use o app como única proteção quando um atraso puder causar dano.**
+- **O alarme e os avisos de lembrete dependem do seu aparelho e podem atrasar ou não tocar. Não use o app como única proteção quando um atraso puder causar dano.**
 - O plano gratuito tem limite de tempos e mostra anúncios.
 - A assinatura é mensal e se renova sozinha até você cancelar no Google Play.
 - Você pode desistir em até 7 dias depois de cada cobrança e receber o valor de volta.
 
 ## O que o app faz
 
-O Foto Timer conta vários tempos ao mesmo tempo, cada um identificado por uma foto, e toca um alarme quando cada um acaba.
+O Foto Timer conta vários tempos ao mesmo tempo, cada um identificado por uma foto, e toca um alarme quando cada um acaba. Também cria lembretes com foto, que avisam na hora marcada com alarme ou notificação.
 
 ## O alarme pode falhar
 
-**O alarme depende do aparelho e do Android. Ele pode atrasar ou não tocar se o celular estiver desligado, sem bateria ou reiniciando; com o volume do alarme baixo; no modo Não Perturbe; sem as permissões de notificação, alarme e tela cheia; se o app for forçado a parar; ou com as restrições de bateria que alguns fabricantes aplicam.**
+**O alarme e os avisos de lembrete dependem do aparelho e do Android. Podem atrasar ou não tocar se o celular estiver desligado, sem bateria ou reiniciando; com o volume do alarme baixo; no modo Não Perturbe; sem as permissões de notificação, alarme e tela cheia; se o app for forçado a parar; ou com as restrições de bateria que alguns fabricantes aplicam.**
 
-**Não use o app como única forma de controle quando um atraso puder causar dano a pessoas ou a bens, como em remédios, cuidados médicos, fogo e cozinha sem ninguém por perto, equipamentos perigosos ou supervisão de crianças.**
+**Não use o app, com tempos ou com lembretes, como única forma de controle quando um atraso ou uma falha puder causar dano a pessoas ou a bens, como em remédios, cuidados médicos, fogo e cozinha sem ninguém por perto, equipamentos perigosos ou supervisão de crianças.**
 
 Use "Testar alarme", em Ajustes, antes de contar com ele, e de novo depois de atualizar o Android. O app mostra um aviso quando percebe que o alarme pode não tocar.
 
