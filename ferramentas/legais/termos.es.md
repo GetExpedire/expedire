@@ -7,13 +7,15 @@ Estos términos son el contrato entre tú y Expedire{{, nombre comercial de [RAZ
 ## Lo más importante
 
 - **La alarma y los avisos de recordatorio dependen de tu dispositivo y pueden retrasarse o no sonar. No uses la app como única protección cuando un retraso pueda causar daño.**
-- El plan gratuito tiene un límite de tiempos y muestra anuncios.
-- La suscripción es mensual y se renueva automáticamente hasta que la canceles en Google Play.
-- Puedes desistir en un plazo de 7 días después de cada cobro y recuperar tu dinero.
+- El plan Gratis tiene un límite de 5 timers y 5 recordatorios y muestra anuncios.
+- La suscripción es mensual o anual y se renueva automáticamente hasta que la canceles en Google Play.
+- Al principio, el precio puede ser menor. Después sube al normal. Los dos aparecen antes de suscribirte.
+- Puedes desistir en un plazo de 7 días después de cada cobro, también de las renovaciones, y recuperar tu dinero.
+- Si vives en Argentina: [Botón de arrepentimiento](https://expedire.com.br/es/foto-timer/terminos/#boton-de-arrepentimiento) y [Botón de baja](https://expedire.com.br/es/foto-timer/terminos/#boton-de-baja).
 
 ## Qué hace la app
 
-Foto Timer cuenta varios tiempos a la vez, cada uno identificado con una foto, y hace sonar una alarma cuando cada uno termina. También crea recordatorios con foto, que avisan a la hora fijada con alarma o notificación.
+Foto Timer cuenta varios tiempos (timers) a la vez, cada uno identificado con una foto, y hace sonar una alarma cuando cada uno termina. También crea recordatorios con foto, que avisan a la hora fijada con alarma o notificación. Tiene widgets para la pantalla de inicio y puede mostrar los timers en curso y los próximos recordatorios en una notificación.
 
 ## La alarma puede fallar
 
@@ -21,7 +23,7 @@ Foto Timer cuenta varios tiempos a la vez, cada uno identificado con una foto, y
 
 **No uses la app, con tiempos o con recordatorios, como único control cuando un retraso o una falla pueda dañar a personas o bienes, como con medicamentos, cuidados médicos, fuego y cocina sin nadie cerca, equipos peligrosos o la supervisión de niños.**
 
-Usa "Probar alarma", en Ajustes, antes de contar con ella, y otra vez después de actualizar Android. La app muestra un aviso cuando detecta que la alarma puede no sonar.
+Usa "Probar alarma", en Configuración, antes de contar con ella, y otra vez después de actualizar Android. La app muestra un aviso cuando detecta que la alarma puede no sonar.
 
 ## Tus fotos
 
@@ -29,21 +31,62 @@ Las fotos son tuyas y se quedan en tu dispositivo. Expedire no las recibe. Eres 
 
 ## Planes y suscripción
 
-- El plan gratuito tiene un límite de tiempos simultáneos y muestra anuncios. Los planes de pago aumentan o quitan el límite y no tienen anuncios. La alarma funciona igual en todos.
+- **Gratis:** hasta 5 timers y 5 recordatorios a la vez, con anuncios.
+- **Básico:** hasta 10 timers y 10 recordatorios a la vez, sin anuncios.
+- **Ilimitado:** timers y recordatorios sin límite, sin anuncios.
+
+Los timers y los recordatorios se cuentan por separado. La alarma funciona igual en todos los planes.
+
+- La suscripción es mensual o anual. Google Play la cobra y la renueva automáticamente, cada mes o cada año, hasta que la canceles.
 - El precio, el límite de cada plan y la renovación aparecen en la app antes de la compra. Se aplica el precio que muestra Google Play en el momento de la compra, con impuestos incluidos donde la ley lo exige.
-- La suscripción es mensual, la cobra Google Play y se renueva automáticamente cada mes, al mismo precio, hasta que la canceles.
-- Para cancelar, toca "Gestionar suscripción" en la app o abre Google Play > Pagos y suscripciones > Suscripciones. Desinstalar la app no la cancela. Después de cancelar, el plan sigue activo hasta el final del mes ya pagado y no hay más cobros.
-- Si la suscripción termina, los tiempos en curso continúan hasta el final, con alarma. Solo no podrás crear otros por encima del límite del plan gratuito.
-- Solo subimos el precio de una suscripción activa con un aviso de al menos 30 días, hecho a través de Google Play. Si no lo aceptas, puedes cancelar antes y no se cobra nada más.
-- El límite del plan gratuito puede cambiar para los tiempos nuevos. Los tiempos en curso nunca se interrumpen por eso.
+- Para cancelar, toca "Administrar suscripción" en la app o abre Google Play > Pagos y suscripciones > Suscripciones. Desinstalar la app no la cancela. Después de cancelar, el plan sigue activo hasta el final del período ya pagado y no hay más cobros.
+- Si la suscripción termina, los timers en curso continúan hasta el final, con alarma, y los recordatorios siguen avisando. Solo no podrás crear otros por encima del límite del plan Gratis.
+- Solo subimos el precio normal de una suscripción activa con un aviso de al menos 30 días, hecho a través de Google Play. Si no lo aceptas, puedes cancelar antes y no se cobra nada más.
+- El límite del plan Gratis puede cambiar para los timers y recordatorios nuevos. Los que ya existen nunca se interrumpen por eso.
+
+## Precio de entrada
+
+Quien se suscribe por primera vez paga menos al principio: durante los primeros 12 meses, en la suscripción mensual, o durante el primer año, en la anual. Después, la renovación pasa automáticamente al precio normal, que es mayor. La app muestra los dos precios antes de suscribirte.
+
+El precio de entrada vale una vez por persona. Quien sube de Básico a Ilimitado por primera vez también paga el precio de entrada de Ilimitado. Quien ya lo usó paga el precio normal.
+
+## Cambiar de plan
+
+- Subir de Básico a Ilimitado, o pasar de mensual a anual en el mismo plan, vale al momento. Google Play muestra cuánto se cobrará antes de que confirmes.
+- Bajar de Ilimitado a Básico, o pasar de anual a mensual en el mismo plan, vale al final del período ya pagado.
+- Al bajar, lo que supere el nuevo límite sigue avisando. Solo no podrás crear más.
 
 ## Desistimiento y reembolso
 
-Puedes desistir en un plazo de 7 días después del primer cobro y de cada renovación y recuperar todo el importe de ese cobro, sin dar explicaciones.
+Puedes desistir en un plazo de 7 días después de cada cobro, del primero y de todas las renovaciones, en la suscripción mensual y en la anual. Te devolvemos todo el importe de ese cobro, sin que tengas que dar explicaciones.
 
-Cómo pedirlo: en Google Play (Pagos y suscripciones > Presupuesto e historial > pedido > Solicitar reembolso) o por correo a contato@expedire.com.br, indicando el número de pedido (empieza por GPA). Confirmamos la recepción en cuanto leemos el mensaje y devolvemos el importe por el mismo medio de pago.
+Cómo pedirlo: escribe a contato@expedire.com.br con el número de pedido, que empieza por GPA y está en el recibo que envía Google Play. Confirmamos la recepción en cuanto leemos el mensaje, devolvemos el importe por el mismo medio de pago y terminamos la suscripción.
+
+Poco después de la compra, también puedes pedírselo a Google: en play.google.com, toca tu foto de perfil y abre Pagos y suscripciones > Historial de pedidos y presupuesto > Informar un problema. Si Google no lo acepta, escríbenos: los 7 días valen igual.
+
+Cancelar solo evita el próximo cobro. Para recuperar el dinero, pide el reembolso.
 
 Fuera de ese plazo, se aplican las reglas de reembolso de Google Play y los derechos que te da la ley. Si la ley del país donde vives te da un plazo mayor, se aplica el mayor.
+
+## Botón de arrepentimiento {#boton-de-arrepentimiento}
+
+Para quien vive en Argentina, se arrepintió de un cobro y quiere que le devolvamos el dinero. No hace falta registrarse ni dar explicaciones.
+
+- **Paso 1:** busca el número de pedido. Empieza por GPA y está en el recibo que Google Play te envió por correo. Si no lo encuentras, usa la fecha del cobro y el correo de tu cuenta de Google Play.
+- **Paso 2:** escribe a contato@expedire.com.br con el asunto "Arrepentimiento" y esos datos.
+- **Paso 3:** te respondemos por correo, devolvemos todo el importe por el mismo medio de pago y terminamos la suscripción.
+
+Tienes 7 días después de cada cobro, también en las renovaciones. Si la ley argentina te da un plazo mayor, se aplica el mayor.
+
+## Botón de baja {#boton-de-baja}
+
+Para quien vive en Argentina y quiere cancelar la suscripción. No necesitas pedirnos permiso.
+
+- **Paso 1:** abre [tus suscripciones en Google Play](https://play.google.com/store/account/subscriptions).
+- **Paso 2:** elige Foto Timer.
+- **Paso 3:** toca "Cancelar suscripción" y confirma.
+
+No hay más cobros y el plan sigue activo hasta el final del período ya pagado. Desinstalar la app no cancela la suscripción. Si no puedes hacerlo, escribe a contato@expedire.com.br con el asunto "Baja" y tu número de pedido, y la cancelamos por ti.
 
 ## Atención
 
@@ -54,6 +97,8 @@ Dudas, reclamaciones y cancelación: contato@expedire.com.br. Respondemos en un 
 Foto Timer está hecha para adultos. Solo los mayores de 18 años pueden suscribirse.
 
 ## Anuncios
+
+El plan Gratis muestra una franja de anuncios en la pantalla principal. Con 5 timers o 5 recordatorios, también puedes ver un video de anuncio para crear uno más. El video es opcional, solo empieza cuando lo tocas y vale para una creación. No siempre hay uno disponible.
 
 Los anuncios del plan gratuito los elige y los suministra Google. Expedire no elige cada anuncio. Para denunciar un anuncio, toca el icono de información del propio anuncio o escríbenos.
 
@@ -73,7 +118,7 @@ Si usas la app en una empresa y la ley no te trata como consumidor, la responsab
 
 ## Cambios y fin de la app
 
-Podemos cambiar la app y estos términos hacia el futuro. La nueva versión se publicará en esta página con la fecha actualizada. Los cambios que reduzcan lo que recibes o aumenten tus obligaciones se avisarán en la app con al menos 30 días de antelación y no se aplican al mes que ya pagaste. Si no estás de acuerdo, puedes cancelar la suscripción, y te devolvemos la parte del mes pagado que no usaste.
+Podemos cambiar la app y estos términos hacia el futuro. La nueva versión se publicará en esta página con la fecha actualizada. Los cambios que reduzcan lo que recibes o aumenten tus obligaciones se avisarán en la app con al menos 30 días de antelación y no se aplican al período que ya pagaste. Si no estás de acuerdo, puedes cancelar la suscripción, y te devolvemos la parte del período pagado que no usaste.
 
 Si la app deja de ofrecerse, avisaremos con al menos 30 días de antelación, cancelaremos las suscripciones y devolveremos la parte pagada que no se usó.
 

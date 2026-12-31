@@ -56,7 +56,7 @@
 <main id="conteudo" class="miolo leitura">
 <a class="fio volta" href="/en/foto-timer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12h-15M11 5.5 4.5 12l6.5 6.5"/></svg>Photo Timer</a>
 <h1>Privacy Policy</h1>
-<p class="leitura__data">Updated <time datetime="2026-12-30">December 30, 2026</time></p>
+<p class="leitura__data">Updated <time datetime="2026-12-31">December 31, 2026</time></p>
 <nav class="idiomas" aria-label="Language">
 <a href="/foto-timer/privacidade/" lang="pt-BR" hreflang="pt-BR">Português</a>
 <a href="/en/foto-timer/privacy/" lang="en" aria-current="page">English</a>
@@ -77,14 +77,23 @@
 <ul>
 <li>Your photos, names, timers and reminders stay on your device. Expedire does not receive them.</li>
 <li>The app does not ask you to sign up.</li>
-<li>The free plan shows ads from Google. To do that, Google collects some data from your device.</li>
-<li>Paid plans show no ads. Purchases go through Google Play and RevenueCat.</li>
+<li>The free plan shows ads from Google AdMob. To do that, Google collects some data from your device.</li>
+<li>Paid plans show no ads. Google Play handles the purchase, and the app only receives the confirmation.</li>
+<li>Notifications and widgets show photo, name and time to anyone looking at your device.</li>
 </ul>
 
 <h2>What stays only on your device</h2>
 <p>The app stores the photos you take or choose, the names you give them, your timers, the list of finished timers, your reminders (time and repetition) and your preferences. All of it stays in the app's private storage, which other apps cannot access. It is left out of Android backups and of the copy made to a new phone.</p>
 <p>Photos are reduced in size and saved without location or the other details a camera writes into the file. They do not appear in your gallery.</p>
-<p>When a timer or a reminder alerts you, the photo and the name may appear in the notification and on the alarm screen. The alarm screen shows even when the phone is locked; for the notification, the lock screen follows your device settings. People nearby may see them.</p>
+
+<h2>What shows on screen</h2>
+<p>Anyone looking at your device can see the photo, name and time of your timers and reminders:</p>
+<ul>
+<li>Alarm screen: shows the photo and the name, even when the phone is locked.</li>
+<li>Notifications: alerts, running timers and upcoming reminders. If your device hides notification content on the lock screen, the photo and the name do not appear in them.</li>
+<li>Widgets: only if you place one on your home screen.</li>
+</ul>
+<p>To show less, do not use the widgets, turn off "Timers in notifications" in Settings, and hide notification content in Android settings. None of this leaves your device.</p>
 
 <h2>How long it is kept</h2>
 <ul>
@@ -102,16 +111,17 @@
 <li>Camera: to take the photo for each timer or reminder. The app does not record video or sound.</li>
 <li>Notifications, exact alarms and full screen: to alert you when time is up or a reminder is due, even with the screen locked.</li>
 <li>Start at boot, keep the device awake, foreground service, vibration and audio settings: so the alarm rings on time and stays scheduled after the phone restarts.</li>
-<li>Internet and advertising ID: used only by ads and by the subscription.</li>
+<li>Internet and Google Play purchases: for ads and the subscription.</li>
+<li>Advertising ID: only for ads.</li>
 </ul>
 <p>To use a photo from your gallery, you pick it in Android's own photo picker. The app receives only the one you chose and keeps a reduced copy. A photo sent to Photo Timer through "Share" is also copied into the app and stays on your device.</p>
 
 <h2>Ads (free plan)</h2>
-<p>On the free plan, the app uses Google AdMob. The app asks Google for non-personalized ads only, meaning ads that are not chosen from your history. Even so, to show ads, limit repetition, measure results and prevent fraud, Google collects directly from your device:</p>
+<p>On the free plan, the app uses Google AdMob to show an ad banner and, if you want, a video that unlocks one more timer or reminder. For now, the app asks Google for non-personalized ads only, meaning ads that are not chosen from your history. Even so, to show ads, limit repetition, measure results and prevent fraud, Google collects directly from your device:</p>
 <ul>
 <li>IP address, which may indicate your approximate location;</li>
 <li>device identifiers, such as the Android advertising ID;</li>
-<li>interactions with the app and the ads, such as launches and taps;</li>
+<li>interactions with the app and the ads, such as launches, taps and videos watched;</li>
 <li>diagnostic data, such as crashes and performance.</li>
 </ul>
 <p>Expedire does not receive this data in a form that identifies you; it only sees totals, such as the number of ads shown. Google handles this data as an independent controller, under its own policy: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
@@ -119,8 +129,9 @@
 <p>Where the law requires consent, the app asks before showing ads, and you can change your choice in Settings &gt; Ad privacy. Anywhere, you can reset or delete the advertising ID in Android settings. Subscribing to a paid plan removes ads.</p>
 
 <h2>Subscriptions</h2>
-<p>Payment is handled by Google Play. Expedire does not receive your card details.</p>
-<p>To know which plan is active, we use RevenueCat, which works on our behalf. It receives a random identifier created for the app, purchase data (product, dates, subscription status and the Google Play purchase code) and your IP address, used to estimate your country. We keep this data while the subscription exists and for up to 5 years afterwards, to meet tax and consumer-law duties. See <a href="https://www.revenuecat.com/privacy">RevenueCat's policy</a>.</p>
+<p>Google Play handles the purchase, payment and renewal, under <a href="https://policies.google.com/privacy?hl=en">Google's privacy policy</a>. Expedire does not receive your card details.</p>
+<p>The app only receives the purchase confirmation from Google Play: the plan, its status and the purchase code. It is used on your device to unlock the plan and does not go through any server of ours.</p>
+<p>In Google's sales dashboard, Expedire sees orders: number, plan, amount, date, status and region. We use this for refunds, support and taxes. We keep these records while the subscription exists and for up to 5 years afterwards, to meet tax and consumer-law duties.</p>
 
 <h2>When you contact us</h2>
 <p>If you write to us, we use your email address and your message to reply. The message opened from the app already includes the app version, the Android version and the alarm status; you can delete that before sending. Please do not send photos of other people unless needed.</p>
@@ -131,15 +142,14 @@
 
 <h2>Who data is shared with</h2>
 <ul>
-<li>Google (ads and Google Play);</li>
-<li>RevenueCat (subscription status);</li>
+<li>Google (ads, purchases and subscriptions);</li>
 <li>the email server and the website host mentioned above;</li>
 <li>authorities, when the law requires it.</li>
 </ul>
 <p>We do not sell data and we do not use it to build profiles.</p>
 
 <h2>Transfers to other countries</h2>
-<p>Google, RevenueCat, GitHub and the email server may process data in other countries, mainly the United States. This is needed to show ads, confirm your subscription and reply to you, and lasts as long as each use described above. Transfers rely on those companies' data protection contracts. You can ask us for a copy of the clauses by email; we reply within 15 days.</p>
+<p>Google, GitHub and the email server may process data in other countries, mainly the United States. This is needed to show ads, confirm your subscription and reply to you, and lasts as long as each use described above. Transfers rely on those companies' data protection contracts. You can ask us for a copy of the clauses by email; we reply within 15 days.</p>
 
 <h2>Legal bases</h2>
 <p>Under Brazil's General Data Protection Law (LGPD):</p>
@@ -155,7 +165,7 @@
 <p>You can also complain to Brazil's data protection authority (ANPD), at gov.br/anpd, or to the data protection authority of the country where you live. If that country's law gives you more rights, they apply too.</p>
 
 <h2>Children and teenagers</h2>
-<p>Photo Timer was made for adults and is not directed at children. We do not knowingly collect data from children or teenagers, and ads are never personalized.</p>
+<p>Photo Timer was made for adults and is not directed at children. We do not knowingly collect data from children or teenagers, and ads are not personalized.</p>
 <p>If you photograph someone else, ask for permission; for a child or teenager, ask their parent or guardian. The photo stays only on your device and is your responsibility.</p>
 
 <h2>Security</h2>

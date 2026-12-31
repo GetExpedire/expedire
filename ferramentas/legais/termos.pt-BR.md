@@ -7,13 +7,14 @@ Estes termos são o contrato entre você e a Expedire{{, nome usado por [RAZÃO 
 ## O mais importante
 
 - **O alarme e os avisos de lembrete dependem do seu aparelho e podem atrasar ou não tocar. Não use o app como única proteção quando um atraso puder causar dano.**
-- O plano gratuito tem limite de tempos e mostra anúncios.
-- A assinatura é mensal e se renova sozinha até você cancelar no Google Play.
-- Você pode desistir em até 7 dias depois de cada cobrança e receber o valor de volta.
+- O plano Grátis tem limite de 5 timers e 5 lembretes e mostra anúncios.
+- A assinatura é mensal ou anual e se renova sozinha até você cancelar no Google Play.
+- No começo, o preço pode ser menor. Depois ele sobe para o normal. Os dois aparecem antes de você assinar.
+- Você pode desistir em até 7 dias depois de cada cobrança, inclusive das renovações, e receber o valor de volta.
 
 ## O que o app faz
 
-O Foto Timer conta vários tempos ao mesmo tempo, cada um identificado por uma foto, e toca um alarme quando cada um acaba. Também cria lembretes com foto, que avisam na hora marcada com alarme ou notificação.
+O Foto Timer conta vários tempos (timers) ao mesmo tempo, cada um identificado por uma foto, e toca um alarme quando cada um acaba. Também cria lembretes com foto, que avisam na hora marcada com alarme ou notificação. Tem widgets para a tela inicial e pode mostrar os timers em andamento e os próximos lembretes em uma notificação.
 
 ## O alarme pode falhar
 
@@ -29,19 +30,40 @@ As fotos são suas e ficam no seu aparelho. A Expedire não as recebe. Você é 
 
 ## Planos e assinatura
 
-- O plano gratuito tem um limite de tempos simultâneos e mostra anúncios. Os planos pagos aumentam ou retiram o limite e não têm anúncios. O alarme funciona igual em todos.
+- **Grátis:** até 5 timers e 5 lembretes ao mesmo tempo, com anúncio.
+- **Básico:** até 10 timers e 10 lembretes ao mesmo tempo, sem anúncio.
+- **Ilimitado:** timers e lembretes sem limite, sem anúncio.
+
+Timers e lembretes contam separados. O alarme funciona igual em todos os planos.
+
+- A assinatura é mensal ou anual. O Google Play cobra e renova sozinho, todo mês ou todo ano, até você cancelar.
 - O preço, o limite de cada plano e a renovação aparecem no app antes da compra. Vale o preço mostrado pelo Google Play na hora da compra, com os impostos incluídos.
-- A assinatura é mensal, cobrada pelo Google Play, e se renova sozinha todo mês, pelo mesmo preço, até você cancelar.
-- Para cancelar, toque em "Gerenciar assinatura" no app ou abra Google Play > Pagamentos e assinaturas > Assinaturas. Desinstalar o app não cancela. Depois de cancelar, o plano continua ativo até o fim do mês já pago e não há nova cobrança.
-- Se a assinatura acabar, os tempos em andamento continuam até o fim, com alarme. Só não dá para criar outros acima do limite do plano gratuito.
-- Só aumentamos o preço de uma assinatura ativa com aviso de pelo menos 30 dias, feito pelo Google Play. Se você não aceitar, pode cancelar antes e nada mais é cobrado.
-- O limite do plano gratuito pode mudar para novos tempos. Tempos em andamento nunca são interrompidos por isso.
+- Para cancelar, toque em "Gerenciar assinatura" no app ou abra Google Play > Pagamentos e assinaturas > Assinaturas. Desinstalar o app não cancela. Depois de cancelar, o plano continua ativo até o fim do período já pago e não há nova cobrança.
+- Se a assinatura acabar, os timers em andamento continuam até o fim, com alarme, e os lembretes continuam avisando. Só não dá para criar outros acima do limite do plano Grátis.
+- Só aumentamos o preço normal de uma assinatura ativa com aviso de pelo menos 30 dias, feito pelo Google Play. Se você não aceitar, pode cancelar antes e nada mais é cobrado.
+- O limite do plano Grátis pode mudar para novos timers e lembretes. Os que já existem nunca são interrompidos por isso.
+
+## Preço de entrada
+
+Quem assina pela primeira vez paga menos no começo: nos primeiros 12 meses, na assinatura mensal, ou no primeiro ano, na anual. Depois, a renovação passa sozinha para o preço normal, que é maior. O app mostra os dois preços antes de você assinar.
+
+O preço de entrada vale uma vez por pessoa. Quem sobe do Básico para o Ilimitado pela primeira vez também paga o preço de entrada do Ilimitado. Quem já usou paga o preço normal.
+
+## Mudar de plano
+
+- Subir do Básico para o Ilimitado, ou passar do mensal para o anual no mesmo plano, vale na hora. O Google Play mostra quanto será cobrado antes de você confirmar.
+- Descer do Ilimitado para o Básico, ou passar do anual para o mensal no mesmo plano, vale no fim do período já pago.
+- Ao descer, o que passar do novo limite continua avisando. Só não dá para criar mais.
 
 ## Desistência e reembolso
 
-Você pode desistir em até 7 dias depois da primeira cobrança e de cada renovação e receber de volta todo o valor daquela cobrança, sem precisar explicar.
+Você pode desistir em até 7 dias depois de cada cobrança, da primeira e de todas as renovações, no mensal e no anual. Devolvemos todo o valor daquela cobrança, sem você precisar explicar.
 
-Como pedir: pelo Google Play (Pagamentos e assinaturas > Orçamento e histórico > pedido > Pedir reembolso) ou pelo e-mail contato@expedire.com.br, informando o código do pedido (começa com GPA). Confirmamos o recebimento assim que lermos a mensagem e devolvemos o valor pelo mesmo meio de pagamento.
+Como pedir: escreva para contato@expedire.com.br com o código do pedido, que começa com GPA e está no recibo enviado pelo Google Play. Confirmamos o recebimento assim que lermos a mensagem, devolvemos o valor pelo mesmo meio de pagamento e encerramos a assinatura.
+
+Logo depois da compra, você também pode pedir ao Google: em play.google.com, toque na sua foto de perfil e abra Pagamentos e assinaturas > Histórico de pedidos e verba > Informar um problema. Se o Google não aceitar, escreva para nós: os 7 dias valem do mesmo jeito.
+
+Cancelar só impede a próxima cobrança. Para receber o valor de volta, peça o reembolso.
 
 Fora desse prazo, valem as regras de reembolso do Google Play e os direitos que a lei garante a você. Se a lei do país onde você mora der um prazo maior, vale o maior.
 
@@ -54,6 +76,8 @@ Dúvidas, reclamações e cancelamento: contato@expedire.com.br. Respondemos em 
 O Foto Timer foi feito para adultos. Só maiores de 18 anos podem assinar.
 
 ## Anúncios
+
+O plano Grátis mostra uma faixa de anúncio na tela principal. Com 5 timers ou 5 lembretes, você também pode ver um vídeo de anúncio para criar mais um. O vídeo é opcional, só começa quando você toca e vale para uma criação. Nem sempre há um disponível.
 
 Os anúncios do plano gratuito são escolhidos e fornecidos pelo Google. A Expedire não escolhe cada anúncio. Para denunciar um anúncio, toque no ícone de informação do próprio anúncio ou escreva para nós.
 
@@ -73,7 +97,7 @@ Se você usa o app em uma empresa e a lei não trata você como consumidor, a re
 
 ## Mudanças e fim do app
 
-Podemos mudar o app e estes termos para o futuro. A nova versão será publicada nesta página, com a data atualizada. Mudanças que reduzam o que você recebe ou aumentem suas obrigações serão avisadas no app com pelo menos 30 dias de antecedência e não valem para o mês que você já pagou. Se não concordar, você pode cancelar a assinatura, e devolvemos a parte do mês pago que não foi usada.
+Podemos mudar o app e estes termos para o futuro. A nova versão será publicada nesta página, com a data atualizada. Mudanças que reduzam o que você recebe ou aumentem suas obrigações serão avisadas no app com pelo menos 30 dias de antecedência e não valem para o período que você já pagou. Se não concordar, você pode cancelar a assinatura, e devolvemos a parte do período pago que não foi usada.
 
 Se o app for encerrado, avisaremos com pelo menos 30 dias de antecedência, cancelaremos as assinaturas e devolveremos a parte paga que não foi usada.
 

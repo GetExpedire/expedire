@@ -8,7 +8,7 @@ Sete idiomas: português na raiz e `en/`, `es/`, `fr/`, `hi/`, `zh-hans/`, `zh-h
 
 - `/` início e `/<idioma>/`
 - `/foto-timer/` e `/<idioma>/foto-timer/`, a página do app, com o painel funcionando
-- privacidade e termos nos sete: `/foto-timer/privacidade/` e `/foto-timer/termos/`; `/en/foto-timer/privacy/` e `terms/`; `/es/foto-timer/privacidad/` e `terminos/`; `/fr/foto-timer/confidentialite/` e `conditions/`; `/hi/`, `/zh-hans/` e `/zh-hant/foto-timer/privacy/` e `terms/`. O app abre esses endereços: não os mude.
+- privacidade e termos nos sete: `/foto-timer/privacidade/` e `/foto-timer/termos/`; `/en/foto-timer/privacy/` e `terms/`; `/es/foto-timer/privacidad/` e `terminos/`; `/fr/foto-timer/confidentialite/` e `conditions/`; `/hi/`, `/zh-hans/` e `/zh-hant/foto-timer/privacy/` e `terms/`. O app abre esses endereços: não os mude, nem as âncoras `#boton-de-arrepentimiento` e `#boton-de-baja` dos termos em espanhol.
 - `404.html`, em português com uma linha em inglês
 - `/whatsapp/` guarda o site anterior, inteiro e independente. Ele, `/whatsapp.html` e `/oferta/` têm `noindex` e ficam fora do sitemap; o `robots.txt` não os bloqueia, para o Google poder ler o `noindex`.
 
@@ -25,7 +25,7 @@ node ferramentas/og.mjs      # redesenha as imagens de compartilhamento (usa o E
 - `ferramentas/textos/<idioma>.json`: todos os textos, um arquivo por idioma, inclusive nomes das fotos, textos do painel e dicas.
 - `ferramentas/modelos.mjs`: a marcação, inclusive cabeçalho, rodapé e `<head>`.
 - `ferramentas/gerar.mjs`: a data do `<lastmod>` (constante `DATA`).
-- `ferramentas/legais/<tipo>.<idioma>.md`: o texto de privacidade e de termos. Aceita só `#`, `##`, parágrafos, listas com `-`, `**negrito**` e `[links](url)`; o resto faz o gerador parar. Os marcadores entre colchetes são trocados pelos dados da empresa; um trecho entre `{{ }}` só aparece quando o dado dele está preenchido.
+- `ferramentas/legais/<tipo>.<idioma>.md`: o texto de privacidade e de termos. Aceita só `#`, `##` (com `{#ancora}` opcional no fim, para um link direto), parágrafos, listas com `-`, `**negrito**` e `[links](url)`; o resto faz o gerador parar. Os marcadores entre colchetes são trocados pelos dados da empresa; um trecho entre `{{ }}` só aparece quando o dado dele está preenchido.
 - `ferramentas/empresa.json`: `razaoSocial`, `cnpj`, `endereco`, `data` (AAAA-MM-DD, data dos textos legais) e `botoesArgentina`. Enquanto não há venda, `razaoSocial`, `cnpj` e `endereco` ficam vazios e somem do site; antes da primeira cobrança, preencha nome empresarial, documento e endereço (exigência do Decreto 7.962/2013). Ligue este último (`true`) quando houver cobrança: as páginas em espanhol passam a mostrar "Arrepentimiento" e "Baja" no topo.
 
 ## Arquivos

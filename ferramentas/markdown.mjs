@@ -1,4 +1,4 @@
-/* Converte só o que os textos legais usam: "#", "##", parágrafos, listas com "-", **negrito** e [links](url).
+/* Converte só o que os textos legais usam: "#", "##" (com {#ancora} opcional no fim), parágrafos, listas com "-", **negrito** e [links](url).
    Qualquer outra marcação faz o gerador parar, em vez de sair errada na página. */
 import { SITE } from './modelos.mjs';
 
@@ -19,7 +19,10 @@ export function converte(markdown, arquivo) {
   if (!titulo || !data) throw new Error(`${arquivo}: falta o título "# Nome do app: ..." ou a linha da data.`);
   const corpo = blocos.map((bloco) => {
     const linhas = bloco.split('\n');
-    if (linhas.length === 1 && bloco.startsWith('## ')) return `\n<h2>${linha(bloco.slice(3))}</h2>`;
+    if (linhas.length === 1 && bloco.startsWith('## ')) {
+      const [, titulo2, ancora] = bloco.match(/^## (.+?)(?: \{#([a-z0-9-]+)\})?$/);
+      return `\n<h2${ancora ? ` id="${ancora}"` : ''}>${linha(titulo2)}</h2>`;
+    }
     if (linhas.every((l) => l.startsWith('- '))) return `<ul>\n${linhas.map((l) => `<li>${linha(l.slice(2))}</li>`).join('\n')}\n</ul>`;
     if (linhas.length > 1 || /^(#|\s|\d+\.\s|>|\||\*\s|\`)/.test(bloco)) throw new Error(`${arquivo}: marcação que o conversor não conhece em "${bloco.slice(0, 60)}".`);
     return `<p>${linha(bloco)}</p>`;

@@ -14,8 +14,9 @@ Contacto para cualquier asunto de privacidad: contato@expedire.com.br. Respondem
 
 - Tus fotos, los nombres, los tiempos y los recordatorios se quedan solo en tu dispositivo. Expedire no los recibe.
 - La app no pide registro.
-- El plan gratuito muestra anuncios de Google. Para ello, Google recopila algunos datos del dispositivo.
-- Los planes de pago no muestran anuncios. La compra pasa por Google Play y RevenueCat.
+- El plan gratuito muestra anuncios de Google AdMob. Para ello, Google recopila algunos datos del dispositivo.
+- Los planes de pago no muestran anuncios. Google Play se ocupa de la compra y la app solo recibe la confirmación.
+- Las notificaciones y los widgets muestran foto, nombre y hora a quien mire tu dispositivo.
 
 ## Qué se queda solo en tu dispositivo
 
@@ -23,7 +24,15 @@ La app guarda las fotos que tomas o eliges, los nombres que les pones, los tiemp
 
 Las fotos se reducen y se guardan sin ubicación ni los demás datos que la cámara escribe en el archivo. No aparecen en la galería.
 
-En el aviso de un tiempo o de un recordatorio, la foto y el nombre pueden aparecer en la notificación y en la pantalla de la alarma. La pantalla de la alarma aparece incluso con el teléfono bloqueado; en la notificación, la pantalla bloqueada sigue los ajustes del dispositivo. Quien esté cerca puede verlos.
+## Qué aparece en la pantalla
+
+Quien mire tu dispositivo puede ver la foto, el nombre y la hora de tus timers y recordatorios:
+
+- Pantalla de la alarma: muestra la foto y el nombre, incluso con el teléfono bloqueado.
+- Notificaciones: los avisos, los timers en curso y los próximos recordatorios. Si el dispositivo oculta el contenido de las notificaciones en la pantalla bloqueada, la foto y el nombre no aparecen en ellas.
+- Widgets: solo si pones uno en la pantalla de inicio.
+
+Para mostrar menos, no uses los widgets, desactiva "Timers en las notificaciones" en Configuración y oculta el contenido de las notificaciones en los ajustes de Android. Nada de esto sale del dispositivo.
 
 ## Durante cuánto tiempo
 
@@ -40,30 +49,33 @@ En el aviso de un tiempo o de un recordatorio, la foto y el nombre pueden aparec
 - Cámara: para tomar la foto de cada tiempo o recordatorio. La app no graba video ni sonido.
 - Notificaciones, alarmas exactas y pantalla completa: para avisarte cuando se acaba el tiempo o llega la hora del recordatorio, incluso con la pantalla bloqueada.
 - Iniciar con el dispositivo, mantenerlo activo, servicio en primer plano, vibración y ajustes de audio: para que la alarma suene a tiempo y siga programada después de reiniciar el teléfono.
-- Internet e identificador de publicidad: los usan solo los anuncios y la suscripción.
+- Internet y compras en Google Play: para los anuncios y la suscripción.
+- Identificador de publicidad: solo para los anuncios.
 
 Para usar una foto de la galería, la eliges en el selector del propio Android. La app solo recibe la que elegiste y guarda una copia reducida. Una foto enviada a Foto Timer con "Compartir" también se copia a la app y se queda en tu dispositivo.
 
 ## Anuncios (plan gratuito)
 
-En el plan gratuito, la app usa Google AdMob. La app pide a Google solo anuncios no personalizados, es decir, que no se eligen según tu historial. Aun así, para mostrar anuncios, limitar su repetición, medir resultados y evitar fraudes, Google recopila directamente de tu dispositivo:
+En el plan gratuito, la app usa Google AdMob para mostrar una franja de anuncios y, si quieres, un video que habilita un timer o recordatorio más. Por ahora, la app pide a Google solo anuncios no personalizados, es decir, que no se eligen según tu historial. Aun así, para mostrar anuncios, limitar su repetición, medir resultados y evitar fraudes, Google recopila directamente de tu dispositivo:
 
 - dirección IP, que puede indicar tu ubicación aproximada;
 - identificadores del dispositivo, como el identificador de publicidad de Android;
-- interacciones con la app y con los anuncios, como aperturas y toques;
+- interacciones con la app y con los anuncios, como aperturas, toques y videos vistos;
 - datos de diagnóstico, como fallos y rendimiento.
 
 Expedire no recibe estos datos de forma que te identifique; solo ve totales, como el número de anuncios mostrados. Google trata estos datos como responsable independiente, según su propia política: [Cómo usa Google la información de sitios o aplicaciones que utilizan sus servicios](https://policies.google.com/technologies/partner-sites?hl=es).
 
 Las fotos, los nombres, los tiempos y los recordatorios nunca se envían.
 
-Donde la ley exige consentimiento, la app pregunta antes de mostrar anuncios, y puedes cambiar tu elección en Ajustes > Privacidad de los anuncios. En cualquier lugar, puedes restablecer o borrar el identificador de publicidad en los ajustes de Android. Suscribirte a un plan de pago quita los anuncios.
+Donde la ley exige consentimiento, la app pregunta antes de mostrar anuncios, y puedes cambiar tu elección en Configuración > Privacidad de los anuncios. En cualquier lugar, puedes restablecer o borrar el identificador de publicidad en los ajustes de Android. Suscribirte a un plan de pago quita los anuncios.
 
 ## Suscripciones
 
-El pago se hace a través de Google Play. Expedire no recibe los datos de tu tarjeta.
+Google Play se ocupa de la compra, el pago y la renovación, según la [política de privacidad de Google](https://policies.google.com/privacy?hl=es-419). Expedire no recibe los datos de tu tarjeta.
 
-Para saber qué plan está activo, usamos RevenueCat, que trabaja por nuestra cuenta. Recibe un identificador aleatorio creado para la app, los datos de la compra (producto, fechas, estado de la suscripción y el código de compra de Google Play) y tu dirección IP, usada para estimar el país. Guardamos estos datos mientras exista la suscripción y hasta 5 años después, para cumplir obligaciones fiscales y de consumo. Consulta la [política de RevenueCat](https://www.revenuecat.com/privacy) (en inglés).
+La app solo recibe de Google Play la confirmación de la compra: el plan, su estado y el código. Se usa en el propio dispositivo para activar el plan y no pasa por ningún servidor nuestro.
+
+En el panel de ventas de Google, Expedire ve los pedidos: número, plan, importe, fecha, estado y región. Lo usamos para reembolsos, atención e impuestos. Guardamos estos registros mientras exista la suscripción y hasta 5 años después, para cumplir obligaciones fiscales y de consumo.
 
 ## Cuando nos escribes
 
@@ -77,8 +89,7 @@ El sitio no usa cookies de publicidad ni herramientas de medición. Guarda en tu
 
 ## Con quién se comparten los datos
 
-- Google (anuncios y Google Play);
-- RevenueCat (estado de la suscripción);
+- Google (anuncios, compras y suscripciones);
 - el servidor de correo y el alojamiento del sitio, mencionados arriba;
 - las autoridades, cuando la ley obligue.
 
@@ -86,7 +97,7 @@ No vendemos datos y no los usamos para crear perfiles.
 
 ## Transferencias a otros países
 
-Google, RevenueCat, GitHub y el servidor de correo pueden tratar datos en otros países, principalmente Estados Unidos. Es necesario para mostrar anuncios, confirmar la suscripción y responderte, y dura lo que dure cada uso descrito arriba. Las transferencias se basan en los contratos de protección de datos de esas empresas. Puedes pedirnos una copia de las cláusulas por correo; respondemos en un máximo de 15 días.
+Google, GitHub y el servidor de correo pueden tratar datos en otros países, principalmente Estados Unidos. Es necesario para mostrar anuncios, confirmar la suscripción y responderte, y dura lo que dure cada uso descrito arriba. Las transferencias se basan en los contratos de protección de datos de esas empresas. Puedes pedirnos una copia de las cláusulas por correo; respondemos en un máximo de 15 días.
 
 ## Bases legales
 
@@ -106,7 +117,7 @@ También puedes reclamar ante la autoridad brasileña de protección de datos (A
 
 ## Niños y adolescentes
 
-Foto Timer está hecha para adultos y no está dirigida a niños. No recopilamos a sabiendas datos de niños ni de adolescentes y los anuncios nunca son personalizados.
+Foto Timer está hecha para adultos y no está dirigida a niños. No recopilamos a sabiendas datos de niños ni de adolescentes y los anuncios no son personalizados.
 
 Si fotografías a otra persona, pide permiso; si es un niño o adolescente, pídeselo a su responsable. La foto se queda solo en tu dispositivo y es tu responsabilidad.
 

@@ -14,8 +14,9 @@ Contato para qualquer assunto de privacidade: contato@expedire.com.br. Respondem
 
 - Suas fotos, os nomes, os tempos e os lembretes ficam só no seu aparelho. A Expedire não os recebe.
 - O app não pede cadastro.
-- O plano gratuito mostra anúncios do Google. Para isso, o Google coleta alguns dados do aparelho.
-- Os planos pagos não mostram anúncios. A compra passa pelo Google Play e pelo RevenueCat.
+- O plano gratuito mostra anúncios do Google AdMob. Para isso, o Google coleta alguns dados do aparelho.
+- Os planos pagos não mostram anúncios. O Google Play cuida da compra, e o app só recebe a confirmação.
+- Notificações e widgets mostram foto, nome e hora a quem olhar o seu aparelho.
 
 ## O que fica só no seu aparelho
 
@@ -23,7 +24,15 @@ O app guarda as fotos que você tira ou escolhe, os nomes que você dá a elas, 
 
 As fotos são reduzidas e salvas sem localização e sem os outros dados que a câmera grava no arquivo. Elas não aparecem na galeria.
 
-No aviso de um tempo ou de um lembrete, a foto e o nome podem aparecer na notificação e na tela do alarme. A tela do alarme aparece mesmo com o celular bloqueado; na notificação, a tela bloqueada segue a configuração do aparelho. Quem estiver perto pode ver.
+## O que aparece na tela
+
+Quem olhar o seu aparelho pode ver a foto, o nome e a hora dos seus timers e lembretes:
+
+- Tela do alarme: mostra a foto e o nome, mesmo com o celular bloqueado.
+- Notificações: os avisos, os timers em andamento e os próximos lembretes. Se o aparelho esconder o conteúdo das notificações na tela bloqueada, a foto e o nome não aparecem nelas.
+- Widgets: só se você colocar um na tela inicial.
+
+Para mostrar menos, não use os widgets, desligue "Timers na notificação" em Ajustes e esconda o conteúdo das notificações nas configurações do Android. Nada disso sai do aparelho.
 
 ## Por quanto tempo
 
@@ -40,17 +49,18 @@ No aviso de um tempo ou de um lembrete, a foto e o nome podem aparecer na notifi
 - Câmera: para tirar a foto de cada tempo ou lembrete. O app não grava vídeo nem som.
 - Notificações, alarmes exatos e tela cheia: para avisar quando o tempo acaba ou chega a hora do lembrete, mesmo com a tela bloqueada.
 - Iniciar com o aparelho, manter o aparelho acordado, serviço em primeiro plano, vibração e ajustes de áudio: para o alarme tocar na hora certa e continuar marcado depois que o celular reinicia.
-- Internet e identificador de publicidade: usados só pelos anúncios e pela assinatura.
+- Internet e compras no Google Play: para os anúncios e a assinatura.
+- Identificador de publicidade: só para os anúncios.
 
 Para usar uma foto da galeria, você escolhe a imagem no seletor do próprio Android. O app só recebe a que você escolheu e guarda uma cópia reduzida. Uma foto enviada ao Foto Timer pelo "Compartilhar" também é copiada para o app e fica no seu aparelho.
 
 ## Anúncios (plano gratuito)
 
-No plano gratuito, o app usa o Google AdMob. O app pede ao Google somente anúncios não personalizados, ou seja, que não usam seu histórico para escolher o anúncio. Mesmo assim, para exibir anúncios, limitar repetição, medir resultados e evitar fraude, o Google coleta direto do seu aparelho:
+No plano gratuito, o app usa o Google AdMob para mostrar uma faixa de anúncio e, se você quiser, um vídeo que libera mais um timer ou lembrete. Por enquanto, o app pede ao Google somente anúncios não personalizados, ou seja, que não usam seu histórico para escolher o anúncio. Mesmo assim, para exibir anúncios, limitar repetição, medir resultados e evitar fraude, o Google coleta direto do seu aparelho:
 
 - endereço IP, que pode indicar sua localização aproximada;
 - identificadores do aparelho, como o identificador de publicidade do Android;
-- interações com o app e com os anúncios, como aberturas e toques;
+- interações com o app e com os anúncios, como aberturas, toques e vídeos vistos;
 - dados de diagnóstico, como falhas e desempenho.
 
 A Expedire não recebe esses dados de forma que identifique você; vê apenas números somados, como total de exibições. O Google trata esses dados como controlador independente, conforme a sua política: [Como o Google usa informações de sites ou apps que usam seus serviços](https://policies.google.com/technologies/partner-sites?hl=pt-BR).
@@ -61,9 +71,11 @@ Onde a lei exige consentimento, o app pergunta antes de mostrar anúncios, e voc
 
 ## Assinaturas
 
-O pagamento é feito pelo Google Play. A Expedire não recebe os dados do seu cartão.
+O Google Play cuida da compra, do pagamento e da renovação, conforme a [política de privacidade do Google](https://policies.google.com/privacy?hl=pt-BR). A Expedire não recebe os dados do seu cartão.
 
-Para saber qual plano está ativo, usamos o RevenueCat, que trabalha em nosso nome. Ele recebe um identificador aleatório criado para o app, os dados da compra (produto, datas, situação da assinatura e o código da compra no Google Play) e o endereço IP, usado para estimar o país. Guardamos esses dados enquanto a assinatura existir e por até 5 anos depois, para atender a obrigações fiscais e de defesa do consumidor. Veja a [política do RevenueCat](https://www.revenuecat.com/privacy) (em inglês).
+O app só recebe do Google Play a confirmação da compra: o plano, a situação e o código. Ela é usada no próprio aparelho para liberar o plano e não passa por um servidor nosso.
+
+No painel de vendas do Google, a Expedire vê os pedidos: código, plano, valor, data, situação e região. Usamos isso para reembolsos, atendimento e impostos. Guardamos esses registros enquanto a assinatura existir e por até 5 anos depois, para atender a obrigações fiscais e de defesa do consumidor.
 
 ## Quando você fala com a gente
 
@@ -77,8 +89,7 @@ O site não usa cookies de publicidade nem ferramentas de medição. Ele guarda 
 
 ## Com quem os dados são compartilhados
 
-- Google (anúncios e Google Play);
-- RevenueCat (situação da assinatura);
+- Google (anúncios, compras e assinaturas);
 - o servidor de e-mail e a hospedagem do site, citados acima;
 - autoridades, quando a lei obrigar.
 
@@ -86,7 +97,7 @@ Não vendemos dados e não os usamos para criar perfis.
 
 ## Transferência para outros países
 
-O Google, o RevenueCat, o GitHub e o servidor de e-mail podem tratar dados em outros países, principalmente nos Estados Unidos. Isso é necessário para mostrar anúncios, confirmar a assinatura e responder a você, e dura enquanto durar cada uso descrito acima. A transferência é feita com base nos contratos de proteção de dados dessas empresas. Você pode pedir uma cópia das cláusulas pelo e-mail de contato; respondemos em até 15 dias.
+O Google, o GitHub e o servidor de e-mail podem tratar dados em outros países, principalmente nos Estados Unidos. Isso é necessário para mostrar anúncios, confirmar a assinatura e responder a você, e dura enquanto durar cada uso descrito acima. A transferência é feita com base nos contratos de proteção de dados dessas empresas. Você pode pedir uma cópia das cláusulas pelo e-mail de contato; respondemos em até 15 dias.
 
 ## Bases legais
 
@@ -106,7 +117,7 @@ Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD)
 
 ## Crianças e adolescentes
 
-O Foto Timer foi feito para adultos e não é dirigido a crianças. Não coletamos dados de crianças ou adolescentes de propósito e os anúncios nunca são personalizados.
+O Foto Timer foi feito para adultos e não é dirigido a crianças. Não coletamos dados de crianças ou adolescentes de propósito e os anúncios não são personalizados.
 
 Se você fotografar outra pessoa, peça autorização; no caso de uma criança ou adolescente, peça ao responsável. A foto fica só no seu aparelho e é sua responsabilidade.
 

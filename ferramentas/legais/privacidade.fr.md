@@ -14,8 +14,9 @@ Contact pour toute question de confidentialité : contato@expedire.com.br. Nous 
 
 - Vos photos, leurs noms, vos minuteurs et vos rappels restent uniquement sur votre appareil. Expedire ne les reçoit pas.
 - L’application ne demande pas de compte.
-- La formule gratuite affiche des publicités de Google. Pour cela, Google collecte certaines données de l’appareil.
-- Les formules payantes n’affichent pas de publicité. L’achat passe par Google Play et RevenueCat.
+- La formule gratuite affiche des publicités de Google AdMob. Pour cela, Google collecte certaines données de l’appareil.
+- Les formules payantes n’affichent pas de publicité. Google Play gère l’achat et l’application n’en reçoit que la confirmation.
+- Les notifications et les widgets montrent la photo, le nom et l’heure à toute personne qui regarde votre appareil.
 
 ## Ce qui reste uniquement sur votre appareil
 
@@ -23,7 +24,15 @@ L’application enregistre les photos que vous prenez ou choisissez, les noms qu
 
 Les photos sont réduites et enregistrées sans localisation ni les autres informations que l’appareil photo écrit dans le fichier. Elles n’apparaissent pas dans la galerie.
 
-Quand un minuteur ou un rappel vous prévient, la photo et le nom peuvent apparaître dans la notification et sur l’écran d’alarme. L’écran d’alarme s’affiche même si le téléphone est verrouillé ; pour la notification, l’écran verrouillé suit les réglages de l’appareil. Les personnes proches peuvent les voir.
+## Ce qui s’affiche à l’écran
+
+Toute personne qui regarde votre appareil peut voir la photo, le nom et l’heure de vos minuteurs et rappels :
+
+- Écran d’alarme : affiche la photo et le nom, même si le téléphone est verrouillé.
+- Notifications : les alertes, les minuteurs en cours et les prochains rappels. Si l’appareil masque le contenu des notifications sur l’écran verrouillé, la photo et le nom n’y apparaissent pas.
+- Widgets : seulement si vous en placez un sur l’écran d’accueil.
+
+Pour en montrer moins, n’utilisez pas les widgets, désactivez « Minuteurs dans les notifications » dans les Paramètres de l’application et masquez le contenu des notifications dans les paramètres Android. Rien de tout cela ne quitte l’appareil.
 
 ## Combien de temps
 
@@ -40,30 +49,33 @@ Quand un minuteur ou un rappel vous prévient, la photo et le nom peuvent appara
 - Appareil photo : pour prendre la photo de chaque minuteur ou rappel. L’application n’enregistre ni vidéo ni son.
 - Notifications, alarmes exactes et plein écran : pour vous prévenir quand le temps est écoulé ou qu’un rappel arrive, même écran verrouillé.
 - Démarrage avec l’appareil, maintien de l’appareil en éveil, service de premier plan, vibration et réglages audio : pour que l’alarme sonne à l’heure et reste programmée après un redémarrage.
-- Internet et identifiant publicitaire : utilisés uniquement par la publicité et l’abonnement.
+- Internet et achats Google Play : pour la publicité et l’abonnement.
+- Identifiant publicitaire : uniquement pour la publicité.
 
 Pour utiliser une photo de la galerie, vous la choisissez dans le sélecteur d’Android. L’application ne reçoit que celle que vous avez choisie et en garde une copie réduite. Une photo envoyée à Photo Timer avec « Partager » est aussi copiée dans l’application et reste sur votre appareil.
 
 ## Publicité (formule gratuite)
 
-Dans la formule gratuite, l’application utilise Google AdMob. Elle demande à Google uniquement des publicités non personnalisées, c’est-à-dire qui ne sont pas choisies d’après votre historique. Malgré cela, pour afficher les publicités, limiter leur répétition, mesurer les résultats et éviter la fraude, Google collecte directement sur votre appareil :
+Dans la formule gratuite, l’application utilise Google AdMob pour afficher une bannière et, si vous le souhaitez, une vidéo qui débloque un minuteur ou un rappel de plus. Pour l’instant, elle demande à Google uniquement des publicités non personnalisées, c’est-à-dire qui ne sont pas choisies d’après votre historique. Malgré cela, pour afficher les publicités, limiter leur répétition, mesurer les résultats et éviter la fraude, Google collecte directement sur votre appareil :
 
 - l’adresse IP, qui peut indiquer votre position approximative ;
 - des identifiants de l’appareil, comme l’identifiant publicitaire Android ;
-- les interactions avec l’application et les publicités, comme les ouvertures et les appuis ;
+- les interactions avec l’application et les publicités, comme les ouvertures, les appuis et les vidéos regardées ;
 - des données de diagnostic, comme les plantages et les performances.
 
 Expedire ne reçoit pas ces données sous une forme qui vous identifie ; elle ne voit que des totaux, comme le nombre de publicités affichées. Google traite ces données en tant que responsable indépendant, selon sa propre politique : [Comment Google utilise les informations provenant de sites ou d’applications qui utilisent ses services](https://policies.google.com/technologies/partner-sites?hl=fr).
 
 Les photos, les noms, les minuteurs et les rappels ne sont jamais envoyés.
 
-Là où la loi exige un consentement, l’application le demande avant d’afficher des publicités, et vous pouvez modifier votre choix dans Réglages > Confidentialité des publicités. Partout, vous pouvez réinitialiser ou supprimer l’identifiant publicitaire dans les paramètres Android. S’abonner à une formule payante supprime les publicités.
+Là où la loi exige un consentement, l’application le demande avant d’afficher des publicités, et vous pouvez modifier votre choix dans Paramètres > Confidentialité des publicités. Partout, vous pouvez réinitialiser ou supprimer l’identifiant publicitaire dans les paramètres Android. S’abonner à une formule payante supprime les publicités.
 
 ## Abonnements
 
-Le paiement se fait par Google Play. Expedire ne reçoit pas les données de votre carte.
+Google Play gère l’achat, le paiement et le renouvellement, selon les [règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr). Expedire ne reçoit pas les données de votre carte.
 
-Pour savoir quelle formule est active, nous utilisons RevenueCat, qui agit pour notre compte. Il reçoit un identifiant aléatoire créé pour l’application, les données de l’achat (produit, dates, état de l’abonnement et code d’achat Google Play) et votre adresse IP, utilisée pour estimer le pays. Nous conservons ces données tant que l’abonnement existe, puis jusqu’à 5 ans, pour respecter nos obligations fiscales et de droit de la consommation. Voir la [politique de RevenueCat](https://www.revenuecat.com/privacy) (en anglais).
+L’application ne reçoit de Google Play que la confirmation de l’achat : la formule, son état et le code d’achat. Elle sert sur l’appareil à activer la formule et ne passe par aucun serveur d’Expedire.
+
+Dans le tableau de bord des ventes de Google, Expedire voit les commandes : numéro, formule, montant, date, état et région. Nous nous en servons pour les remboursements, l’assistance et les impôts. Nous conservons ces données tant que l’abonnement existe, puis jusqu’à 5 ans, pour respecter nos obligations fiscales et de droit de la consommation.
 
 ## Quand vous nous écrivez
 
@@ -77,8 +89,7 @@ Le site n’utilise ni cookies publicitaires ni outils de mesure. Il enregistre 
 
 ## Avec qui les données sont partagées
 
-- Google (publicité et Google Play) ;
-- RevenueCat (état de l’abonnement) ;
+- Google (publicité, achats et abonnements) ;
 - le serveur de messagerie et l’hébergeur du site, cités ci-dessus ;
 - les autorités, lorsque la loi l’exige.
 
@@ -86,7 +97,7 @@ Nous ne vendons pas de données et nous ne les utilisons pas pour créer des pro
 
 ## Transferts vers d’autres pays
 
-Google, RevenueCat, GitHub et le serveur de messagerie peuvent traiter des données dans d’autres pays, principalement aux États-Unis. C’est nécessaire pour afficher les publicités, confirmer l’abonnement et vous répondre, et cela dure aussi longtemps que chaque usage décrit ci-dessus. Ces transferts reposent sur les contrats de protection des données de ces entreprises. Vous pouvez nous demander une copie des clauses par e-mail ; nous répondons sous 15 jours.
+Google, GitHub et le serveur de messagerie peuvent traiter des données dans d’autres pays, principalement aux États-Unis. C’est nécessaire pour afficher les publicités, confirmer l’abonnement et vous répondre, et cela dure aussi longtemps que chaque usage décrit ci-dessus. Ces transferts reposent sur les contrats de protection des données de ces entreprises. Vous pouvez nous demander une copie des clauses par e-mail ; nous répondons sous 15 jours.
 
 ## Bases légales
 
@@ -106,7 +117,7 @@ Vous pouvez aussi saisir l’autorité brésilienne de protection des données (
 
 ## Enfants et adolescents
 
-Photo Timer est conçue pour les adultes et ne s’adresse pas aux enfants. Nous ne collectons pas sciemment les données d’enfants ou d’adolescents, et les publicités ne sont jamais personnalisées.
+Photo Timer est conçue pour les adultes et ne s’adresse pas aux enfants. Nous ne collectons pas sciemment les données d’enfants ou d’adolescents, et les publicités ne sont pas personnalisées.
 
 Si vous photographiez une autre personne, demandez-lui son accord ; pour un enfant ou un adolescent, demandez-le à son parent ou responsable. La photo reste uniquement sur votre appareil et relève de votre responsabilité.
 
